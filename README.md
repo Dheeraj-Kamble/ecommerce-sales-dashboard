@@ -1,4 +1,4 @@
-# India E-Commerce Sales Dashboard
+# E-Commerce Sales Dashboard
 
 **SQL Server · T-SQL · Power BI · DAX**
 
