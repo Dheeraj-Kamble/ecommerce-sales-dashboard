@@ -1,0 +1,1501 @@
+﻿OrderID,OrderDate,OrderMonth,CustomerName,StateName,City,Category,SubCategory,Quantity,SalesAmount,ProfitAmount,ProfitMargin
+B-25601,2018-04-01,2018-04-01,BHARAT,Gujarat,Ahmedabad,Furniture,Bookcases,7,1275.00,-1148.00,-0.9004
+B-25601,2018-04-01,2018-04-01,BHARAT,Gujarat,Ahmedabad,Clothing,Stole,5,66.00,-12.00,-0.1818
+B-25601,2018-04-01,2018-04-01,BHARAT,Gujarat,Ahmedabad,Clothing,Hankerchief,3,8.00,-2.00,-0.2500
+B-25601,2018-04-01,2018-04-01,BHARAT,Gujarat,Ahmedabad,Electronics,Electronic Games,4,80.00,-56.00,-0.7000
+B-25602,2018-04-01,2018-04-01,PEARL,Maharashtra,Pune,Electronics,Phones,2,168.00,-111.00,-0.6607
+B-25602,2018-04-01,2018-04-01,PEARL,Maharashtra,Pune,Electronics,Phones,5,424.00,-272.00,-0.6415
+B-25602,2018-04-01,2018-04-01,PEARL,Maharashtra,Pune,Electronics,Phones,4,2617.00,1151.00,0.4398
+B-25602,2018-04-01,2018-04-01,PEARL,Maharashtra,Pune,Clothing,Saree,3,561.00,212.00,0.3779
+B-25602,2018-04-01,2018-04-01,PEARL,Maharashtra,Pune,Clothing,Saree,8,119.00,-5.00,-0.0420
+B-25603,2018-04-03,2018-04-01,JAHAN,Madhya Pradesh,Bhopal,Clothing,Trousers,5,1355.00,-60.00,-0.0443
+B-25603,2018-04-03,2018-04-01,JAHAN,Madhya Pradesh,Bhopal,Furniture,Chairs,1,24.00,-30.00,-1.2500
+B-25603,2018-04-03,2018-04-01,JAHAN,Madhya Pradesh,Bhopal,Clothing,Saree,3,193.00,-166.00,-0.8601
+B-25603,2018-04-03,2018-04-01,JAHAN,Madhya Pradesh,Bhopal,Clothing,Trousers,3,180.00,5.00,0.0278
+B-25603,2018-04-03,2018-04-01,JAHAN,Madhya Pradesh,Bhopal,Clothing,Stole,4,116.00,16.00,0.1379
+B-25603,2018-04-03,2018-04-01,JAHAN,Madhya Pradesh,Bhopal,Clothing,Stole,6,107.00,36.00,0.3364
+B-25603,2018-04-03,2018-04-01,JAHAN,Madhya Pradesh,Bhopal,Clothing,Hankerchief,2,12.00,1.00,0.0833
+B-25603,2018-04-03,2018-04-01,JAHAN,Madhya Pradesh,Bhopal,Clothing,Kurti,1,38.00,18.00,0.4737
+B-25604,2018-04-03,2018-04-01,DIVSHA,Rajasthan,Jaipur,Clothing,T-Shirt,2,65.00,17.00,0.2615
+B-25604,2018-04-03,2018-04-01,DIVSHA,Rajasthan,Jaipur,Clothing,Saree,9,157.00,5.00,0.0318
+B-25605,2018-04-05,2018-04-01,KASHEEN,West Bengal,Kolkata,Clothing,Saree,7,75.00,0.00,0.0000
+B-25606,2018-04-06,2018-04-01,HAZEL,Karnataka,Bengaluru,Clothing,Shirt,2,87.00,4.00,0.0460
+B-25607,2018-04-06,2018-04-01,SONAKSHI,Jammu And Kashmir,Kashmir,Clothing,Leggings,4,50.00,15.00,0.3000
+B-25608,2018-04-08,2018-04-01,AARUSHI,Tamil Nadu,Chennai,Furniture,Tables,5,1364.00,-1864.00,-1.3666
+B-25608,2018-04-08,2018-04-01,AARUSHI,Tamil Nadu,Chennai,Furniture,Chairs,3,476.00,0.00,0.0000
+B-25608,2018-04-08,2018-04-01,AARUSHI,Tamil Nadu,Chennai,Clothing,Hankerchief,5,257.00,23.00,0.0895
+B-25608,2018-04-08,2018-04-01,AARUSHI,Tamil Nadu,Chennai,Electronics,Printers,6,856.00,385.00,0.4498
+B-25609,2018-04-09,2018-04-01,JITESH,Uttar Pradesh,Lucknow,Electronics,Electronic Games,4,485.00,29.00,0.0598
+B-25609,2018-04-09,2018-04-01,JITESH,Uttar Pradesh,Lucknow,Clothing,Saree,4,25.00,-5.00,-0.2000
+B-25610,2018-04-09,2018-04-01,YOGESH,Bihar,Patna,Electronics,Printers,4,1076.00,-38.00,-0.0353
+B-25610,2018-04-09,2018-04-01,YOGESH,Bihar,Patna,Clothing,Stole,4,107.00,-54.00,-0.5047
+B-25610,2018-04-09,2018-04-01,YOGESH,Bihar,Patna,Electronics,Accessories,5,68.00,-55.00,-0.8088
+B-25610,2018-04-09,2018-04-01,YOGESH,Bihar,Patna,Electronics,Printers,6,781.00,-594.00,-0.7606
+B-25610,2018-04-09,2018-04-01,YOGESH,Bihar,Patna,Clothing,Saree,3,43.00,0.00,0.0000
+B-25610,2018-04-09,2018-04-01,YOGESH,Bihar,Patna,Furniture,Furnishings,2,30.00,-5.00,-0.1667
+B-25611,2018-04-11,2018-04-01,ANITA,Kerala,Thiruvananthapuram,Clothing,Saree,2,160.00,-59.00,-0.3688
+B-25612,2018-04-12,2018-04-01,SHRICHAND,Punjab,Chandigarh,Furniture,Chairs,2,259.00,-55.00,-0.2124
+B-25613,2018-04-12,2018-04-01,MUKESH,Haryana,Chandigarh,Clothing,Saree,9,1603.00,0.00,0.0000
+B-25614,2018-04-13,2018-04-01,VANDANA,Himachal Pradesh,Shimla,Furniture,Bookcases,4,494.00,54.00,0.1093
+B-25614,2018-04-13,2018-04-01,VANDANA,Himachal Pradesh,Shimla,Electronics,Electronic Games,2,98.00,-12.00,-0.1224
+B-25615,2018-04-15,2018-04-01,BHAVNA,Sikkim,Gangtok,Clothing,Hankerchief,5,68.00,20.00,0.2941
+B-25616,2018-04-15,2018-04-01,KANAK,Goa,Goa,Clothing,Hankerchief,5,42.00,12.00,0.2857
+B-25616,2018-04-15,2018-04-01,KANAK,Goa,Goa,Clothing,Stole,5,116.00,-56.00,-0.4828
+B-25616,2018-04-15,2018-04-01,KANAK,Goa,Goa,Clothing,Hankerchief,3,22.00,-2.00,-0.0909
+B-25616,2018-04-15,2018-04-01,KANAK,Goa,Goa,Clothing,Hankerchief,3,14.00,-2.00,-0.1429
+B-25617,2018-04-17,2018-04-01,SAGAR,Nagaland,Kohima,Electronics,Electronic Games,5,305.00,-270.00,-0.8852
+B-25618,2018-04-18,2018-04-01,MANJU,Andhra Pradesh,Hyderabad,Furniture,Bookcases,1,362.00,127.00,0.3508
+B-25618,2018-04-18,2018-04-01,MANJU,Andhra Pradesh,Hyderabad,Clothing,Hankerchief,2,12.00,0.00,0.0000
+B-25619,2018-04-18,2018-04-01,RAMESH,Gujarat,Ahmedabad,Clothing,Saree,8,353.00,90.00,0.2550
+B-25620,2018-04-20,2018-04-01,SARITA,Maharashtra,Pune,Electronics,Printers,1,193.00,46.00,0.2383
+B-25621,2018-04-20,2018-04-01,DEEPAK,Madhya Pradesh,Bhopal,Electronics,Electronic Games,5,233.00,-10.00,-0.0429
+B-25621,2018-04-20,2018-04-01,DEEPAK,Madhya Pradesh,Bhopal,Electronics,Electronic Games,3,228.00,63.00,0.2763
+B-25621,2018-04-20,2018-04-01,DEEPAK,Madhya Pradesh,Bhopal,Electronics,Phones,3,333.00,-15.00,-0.0450
+B-25622,2018-04-22,2018-04-01,MONISHA,Rajasthan,Jaipur,Clothing,Saree,3,534.00,0.00,0.0000
+B-25623,2018-04-22,2018-04-01,ATHARV,West Bengal,Kolkata,Clothing,Stole,4,53.00,1.00,0.0189
+B-25623,2018-04-22,2018-04-01,ATHARV,West Bengal,Kolkata,Clothing,Stole,3,158.00,69.00,0.4367
+B-25623,2018-04-22,2018-04-01,ATHARV,West Bengal,Kolkata,Clothing,Saree,4,149.00,-87.00,-0.5839
+B-25623,2018-04-22,2018-04-01,ATHARV,West Bengal,Kolkata,Clothing,Stole,2,105.00,20.00,0.1905
+B-25624,2018-04-22,2018-04-01,VINI,Karnataka,Bengaluru,Clothing,Hankerchief,3,26.00,12.00,0.4615
+B-25625,2018-04-23,2018-04-01,PINKY,Jammu And Kashmir,Kashmir,Clothing,Hankerchief,2,97.00,29.00,0.2990
+B-25625,2018-04-23,2018-04-01,PINKY,Jammu And Kashmir,Kashmir,Clothing,Leggings,3,59.00,30.00,0.5085
+B-25625,2018-04-23,2018-04-01,PINKY,Jammu And Kashmir,Kashmir,Clothing,Saree,5,635.00,-349.00,-0.5496
+B-25626,2018-04-23,2018-04-01,BHISHM,Maharashtra,Mumbai,Electronics,Phones,1,46.00,-14.00,-0.3043
+B-25626,2018-04-23,2018-04-01,BHISHM,Maharashtra,Mumbai,Furniture,Chairs,3,1103.00,-276.00,-0.2502
+B-25627,2018-04-23,2018-04-01,HITIKA,Madhya Pradesh,Indore,Clothing,Stole,4,55.00,-39.00,-0.7091
+B-25628,2018-04-24,2018-04-01,POOJA,Bihar,Patna,Clothing,Skirt,4,45.00,13.00,0.2889
+B-25628,2018-04-24,2018-04-01,POOJA,Bihar,Patna,Clothing,Saree,4,24.00,-9.00,-0.3750
+B-25628,2018-04-24,2018-04-01,POOJA,Bihar,Patna,Furniture,Furnishings,2,35.00,-8.00,-0.2286
+B-25629,2018-04-24,2018-04-01,HEMANT,Kerala,Thiruvananthapuram,Clothing,Trousers,3,1560.00,421.00,0.2699
+B-25630,2018-04-24,2018-04-01,SAHIL,Punjab,Chandigarh,Clothing,Stole,5,133.00,12.00,0.0902
+B-25630,2018-04-24,2018-04-01,SAHIL,Punjab,Chandigarh,Clothing,Kurti,5,114.00,-39.00,-0.3421
+B-25630,2018-04-24,2018-04-01,SAHIL,Punjab,Chandigarh,Electronics,Phones,2,143.00,-129.00,-0.9021
+B-25630,2018-04-24,2018-04-01,SAHIL,Punjab,Chandigarh,Clothing,Stole,3,40.00,-7.00,-0.1750
+B-25630,2018-04-24,2018-04-01,SAHIL,Punjab,Chandigarh,Clothing,T-Shirt,4,34.00,-22.00,-0.6471
+B-25630,2018-04-24,2018-04-01,SAHIL,Punjab,Chandigarh,Clothing,Kurti,2,42.00,-26.00,-0.6190
+B-25631,2018-04-24,2018-04-01,RITU,Haryana,Chandigarh,Furniture,Furnishings,2,89.00,-89.00,-1.0000
+B-25632,2018-04-25,2018-04-01,MANISH,Himachal Pradesh,Shimla,Clothing,Leggings,2,19.00,-2.00,-0.1053
+B-25633,2018-04-26,2018-04-01,AMIT,Sikkim,Gangtok,Electronics,Phones,4,249.00,-130.00,-0.5221
+B-25633,2018-04-26,2018-04-01,AMIT,Sikkim,Gangtok,Clothing,Saree,4,711.00,-8.00,-0.0113
+B-25633,2018-04-26,2018-04-01,AMIT,Sikkim,Gangtok,Clothing,Trousers,2,496.00,-79.00,-0.1593
+B-25634,2018-04-26,2018-04-01,SANJAY,Goa,Goa,Furniture,Chairs,3,389.00,-83.00,-0.2134
+B-25635,2018-04-26,2018-04-01,NIDHI,Nagaland,Kohima,Clothing,Hankerchief,3,40.00,16.00,0.4000
+B-25635,2018-04-26,2018-04-01,NIDHI,Nagaland,Kohima,Clothing,Skirt,2,23.00,2.00,0.0870
+B-25635,2018-04-26,2018-04-01,NIDHI,Nagaland,Kohima,Clothing,Saree,3,382.00,30.00,0.0785
+B-25636,2018-04-26,2018-04-01,NISHI,Maharashtra,Mumbai,Clothing,Saree,5,637.00,113.00,0.1774
+B-25637,2018-04-26,2018-04-01,ASHMI,Madhya Pradesh,Indore,Clothing,Shirt,3,117.00,14.00,0.1197
+B-25638,2018-04-26,2018-04-01,PARTH,Maharashtra,Pune,Furniture,Bookcases,3,182.00,-11.00,-0.0604
+B-25638,2018-04-26,2018-04-01,PARTH,Maharashtra,Pune,Furniture,Furnishings,8,880.00,97.00,0.1102
+B-25638,2018-04-26,2018-04-01,PARTH,Maharashtra,Pune,Clothing,Hankerchief,3,154.00,39.00,0.2532
+B-25638,2018-04-26,2018-04-01,PARTH,Maharashtra,Pune,Electronics,Printers,3,816.00,-96.00,-0.1176
+B-25639,2018-04-27,2018-04-01,LISHA,Madhya Pradesh,Bhopal,Electronics,Phones,3,1629.00,-153.00,-0.0939
+B-25640,2018-04-27,2018-04-01,PARIDHI,Rajasthan,Jaipur,Clothing,Trousers,2,68.00,-62.00,-0.9118
+B-25640,2018-04-27,2018-04-01,PARIDHI,Rajasthan,Jaipur,Clothing,Hankerchief,13,314.00,-239.00,-0.7611
+B-25640,2018-04-27,2018-04-01,PARIDHI,Rajasthan,Jaipur,Clothing,Saree,4,122.00,-47.00,-0.3852
+B-25641,2018-04-27,2018-04-01,PARISHI,West Bengal,Kolkata,Furniture,Furnishings,1,22.00,-6.00,-0.2727
+B-25642,2018-04-28,2018-04-01,AJAY,Karnataka,Bengaluru,Clothing,Shirt,11,434.00,26.00,0.0599
+B-25643,2018-04-29,2018-04-01,KIRTI,Jammu And Kashmir,Kashmir,Furniture,Bookcases,8,1061.00,-36.00,-0.0339
+B-25643,2018-04-29,2018-04-01,KIRTI,Jammu And Kashmir,Kashmir,Clothing,Hankerchief,2,50.00,-44.00,-0.8800
+B-25643,2018-04-29,2018-04-01,KIRTI,Jammu And Kashmir,Kashmir,Clothing,Shirt,4,37.00,-23.00,-0.6216
+B-25643,2018-04-29,2018-04-01,KIRTI,Jammu And Kashmir,Kashmir,Electronics,Electronic Games,2,263.00,-63.00,-0.2395
+B-25643,2018-04-29,2018-04-01,KIRTI,Jammu And Kashmir,Kashmir,Electronics,Electronic Games,1,36.00,-7.00,-0.1944
+B-25644,2018-04-30,2018-04-01,MAYANK,Maharashtra,Mumbai,Furniture,Furnishings,8,76.00,-92.00,-1.2105
+B-25645,2018-05-01,2018-05-01,YAANVI,Madhya Pradesh,Indore,Electronics,Phones,4,273.00,-87.00,-0.3187
+B-25645,2018-05-01,2018-05-01,YAANVI,Madhya Pradesh,Indore,Clothing,T-Shirt,4,86.00,0.00,0.0000
+B-25645,2018-05-01,2018-05-01,YAANVI,Madhya Pradesh,Indore,Electronics,Printers,1,133.00,-42.00,-0.3158
+B-25645,2018-05-01,2018-05-01,YAANVI,Madhya Pradesh,Indore,Electronics,Phones,5,183.00,-66.00,-0.3607
+B-25646,2018-05-01,2018-05-01,SONAL,Bihar,Patna,Clothing,Saree,2,20.00,-8.00,-0.4000
+B-25647,2018-05-03,2018-05-01,SHARDA,Kerala,Thiruvananthapuram,Clothing,Saree,4,42.00,-6.00,-0.1429
+B-25648,2018-05-04,2018-05-01,ADITYA,Punjab,Chandigarh,Electronics,Phones,1,100.00,-23.00,-0.2300
+B-25648,2018-05-04,2018-05-01,ADITYA,Punjab,Chandigarh,Clothing,T-Shirt,1,30.00,13.00,0.4333
+B-25648,2018-05-04,2018-05-01,ADITYA,Punjab,Chandigarh,Clothing,Saree,4,55.00,-26.00,-0.4727
+B-25648,2018-05-04,2018-05-01,ADITYA,Punjab,Chandigarh,Clothing,Saree,4,130.00,-41.00,-0.3154
+B-25649,2018-05-05,2018-05-01,RACHNA,Haryana,Chandigarh,Clothing,Stole,2,27.00,-25.00,-0.9259
+B-25650,2018-05-06,2018-05-01,CHIRAG,Maharashtra,Mumbai,Electronics,Printers,2,245.00,-78.00,-0.3184
+B-25650,2018-05-06,2018-05-01,CHIRAG,Maharashtra,Mumbai,Clothing,Saree,2,211.00,-105.00,-0.4976
+B-25650,2018-05-06,2018-05-01,CHIRAG,Maharashtra,Mumbai,Clothing,Saree,2,31.00,-2.00,-0.0645
+B-25650,2018-05-06,2018-05-01,CHIRAG,Maharashtra,Mumbai,Clothing,Stole,2,28.00,-26.00,-0.9286
+B-25650,2018-05-06,2018-05-01,CHIRAG,Maharashtra,Mumbai,Clothing,Saree,5,512.00,-225.00,-0.4395
+B-25650,2018-05-06,2018-05-01,CHIRAG,Maharashtra,Mumbai,Electronics,Electronic Games,5,925.00,-447.00,-0.4832
+B-25650,2018-05-06,2018-05-01,CHIRAG,Maharashtra,Mumbai,Clothing,Saree,2,238.00,20.00,0.0840
+B-25650,2018-05-06,2018-05-01,CHIRAG,Maharashtra,Mumbai,Electronics,Phones,8,351.00,-47.00,-0.1339
+B-25650,2018-05-06,2018-05-01,CHIRAG,Maharashtra,Mumbai,Clothing,Trousers,3,269.00,111.00,0.4126
+B-25651,2018-05-07,2018-05-01,ANURAG,Madhya Pradesh,Indore,Furniture,Bookcases,4,200.00,-60.00,-0.3000
+B-25651,2018-05-07,2018-05-01,ANURAG,Madhya Pradesh,Indore,Clothing,Stole,3,44.00,-8.00,-0.1818
+B-25651,2018-05-07,2018-05-01,ANURAG,Madhya Pradesh,Indore,Clothing,Leggings,1,7.00,0.00,0.0000
+B-25651,2018-05-07,2018-05-01,ANURAG,Madhya Pradesh,Indore,Clothing,Skirt,2,11.00,-4.00,-0.3636
+B-25651,2018-05-07,2018-05-01,ANURAG,Madhya Pradesh,Indore,Clothing,T-Shirt,2,16.00,-10.00,-0.6250
+B-25651,2018-05-07,2018-05-01,ANURAG,Madhya Pradesh,Indore,Furniture,Chairs,3,172.00,-103.00,-0.5988
+B-25651,2018-05-07,2018-05-01,ANURAG,Madhya Pradesh,Indore,Clothing,Shirt,1,49.00,3.00,0.0612
+B-25651,2018-05-07,2018-05-01,ANURAG,Madhya Pradesh,Indore,Furniture,Chairs,7,823.00,-18.00,-0.0219
+B-25651,2018-05-07,2018-05-01,ANURAG,Madhya Pradesh,Indore,Clothing,Saree,1,23.00,4.00,0.1739
+B-25651,2018-05-07,2018-05-01,ANURAG,Madhya Pradesh,Indore,Clothing,Saree,4,457.00,-41.00,-0.0897
+B-25652,2018-05-08,2018-05-01,TUSHINA,Goa,Goa,Clothing,Skirt,7,24.00,-21.00,-0.8750
+B-25652,2018-05-08,2018-05-01,TUSHINA,Goa,Goa,Clothing,Hankerchief,5,25.00,-2.00,-0.0800
+B-25652,2018-05-08,2018-05-01,TUSHINA,Goa,Goa,Electronics,Accessories,3,174.00,-70.00,-0.4023
+B-25652,2018-05-08,2018-05-01,TUSHINA,Goa,Goa,Clothing,Saree,3,206.00,-206.00,-1.0000
+B-25652,2018-05-08,2018-05-01,TUSHINA,Goa,Goa,Clothing,Leggings,3,21.00,-13.00,-0.6190
+B-25652,2018-05-08,2018-05-01,TUSHINA,Goa,Goa,Clothing,Leggings,4,34.00,-6.00,-0.1765
+B-25652,2018-05-08,2018-05-01,TUSHINA,Goa,Goa,Clothing,Hankerchief,2,9.00,-6.00,-0.6667
+B-25653,2018-05-08,2018-05-01,FARAH,Nagaland,Kohima,Electronics,Printers,8,1279.00,-640.00,-0.5004
+B-25653,2018-05-08,2018-05-01,FARAH,Nagaland,Kohima,Clothing,Saree,2,28.00,-3.00,-0.1071
+B-25653,2018-05-08,2018-05-01,FARAH,Nagaland,Kohima,Electronics,Phones,7,427.00,-50.00,-0.1171
+B-25653,2018-05-08,2018-05-01,FARAH,Nagaland,Kohima,Electronics,Accessories,3,168.00,-10.00,-0.0595
+B-25653,2018-05-08,2018-05-01,FARAH,Nagaland,Kohima,Furniture,Chairs,8,1327.00,318.00,0.2396
+B-25653,2018-05-08,2018-05-01,FARAH,Nagaland,Kohima,Electronics,Phones,5,195.00,-117.00,-0.6000
+B-25653,2018-05-08,2018-05-01,FARAH,Nagaland,Kohima,Electronics,Accessories,1,115.00,25.00,0.2174
+B-25653,2018-05-08,2018-05-01,FARAH,Nagaland,Kohima,Electronics,Printers,3,668.00,-31.00,-0.0464
+B-25653,2018-05-08,2018-05-01,FARAH,Nagaland,Kohima,Electronics,Accessories,8,227.00,102.00,0.4493
+B-25654,2018-05-10,2018-05-01,SABAH,Maharashtra,Mumbai,Clothing,Hankerchief,3,34.00,12.00,0.3529
+B-25654,2018-05-10,2018-05-01,SABAH,Maharashtra,Mumbai,Clothing,Saree,2,229.00,-23.00,-0.1004
+B-25654,2018-05-10,2018-05-01,SABAH,Maharashtra,Mumbai,Clothing,Saree,3,54.00,-3.00,-0.0556
+B-25654,2018-05-10,2018-05-01,SABAH,Maharashtra,Mumbai,Electronics,Electronic Games,2,269.00,-86.00,-0.3197
+B-25654,2018-05-10,2018-05-01,SABAH,Maharashtra,Mumbai,Furniture,Furnishings,3,122.00,-21.00,-0.1721
+B-25654,2018-05-10,2018-05-01,SABAH,Maharashtra,Mumbai,Clothing,Stole,2,105.00,46.00,0.4381
+B-25654,2018-05-10,2018-05-01,SABAH,Maharashtra,Mumbai,Electronics,Printers,3,450.00,-90.00,-0.2000
+B-25654,2018-05-10,2018-05-01,SABAH,Maharashtra,Mumbai,Furniture,Furnishings,3,121.00,-17.00,-0.1405
+B-25655,2018-05-11,2018-05-01,NIDA,Madhya Pradesh,Indore,Clothing,Hankerchief,3,44.00,-26.00,-0.5909
+B-25655,2018-05-11,2018-05-01,NIDA,Madhya Pradesh,Indore,Clothing,Hankerchief,3,7.00,-4.00,-0.5714
+B-25655,2018-05-11,2018-05-01,NIDA,Madhya Pradesh,Indore,Clothing,Saree,9,396.00,-31.00,-0.0783
+B-25655,2018-05-11,2018-05-01,NIDA,Madhya Pradesh,Indore,Clothing,Trousers,2,97.00,-62.00,-0.6392
+B-25655,2018-05-11,2018-05-01,NIDA,Madhya Pradesh,Indore,Clothing,Saree,4,110.00,-68.00,-0.6182
+B-25655,2018-05-11,2018-05-01,NIDA,Madhya Pradesh,Indore,Furniture,Chairs,7,312.00,-312.00,-1.0000
+B-25655,2018-05-11,2018-05-01,NIDA,Madhya Pradesh,Indore,Clothing,Skirt,2,9.00,-6.00,-0.6667
+B-25655,2018-05-11,2018-05-01,NIDA,Madhya Pradesh,Indore,Clothing,Hankerchief,1,6.00,-3.00,-0.5000
+B-25655,2018-05-11,2018-05-01,NIDA,Madhya Pradesh,Indore,Clothing,Skirt,8,74.00,23.00,0.3108
+B-25656,2018-05-11,2018-05-01,PRIYANKA,Maharashtra,Pune,Clothing,Saree,3,534.00,0.00,0.0000
+B-25656,2018-05-11,2018-05-01,PRIYANKA,Maharashtra,Pune,Clothing,Stole,5,30.00,-5.00,-0.1667
+B-25656,2018-05-11,2018-05-01,PRIYANKA,Maharashtra,Pune,Clothing,Saree,2,61.00,-23.00,-0.3770
+B-25656,2018-05-11,2018-05-01,PRIYANKA,Maharashtra,Pune,Clothing,Hankerchief,1,6.00,3.00,0.5000
+B-25656,2018-05-11,2018-05-01,PRIYANKA,Maharashtra,Pune,Clothing,Hankerchief,2,24.00,-1.00,-0.0417
+B-25656,2018-05-11,2018-05-01,PRIYANKA,Maharashtra,Pune,Clothing,Hankerchief,2,56.00,18.00,0.3214
+B-25656,2018-05-11,2018-05-01,PRIYANKA,Maharashtra,Pune,Clothing,Saree,2,406.00,126.00,0.3103
+B-25656,2018-05-11,2018-05-01,PRIYANKA,Maharashtra,Pune,Electronics,Electronic Games,2,624.00,37.00,0.0593
+B-25656,2018-05-11,2018-05-01,PRIYANKA,Maharashtra,Pune,Clothing,Skirt,9,101.00,18.00,0.1782
+B-25656,2018-05-11,2018-05-01,PRIYANKA,Maharashtra,Pune,Clothing,Saree,7,1389.00,680.00,0.4896
+B-25656,2018-05-11,2018-05-01,PRIYANKA,Maharashtra,Pune,Electronics,Printers,5,651.00,169.00,0.2596
+B-25656,2018-05-11,2018-05-01,PRIYANKA,Maharashtra,Pune,Clothing,Hankerchief,3,13.00,-1.00,-0.0769
+B-25657,2018-05-13,2018-05-01,TULIKA,Madhya Pradesh,Bhopal,Electronics,Electronic Games,4,1021.00,-48.00,-0.0470
+B-25657,2018-05-13,2018-05-01,TULIKA,Madhya Pradesh,Bhopal,Clothing,Saree,5,32.00,-22.00,-0.6875
+B-25657,2018-05-13,2018-05-01,TULIKA,Madhya Pradesh,Bhopal,Electronics,Phones,6,332.00,-43.00,-0.1295
+B-25657,2018-05-13,2018-05-01,TULIKA,Madhya Pradesh,Bhopal,Furniture,Chairs,4,288.00,-180.00,-0.6250
+B-25658,2018-05-14,2018-05-01,SHEFALI,Rajasthan,Jaipur,Clothing,T-Shirt,2,27.00,9.00,0.3333
+B-25659,2018-05-15,2018-05-01,SANSKRITI,West Bengal,Kolkata,Clothing,T-Shirt,7,148.00,72.00,0.4865
+B-25660,2018-05-16,2018-05-01,SHRUTI,Karnataka,Bengaluru,Clothing,Saree,3,245.00,-78.00,-0.3184
+B-25661,2018-05-17,2018-05-01,SUBHASHREE,Jammu And Kashmir,Kashmir,Clothing,Hankerchief,3,19.00,-15.00,-0.7895
+B-25661,2018-05-17,2018-05-01,SUBHASHREE,Jammu And Kashmir,Kashmir,Furniture,Chairs,3,224.00,-81.00,-0.3616
+B-25661,2018-05-17,2018-05-01,SUBHASHREE,Jammu And Kashmir,Kashmir,Furniture,Chairs,2,58.00,-42.00,-0.7241
+B-25661,2018-05-17,2018-05-01,SUBHASHREE,Jammu And Kashmir,Kashmir,Furniture,Chairs,5,145.00,-104.00,-0.7172
+B-25661,2018-05-17,2018-05-01,SUBHASHREE,Jammu And Kashmir,Kashmir,Furniture,Chairs,2,55.00,-33.00,-0.6000
+B-25661,2018-05-17,2018-05-01,SUBHASHREE,Jammu And Kashmir,Kashmir,Clothing,Hankerchief,2,7.00,-1.00,-0.1429
+B-25662,2018-05-17,2018-05-01,SWETA,Maharashtra,Mumbai,Clothing,T-Shirt,2,24.00,-2.00,-0.0833
+B-25662,2018-05-17,2018-05-01,SWETA,Maharashtra,Mumbai,Electronics,Electronic Games,1,86.00,-21.00,-0.2442
+B-25662,2018-05-17,2018-05-01,SWETA,Maharashtra,Mumbai,Furniture,Furnishings,11,385.00,-77.00,-0.2000
+B-25663,2018-05-19,2018-05-01,POURNAMASI,Madhya Pradesh,Indore,Electronics,Printers,2,294.00,138.00,0.4694
+B-25664,2018-05-20,2018-05-01,PRATYUSMITA,Bihar,Patna,Electronics,Phones,4,444.00,-200.00,-0.4505
+B-25664,2018-05-20,2018-05-01,PRATYUSMITA,Bihar,Patna,Electronics,Phones,2,785.00,52.00,0.0662
+B-25664,2018-05-20,2018-05-01,PRATYUSMITA,Bihar,Patna,Electronics,Phones,2,258.00,-27.00,-0.1047
+B-25664,2018-05-20,2018-05-01,PRATYUSMITA,Bihar,Patna,Furniture,Bookcases,1,83.00,-48.00,-0.5783
+B-25665,2018-05-21,2018-05-01,CHAYANIKA,Kerala,Thiruvananthapuram,Electronics,Accessories,4,166.00,-113.00,-0.6807
+B-25666,2018-05-22,2018-05-01,TANVI,Punjab,Chandigarh,Electronics,Electronic Games,7,934.00,-916.00,-0.9807
+B-25667,2018-05-23,2018-05-01,ANJALI,Haryana,Chandigarh,Clothing,Hankerchief,4,11.00,-2.00,-0.1818
+B-25667,2018-05-23,2018-05-01,ANJALI,Haryana,Chandigarh,Clothing,Skirt,5,41.00,6.00,0.1463
+B-25667,2018-05-23,2018-05-01,ANJALI,Haryana,Chandigarh,Clothing,Saree,3,344.00,-34.00,-0.0988
+B-25667,2018-05-23,2018-05-01,ANJALI,Haryana,Chandigarh,Electronics,Printers,8,1030.00,206.00,0.2000
+B-25667,2018-05-23,2018-05-01,ANJALI,Haryana,Chandigarh,Furniture,Bookcases,4,516.00,69.00,0.1337
+B-25668,2018-05-24,2018-05-01,RHEA,Himachal Pradesh,Shimla,Furniture,Furnishings,3,123.00,17.00,0.1382
+B-25669,2018-05-25,2018-05-01,PIYALI,Sikkim,Gangtok,Furniture,Tables,2,610.00,-66.00,-0.1082
+B-25670,2018-05-25,2018-05-01,CHARIKA,Goa,Goa,Clothing,Stole,3,74.00,29.00,0.3919
+B-25670,2018-05-25,2018-05-01,CHARIKA,Goa,Goa,Clothing,Hankerchief,2,24.00,1.00,0.0417
+B-25670,2018-05-25,2018-05-01,CHARIKA,Goa,Goa,Clothing,Hankerchief,1,14.00,2.00,0.1429
+B-25670,2018-05-25,2018-05-01,CHARIKA,Goa,Goa,Furniture,Bookcases,2,656.00,-36.00,-0.0549
+B-25671,2018-05-27,2018-05-01,MITALI,Nagaland,Kohima,Clothing,Trousers,3,832.00,0.00,0.0000
+B-25672,2018-05-28,2018-05-01,AKANKSHA,Andhra Pradesh,Hyderabad,Clothing,Stole,1,27.00,-15.00,-0.5556
+B-25673,2018-05-28,2018-05-01,ARSHEEN,Gujarat,Ahmedabad,Clothing,Saree,5,143.00,-124.00,-0.8671
+B-25673,2018-05-28,2018-05-01,ARSHEEN,Gujarat,Ahmedabad,Clothing,Saree,5,44.00,-17.00,-0.3864
+B-25673,2018-05-28,2018-05-01,ARSHEEN,Gujarat,Ahmedabad,Clothing,Shirt,4,45.00,-2.00,-0.0444
+B-25673,2018-05-28,2018-05-01,ARSHEEN,Gujarat,Ahmedabad,Clothing,Saree,1,16.00,-1.00,-0.0625
+B-25673,2018-05-28,2018-05-01,ARSHEEN,Gujarat,Ahmedabad,Clothing,T-Shirt,3,37.00,-5.00,-0.1351
+B-25674,2018-05-28,2018-05-01,MAHIMA,Maharashtra,Pune,Clothing,Skirt,5,17.00,-12.00,-0.7059
+B-25675,2018-05-31,2018-05-01,SHREYA,Madhya Pradesh,Bhopal,Clothing,Saree,9,929.00,-93.00,-0.1001
+B-25676,2018-06-01,2018-06-01,CHANDNI,Rajasthan,Jaipur,Electronics,Electronic Games,4,342.00,-103.00,-0.3012
+B-25676,2018-06-01,2018-06-01,CHANDNI,Rajasthan,Jaipur,Clothing,Trousers,5,1263.00,-56.00,-0.0443
+B-25676,2018-06-01,2018-06-01,CHANDNI,Rajasthan,Jaipur,Furniture,Tables,2,674.00,-187.00,-0.2774
+B-25676,2018-06-01,2018-06-01,CHANDNI,Rajasthan,Jaipur,Clothing,Shirt,3,32.00,6.00,0.1875
+B-25676,2018-06-01,2018-06-01,CHANDNI,Rajasthan,Jaipur,Clothing,Shirt,4,79.00,36.00,0.4557
+B-25677,2018-06-02,2018-06-01,EKTA,West Bengal,Kolkata,Electronics,Accessories,1,20.00,-2.00,-0.1000
+B-25678,2018-06-03,2018-06-01,BATHINA,Karnataka,Bengaluru,Clothing,Saree,3,64.00,-7.00,-0.1094
+B-25678,2018-06-03,2018-06-01,BATHINA,Karnataka,Bengaluru,Clothing,Skirt,2,7.00,-3.00,-0.4286
+B-25678,2018-06-03,2018-06-01,BATHINA,Karnataka,Bengaluru,Electronics,Phones,1,327.00,-39.00,-0.1193
+B-25678,2018-06-03,2018-06-01,BATHINA,Karnataka,Bengaluru,Clothing,Shirt,2,27.00,-25.00,-0.9259
+B-25679,2018-06-04,2018-06-01,AVNI,Maharashtra,Mumbai,Clothing,Saree,1,76.00,-50.00,-0.6579
+B-25680,2018-06-04,2018-06-01,AAYUSHI,Madhya Pradesh,Indore,Clothing,Saree,3,73.00,-25.00,-0.3425
+B-25681,2018-06-04,2018-06-01,BHAWNA,Madhya Pradesh,Indore,Electronics,Accessories,3,68.00,-27.00,-0.3971
+B-25681,2018-06-04,2018-06-01,BHAWNA,Madhya Pradesh,Indore,Clothing,Trousers,7,523.00,204.00,0.3901
+B-25681,2018-06-04,2018-06-01,BHAWNA,Madhya Pradesh,Indore,Clothing,Saree,1,44.00,-3.00,-0.0682
+B-25681,2018-06-04,2018-06-01,BHAWNA,Madhya Pradesh,Indore,Furniture,Chairs,2,243.00,-14.00,-0.0576
+B-25681,2018-06-04,2018-06-01,BHAWNA,Madhya Pradesh,Indore,Electronics,Phones,3,1625.00,-77.00,-0.0474
+B-25681,2018-06-04,2018-06-01,BHAWNA,Madhya Pradesh,Indore,Electronics,Electronic Games,7,1096.00,-658.00,-0.6004
+B-25682,2018-06-07,2018-06-01,KRUTIKA,Bihar,Patna,Electronics,Phones,11,545.00,-73.00,-0.1339
+B-25683,2018-06-08,2018-06-01,SHREYA,Kerala,Thiruvananthapuram,Electronics,Printers,3,433.00,26.00,0.0600
+B-25683,2018-06-08,2018-06-01,SHREYA,Kerala,Thiruvananthapuram,Electronics,Phones,4,245.00,-3.00,-0.0122
+B-25683,2018-06-08,2018-06-01,SHREYA,Kerala,Thiruvananthapuram,Furniture,Furnishings,3,155.00,56.00,0.3613
+B-25683,2018-06-08,2018-06-01,SHREYA,Kerala,Thiruvananthapuram,Clothing,Stole,5,148.00,52.00,0.3514
+B-25683,2018-06-08,2018-06-01,SHREYA,Kerala,Thiruvananthapuram,Clothing,Saree,6,86.00,-55.00,-0.6395
+B-25684,2018-06-09,2018-06-01,SAMIKSHA,Maharashtra,Mumbai,Furniture,Chairs,2,134.00,42.00,0.3134
+B-25685,2018-06-10,2018-06-01,SHEETAL,Madhya Pradesh,Indore,Furniture,Furnishings,2,51.00,7.00,0.1373
+B-25685,2018-06-10,2018-06-01,SHEETAL,Madhya Pradesh,Indore,Electronics,Phones,3,529.00,137.00,0.2590
+B-25685,2018-06-10,2018-06-01,SHEETAL,Madhya Pradesh,Indore,Furniture,Furnishings,3,264.00,-30.00,-0.1136
+B-25685,2018-06-10,2018-06-01,SHEETAL,Madhya Pradesh,Indore,Clothing,Shirt,4,45.00,-2.00,-0.0444
+B-25686,2018-06-11,2018-06-01,POOJA,Himachal Pradesh,Shimla,Clothing,Saree,2,381.00,-13.00,-0.0341
+B-25686,2018-06-11,2018-06-01,POOJA,Himachal Pradesh,Shimla,Electronics,Printers,3,332.00,-503.00,-1.5151
+B-25686,2018-06-11,2018-06-01,POOJA,Himachal Pradesh,Shimla,Furniture,Tables,6,1829.00,-56.00,-0.0306
+B-25687,2018-06-11,2018-06-01,SANJNA,Maharashtra,Mumbai,Clothing,Stole,1,17.00,6.00,0.3529
+B-25687,2018-06-11,2018-06-01,SANJNA,Maharashtra,Mumbai,Clothing,Saree,2,357.00,139.00,0.3894
+B-25687,2018-06-11,2018-06-01,SANJNA,Maharashtra,Mumbai,Clothing,T-Shirt,3,51.00,21.00,0.4118
+B-25687,2018-06-11,2018-06-01,SANJNA,Maharashtra,Mumbai,Clothing,Saree,5,387.00,-213.00,-0.5504
+B-25687,2018-06-11,2018-06-01,SANJNA,Maharashtra,Mumbai,Clothing,Kurti,4,14.00,-1.00,-0.0714
+B-25688,2018-06-11,2018-06-01,SWETHA,Madhya Pradesh,Indore,Clothing,Saree,5,352.00,-345.00,-0.9801
+B-25689,2018-06-14,2018-06-01,BHAGGYASREE,Maharashtra,Mumbai,Electronics,Electronic Games,3,469.00,-459.00,-0.9787
+B-25689,2018-06-14,2018-06-01,BHAGGYASREE,Maharashtra,Mumbai,Clothing,Stole,2,97.00,17.00,0.1753
+B-25689,2018-06-14,2018-06-01,BHAGGYASREE,Maharashtra,Mumbai,Clothing,Stole,3,149.00,36.00,0.2416
+B-25690,2018-06-15,2018-06-01,GUNJAN,Madhya Pradesh,Indore,Clothing,Skirt,3,31.00,10.00,0.3226
+B-25691,2018-06-16,2018-06-01,AKANCHA,Maharashtra,Mumbai,Clothing,Saree,4,714.00,56.00,0.0784
+B-25691,2018-06-16,2018-06-01,AKANCHA,Maharashtra,Mumbai,Clothing,Stole,3,75.00,-25.00,-0.3333
+B-25691,2018-06-16,2018-06-01,AKANCHA,Maharashtra,Mumbai,Clothing,Stole,3,17.00,-9.00,-0.5294
+B-25692,2018-06-17,2018-06-01,RASHMI,Madhya Pradesh,Indore,Furniture,Furnishings,7,141.00,28.00,0.1986
+B-25693,2018-06-18,2018-06-01,PARNA,Madhya Pradesh,Bhopal,Clothing,Hankerchief,9,76.00,-72.00,-0.9474
+B-25693,2018-06-18,2018-06-01,PARNA,Madhya Pradesh,Bhopal,Clothing,Saree,6,632.00,-316.00,-0.5000
+B-25693,2018-06-18,2018-06-01,PARNA,Madhya Pradesh,Bhopal,Clothing,Saree,6,32.00,-16.00,-0.5000
+B-25693,2018-06-18,2018-06-01,PARNA,Madhya Pradesh,Bhopal,Electronics,Phones,1,68.00,-30.00,-0.4412
+B-25693,2018-06-18,2018-06-01,PARNA,Madhya Pradesh,Bhopal,Clothing,T-Shirt,5,82.00,-39.00,-0.4756
+B-25693,2018-06-18,2018-06-01,PARNA,Madhya Pradesh,Bhopal,Electronics,Phones,1,72.00,-49.00,-0.6806
+B-25693,2018-06-18,2018-06-01,PARNA,Madhya Pradesh,Bhopal,Clothing,Skirt,2,13.00,-13.00,-1.0000
+B-25694,2018-06-18,2018-06-01,SUBHASMITA,Rajasthan,Jaipur,Clothing,T-Shirt,7,167.00,43.00,0.2575
+B-25695,2018-06-18,2018-06-01,SUHANI,West Bengal,Kolkata,Clothing,Shirt,9,171.00,14.00,0.0819
+B-25696,2018-06-21,2018-06-01,NOOPUR,Karnataka,Bengaluru,Electronics,Phones,3,117.00,-6.00,-0.0513
+B-25696,2018-06-21,2018-06-01,NOOPUR,Karnataka,Bengaluru,Clothing,Saree,1,116.00,-4.00,-0.0345
+B-25696,2018-06-21,2018-06-01,NOOPUR,Karnataka,Bengaluru,Electronics,Printers,3,887.00,80.00,0.0902
+B-25696,2018-06-21,2018-06-01,NOOPUR,Karnataka,Bengaluru,Clothing,Saree,4,275.00,-275.00,-1.0000
+B-25696,2018-06-21,2018-06-01,NOOPUR,Karnataka,Bengaluru,Clothing,Kurti,3,44.00,7.00,0.1591
+B-25696,2018-06-21,2018-06-01,NOOPUR,Karnataka,Bengaluru,Clothing,Saree,3,168.00,-9.00,-0.0536
+B-25697,2018-06-22,2018-06-01,VIJAY,Jammu And Kashmir,Kashmir,Electronics,Accessories,3,114.00,8.00,0.0702
+B-25697,2018-06-22,2018-06-01,VIJAY,Jammu And Kashmir,Kashmir,Electronics,Printers,8,1300.00,-16.00,-0.0123
+B-25697,2018-06-22,2018-06-01,VIJAY,Jammu And Kashmir,Kashmir,Clothing,Skirt,1,4.00,-3.00,-0.7500
+B-25697,2018-06-22,2018-06-01,VIJAY,Jammu And Kashmir,Kashmir,Electronics,Phones,1,73.00,-7.00,-0.0959
+B-25697,2018-06-22,2018-06-01,VIJAY,Jammu And Kashmir,Kashmir,Clothing,Stole,3,67.00,-42.00,-0.6269
+B-25697,2018-06-22,2018-06-01,VIJAY,Jammu And Kashmir,Kashmir,Electronics,Printers,5,322.00,-193.00,-0.5994
+B-25697,2018-06-22,2018-06-01,VIJAY,Jammu And Kashmir,Kashmir,Clothing,Trousers,3,115.00,-39.00,-0.3391
+B-25698,2018-06-23,2018-06-01,AMISHA,Tamil Nadu,Chennai,Clothing,Kurti,5,87.00,-83.00,-0.9540
+B-25698,2018-06-23,2018-06-01,AMISHA,Tamil Nadu,Chennai,Clothing,Hankerchief,4,27.00,-6.00,-0.2222
+B-25698,2018-06-23,2018-06-01,AMISHA,Tamil Nadu,Chennai,Clothing,Saree,3,207.00,-153.00,-0.7391
+B-25698,2018-06-23,2018-06-01,AMISHA,Tamil Nadu,Chennai,Furniture,Chairs,8,516.00,-392.00,-0.7597
+B-25698,2018-06-23,2018-06-01,AMISHA,Tamil Nadu,Chennai,Clothing,Hankerchief,1,7.00,-2.00,-0.2857
+B-25698,2018-06-23,2018-06-01,AMISHA,Tamil Nadu,Chennai,Electronics,Phones,2,65.00,-16.00,-0.2462
+B-25699,2018-06-24,2018-06-01,KRITIKA,Uttar Pradesh,Lucknow,Furniture,Furnishings,1,20.00,-22.00,-1.1000
+B-25699,2018-06-24,2018-06-01,KRITIKA,Uttar Pradesh,Lucknow,Clothing,Stole,2,49.00,-31.00,-0.6327
+B-25699,2018-06-24,2018-06-01,KRITIKA,Uttar Pradesh,Lucknow,Clothing,Leggings,5,34.00,-13.00,-0.3824
+B-25699,2018-06-24,2018-06-01,KRITIKA,Uttar Pradesh,Lucknow,Electronics,Accessories,1,21.00,-5.00,-0.2381
+B-25700,2018-06-25,2018-06-01,SHUBHI,Maharashtra,Mumbai,Clothing,Shirt,5,129.00,-75.00,-0.5814
+B-25700,2018-06-25,2018-06-01,SHUBHI,Maharashtra,Mumbai,Clothing,Stole,3,44.00,-32.00,-0.7273
+B-25700,2018-06-25,2018-06-01,SHUBHI,Maharashtra,Mumbai,Clothing,Hankerchief,2,7.00,-3.00,-0.4286
+B-25701,2018-06-26,2018-06-01,MAITHILEE,Madhya Pradesh,Indore,Clothing,Skirt,2,10.00,-8.00,-0.8000
+B-25701,2018-06-26,2018-06-01,MAITHILEE,Madhya Pradesh,Indore,Clothing,Shirt,3,33.00,-29.00,-0.8788
+B-25701,2018-06-26,2018-06-01,MAITHILEE,Madhya Pradesh,Indore,Furniture,Chairs,2,98.00,-45.00,-0.4592
+B-25701,2018-06-26,2018-06-01,MAITHILEE,Madhya Pradesh,Indore,Clothing,Hankerchief,5,33.00,-12.00,-0.3636
+B-25702,2018-06-27,2018-06-01,SHAILY,Maharashtra,Mumbai,Clothing,Shirt,3,75.00,0.00,0.0000
+B-25702,2018-06-27,2018-06-01,SHAILY,Maharashtra,Mumbai,Furniture,Chairs,9,424.00,-17.00,-0.0401
+B-25702,2018-06-27,2018-06-01,SHAILY,Maharashtra,Mumbai,Clothing,Saree,4,31.00,-3.00,-0.0968
+B-25702,2018-06-27,2018-06-01,SHAILY,Maharashtra,Mumbai,Furniture,Tables,3,941.00,-203.00,-0.2157
+B-25702,2018-06-27,2018-06-01,SHAILY,Maharashtra,Mumbai,Clothing,Saree,3,306.00,-147.00,-0.4804
+B-25703,2018-06-28,2018-06-01,EKTA,Madhya Pradesh,Indore,Furniture,Furnishings,2,42.00,-23.00,-0.5476
+B-25703,2018-06-28,2018-06-01,EKTA,Madhya Pradesh,Indore,Clothing,Stole,2,17.00,-3.00,-0.1765
+B-25703,2018-06-28,2018-06-01,EKTA,Madhya Pradesh,Indore,Clothing,Hankerchief,5,32.00,-5.00,-0.1562
+B-25703,2018-06-28,2018-06-01,EKTA,Madhya Pradesh,Indore,Clothing,Hankerchief,9,231.00,-190.00,-0.8225
+B-25703,2018-06-28,2018-06-01,EKTA,Madhya Pradesh,Indore,Clothing,Kurti,4,22.00,-15.00,-0.6818
+B-25703,2018-06-28,2018-06-01,EKTA,Madhya Pradesh,Indore,Clothing,Saree,4,97.00,-45.00,-0.4639
+B-25703,2018-06-28,2018-06-01,EKTA,Madhya Pradesh,Indore,Clothing,Saree,4,47.00,-27.00,-0.5745
+B-25703,2018-06-28,2018-06-01,EKTA,Madhya Pradesh,Indore,Clothing,Shirt,9,186.00,-141.00,-0.7581
+B-25704,2018-06-29,2018-06-01,RIYA,Maharashtra,Mumbai,Electronics,Accessories,3,126.00,-63.00,-0.5000
+B-25704,2018-06-29,2018-06-01,RIYA,Maharashtra,Mumbai,Electronics,Phones,3,102.00,0.00,0.0000
+B-25705,2018-06-30,2018-06-01,SHWETA,Madhya Pradesh,Indore,Electronics,Electronic Games,2,46.00,0.00,0.0000
+B-25706,2018-07-01,2018-07-01,SWETLANA,Goa,Goa,Clothing,Stole,4,31.00,-11.00,-0.3548
+B-25707,2018-07-01,2018-07-01,SHIVANI,Maharashtra,Mumbai,Clothing,Stole,1,8.00,-6.00,-0.7500
+B-25708,2018-07-01,2018-07-01,KISHWAR,Madhya Pradesh,Indore,Furniture,Furnishings,8,191.00,13.00,0.0681
+B-25708,2018-07-01,2018-07-01,KISHWAR,Madhya Pradesh,Indore,Electronics,Phones,5,709.00,-100.00,-0.1410
+B-25708,2018-07-01,2018-07-01,KISHWAR,Madhya Pradesh,Indore,Clothing,Stole,7,81.00,-51.00,-0.6296
+B-25708,2018-07-01,2018-07-01,KISHWAR,Madhya Pradesh,Indore,Clothing,Stole,2,32.00,-8.00,-0.2500
+B-25709,2018-07-01,2018-07-01,AAKANKSHA,Madhya Pradesh,Indore,Clothing,Saree,7,33.00,-12.00,-0.3636
+B-25709,2018-07-01,2018-07-01,AAKANKSHA,Madhya Pradesh,Indore,Furniture,Chairs,1,41.00,-6.00,-0.1463
+B-25710,2018-07-05,2018-07-01,MEGHA,Maharashtra,Pune,Furniture,Furnishings,6,216.00,-38.00,-0.1759
+B-25710,2018-07-05,2018-07-01,MEGHA,Maharashtra,Pune,Furniture,Furnishings,7,616.00,-69.00,-0.1120
+B-25710,2018-07-05,2018-07-01,MEGHA,Maharashtra,Pune,Clothing,Leggings,1,10.00,-1.00,-0.1000
+B-25710,2018-07-05,2018-07-01,MEGHA,Maharashtra,Pune,Clothing,Skirt,4,25.00,0.00,0.0000
+B-25710,2018-07-05,2018-07-01,MEGHA,Maharashtra,Pune,Clothing,T-Shirt,4,53.00,-18.00,-0.3396
+B-25710,2018-07-05,2018-07-01,MEGHA,Maharashtra,Pune,Clothing,T-Shirt,1,13.00,-8.00,-0.6154
+B-25711,2018-07-06,2018-07-01,SAKSHI,Madhya Pradesh,Bhopal,Clothing,Hankerchief,4,100.00,-58.00,-0.5800
+B-25712,2018-07-07,2018-07-01,ADHVAITA,Rajasthan,Jaipur,Electronics,Phones,3,193.00,-275.00,-1.4249
+B-25713,2018-07-08,2018-07-01,RAKSHA,West Bengal,Kolkata,Furniture,Chairs,4,158.00,-63.00,-0.3987
+B-25714,2018-07-09,2018-07-01,STUTI,Karnataka,Bengaluru,Clothing,Hankerchief,2,11.00,-5.00,-0.4545
+B-25714,2018-07-09,2018-07-01,STUTI,Karnataka,Bengaluru,Clothing,Shirt,7,340.00,20.00,0.0588
+B-25715,2018-07-10,2018-07-01,SRISHTI,Jammu And Kashmir,Kashmir,Electronics,Phones,3,416.00,137.00,0.3293
+B-25716,2018-07-11,2018-07-01,SURABHI,Tamil Nadu,Chennai,Clothing,Saree,4,58.00,0.00,0.0000
+B-25717,2018-07-12,2018-07-01,MANSHUL,Uttar Pradesh,Lucknow,Clothing,Saree,3,561.00,212.00,0.3779
+B-25717,2018-07-12,2018-07-01,MANSHUL,Uttar Pradesh,Lucknow,Clothing,Saree,5,138.00,-3.00,-0.0217
+B-25717,2018-07-12,2018-07-01,MANSHUL,Uttar Pradesh,Lucknow,Clothing,Shirt,3,90.00,17.00,0.1889
+B-25717,2018-07-12,2018-07-01,MANSHUL,Uttar Pradesh,Lucknow,Furniture,Chairs,2,55.00,-33.00,-0.6000
+B-25718,2018-07-12,2018-07-01,ANJALI,Maharashtra,Mumbai,Furniture,Bookcases,1,371.00,115.00,0.3100
+B-25718,2018-07-12,2018-07-01,ANJALI,Maharashtra,Mumbai,Furniture,Bookcases,3,460.00,31.00,0.0674
+B-25719,2018-07-12,2018-07-01,RASHMI,Madhya Pradesh,Indore,Clothing,Stole,2,29.00,10.00,0.3448
+B-25720,2018-07-15,2018-07-01,NAMRATA,Punjab,Chandigarh,Furniture,Chairs,1,30.00,-35.00,-1.1667
+B-25721,2018-07-16,2018-07-01,ANCHAL,Haryana,Chandigarh,Clothing,Skirt,7,29.00,-18.00,-0.6207
+B-25721,2018-07-16,2018-07-01,ANCHAL,Haryana,Chandigarh,Clothing,Shirt,5,191.00,51.00,0.2670
+B-25721,2018-07-16,2018-07-01,ANCHAL,Haryana,Chandigarh,Electronics,Phones,2,149.00,-40.00,-0.2685
+B-25722,2018-07-17,2018-07-01,INDERPREET,Himachal Pradesh,Shimla,Clothing,Stole,8,48.00,-8.00,-0.1667
+B-25723,2018-07-18,2018-07-01,WALE,Maharashtra,Mumbai,Clothing,Stole,1,26.00,-24.00,-0.9231
+B-25723,2018-07-18,2018-07-01,WALE,Maharashtra,Mumbai,Clothing,Stole,2,16.00,-12.00,-0.7500
+B-25723,2018-07-18,2018-07-01,WALE,Maharashtra,Mumbai,Clothing,Leggings,2,12.00,-7.00,-0.5833
+B-25723,2018-07-18,2018-07-01,WALE,Maharashtra,Mumbai,Electronics,Electronic Games,3,76.00,-54.00,-0.7105
+B-25724,2018-07-19,2018-07-01,SHEETAL,Madhya Pradesh,Indore,Furniture,Bookcases,2,168.00,-51.00,-0.3036
+B-25725,2018-07-20,2018-07-01,ANISHA,Nagaland,Kohima,Clothing,Hankerchief,7,23.00,-5.00,-0.2174
+B-25725,2018-07-20,2018-07-01,ANISHA,Nagaland,Kohima,Clothing,Stole,2,26.00,-5.00,-0.1923
+B-25725,2018-07-20,2018-07-01,ANISHA,Nagaland,Kohima,Electronics,Electronic Games,4,144.00,-7.00,-0.0486
+B-25726,2018-07-21,2018-07-01,KIRAN,Maharashtra,Mumbai,Furniture,Bookcases,8,490.00,-128.00,-0.2612
+B-25727,2018-07-22,2018-07-01,TURUMELLA,Madhya Pradesh,Indore,Clothing,Leggings,6,57.00,-48.00,-0.8421
+B-25727,2018-07-22,2018-07-01,TURUMELLA,Madhya Pradesh,Indore,Clothing,Trousers,4,327.00,114.00,0.3486
+B-25728,2018-07-22,2018-07-01,AMEESHA,Maharashtra,Pune,Electronics,Printers,4,1055.00,264.00,0.2502
+B-25728,2018-07-22,2018-07-01,AMEESHA,Maharashtra,Pune,Electronics,Phones,2,771.00,-424.00,-0.5499
+B-25728,2018-07-22,2018-07-01,AMEESHA,Maharashtra,Pune,Clothing,Saree,4,322.00,-113.00,-0.3509
+B-25729,2018-07-22,2018-07-01,MADHULIKA,Madhya Pradesh,Bhopal,Electronics,Phones,4,1549.00,-439.00,-0.2834
+B-25730,2018-07-22,2018-07-01,RISHABH,Rajasthan,Jaipur,Electronics,Phones,3,1145.00,-706.00,-0.6166
+B-25730,2018-07-22,2018-07-01,RISHABH,Rajasthan,Jaipur,Furniture,Chairs,4,473.00,42.00,0.0888
+B-25730,2018-07-22,2018-07-01,RISHABH,Rajasthan,Jaipur,Clothing,Stole,5,96.00,22.00,0.2292
+B-25730,2018-07-22,2018-07-01,RISHABH,Rajasthan,Jaipur,Clothing,Hankerchief,2,18.00,8.00,0.4444
+B-25730,2018-07-22,2018-07-01,RISHABH,Rajasthan,Jaipur,Electronics,Accessories,4,187.00,30.00,0.1604
+B-25730,2018-07-22,2018-07-01,RISHABH,Rajasthan,Jaipur,Furniture,Chairs,3,83.00,-81.00,-0.9759
+B-25731,2018-07-26,2018-07-01,AKASH,West Bengal,Kolkata,Furniture,Furnishings,8,131.00,-154.00,-1.1756
+B-25732,2018-07-27,2018-07-01,ANUBHAW,Karnataka,Bengaluru,Clothing,Stole,2,16.00,-5.00,-0.3125
+B-25733,2018-07-28,2018-07-01,DHIRAJENDU,Maharashtra,Mumbai,Clothing,Stole,7,43.00,-43.00,-1.0000
+B-25733,2018-07-28,2018-07-01,DHIRAJENDU,Maharashtra,Mumbai,Clothing,Stole,2,30.00,-10.00,-0.3333
+B-25733,2018-07-28,2018-07-01,DHIRAJENDU,Maharashtra,Mumbai,Clothing,Hankerchief,4,23.00,-6.00,-0.2609
+B-25734,2018-07-29,2018-07-01,PRANAV,Madhya Pradesh,Indore,Electronics,Electronic Games,3,108.00,-19.00,-0.1759
+B-25735,2018-07-30,2018-07-01,ARINDAM,Uttar Pradesh,Lucknow,Clothing,Hankerchief,3,12.00,-2.00,-0.1667
+B-25735,2018-07-30,2018-07-01,ARINDAM,Uttar Pradesh,Lucknow,Clothing,Skirt,2,7.00,-1.00,-0.1429
+B-25735,2018-07-30,2018-07-01,ARINDAM,Uttar Pradesh,Lucknow,Clothing,Hankerchief,1,15.00,-7.00,-0.4667
+B-25736,2018-07-31,2018-07-01,AKSHAT,Maharashtra,Mumbai,Clothing,Skirt,5,31.00,-7.00,-0.2258
+B-25737,2018-08-01,2018-08-01,SHUBHAM,Madhya Pradesh,Indore,Clothing,Trousers,3,187.00,-15.00,-0.0802
+B-25738,2018-08-02,2018-08-01,AYUSH,Punjab,Chandigarh,Furniture,Furnishings,2,70.00,-14.00,-0.2000
+B-25738,2018-08-02,2018-08-01,AYUSH,Punjab,Chandigarh,Clothing,Saree,3,72.00,-6.00,-0.0833
+B-25738,2018-08-02,2018-08-01,AYUSH,Punjab,Chandigarh,Clothing,Saree,6,1069.00,0.00,0.0000
+B-25738,2018-08-02,2018-08-01,AYUSH,Punjab,Chandigarh,Electronics,Phones,2,148.00,-91.00,-0.6149
+B-25739,2018-08-03,2018-08-01,DAKSH,Haryana,Chandigarh,Furniture,Chairs,2,133.00,-56.00,-0.4211
+B-25740,2018-08-03,2018-08-01,RANE,Maharashtra,Mumbai,Clothing,Stole,3,40.00,-37.00,-0.9250
+B-25740,2018-08-03,2018-08-01,RANE,Maharashtra,Mumbai,Clothing,Skirt,2,7.00,0.00,0.0000
+B-25740,2018-08-03,2018-08-01,RANE,Maharashtra,Mumbai,Clothing,Saree,2,58.00,-8.00,-0.1379
+B-25741,2018-08-03,2018-08-01,NAVDEEP,Madhya Pradesh,Indore,Electronics,Electronic Games,7,482.00,-6.00,-0.0124
+B-25742,2018-08-03,2018-08-01,ASHWIN,Goa,Goa,Clothing,Skirt,2,11.00,-8.00,-0.7273
+B-25743,2018-08-07,2018-08-01,AMAN,Nagaland,Kohima,Clothing,Saree,5,143.00,-124.00,-0.8671
+B-25743,2018-08-07,2018-08-01,AMAN,Nagaland,Kohima,Clothing,Saree,1,9.00,-5.00,-0.5556
+B-25743,2018-08-07,2018-08-01,AMAN,Nagaland,Kohima,Clothing,Trousers,2,503.00,-56.00,-0.1113
+B-25743,2018-08-07,2018-08-01,AMAN,Nagaland,Kohima,Clothing,Stole,3,74.00,-51.00,-0.6892
+B-25743,2018-08-07,2018-08-01,AMAN,Nagaland,Kohima,Clothing,Hankerchief,4,56.00,0.00,0.0000
+B-25744,2018-08-08,2018-08-01,DEVENDRA,Andhra Pradesh,Hyderabad,Electronics,Printers,6,373.00,-254.00,-0.6810
+B-25745,2018-08-09,2018-08-01,KARTIK,Gujarat,Ahmedabad,Clothing,Stole,3,44.00,-8.00,-0.1818
+B-25745,2018-08-09,2018-08-01,KARTIK,Gujarat,Ahmedabad,Clothing,Saree,11,296.00,-225.00,-0.7601
+B-25745,2018-08-09,2018-08-01,KARTIK,Gujarat,Ahmedabad,Furniture,Bookcases,5,670.00,15.00,0.0224
+B-25745,2018-08-09,2018-08-01,KARTIK,Gujarat,Ahmedabad,Furniture,Furnishings,5,132.00,-79.00,-0.5985
+B-25746,2018-08-10,2018-08-01,SHIVAM,Maharashtra,Pune,Clothing,Saree,2,87.00,16.00,0.1839
+B-25747,2018-08-11,2018-08-01,HARSH,Madhya Pradesh,Bhopal,Furniture,Bookcases,2,877.00,395.00,0.4504
+B-25748,2018-08-12,2018-08-01,NITANT,Rajasthan,Jaipur,Clothing,Shirt,4,141.00,10.00,0.0709
+B-25748,2018-08-12,2018-08-01,NITANT,Rajasthan,Jaipur,Electronics,Phones,3,224.00,58.00,0.2589
+B-25748,2018-08-12,2018-08-01,NITANT,Rajasthan,Jaipur,Clothing,Leggings,2,8.00,-1.00,-0.1250
+B-25748,2018-08-12,2018-08-01,NITANT,Rajasthan,Jaipur,Electronics,Electronic Games,2,47.00,-21.00,-0.4468
+B-25749,2018-08-13,2018-08-01,AYUSH,Maharashtra,Mumbai,Furniture,Bookcases,3,1052.00,-82.00,-0.0779
+B-25750,2018-08-14,2018-08-01,PRIYANSHU,Madhya Pradesh,Indore,Furniture,Chairs,2,212.00,-24.00,-0.1132
+B-25750,2018-08-14,2018-08-01,PRIYANSHU,Madhya Pradesh,Indore,Clothing,Skirt,12,42.00,-15.00,-0.3571
+B-25750,2018-08-14,2018-08-01,PRIYANSHU,Madhya Pradesh,Indore,Clothing,Saree,2,208.00,-25.00,-0.1202
+B-25750,2018-08-14,2018-08-01,PRIYANSHU,Madhya Pradesh,Indore,Clothing,Stole,3,22.00,-12.00,-0.5455
+B-25750,2018-08-14,2018-08-01,PRIYANSHU,Madhya Pradesh,Indore,Furniture,Furnishings,7,539.00,-146.00,-0.2709
+B-25750,2018-08-14,2018-08-01,PRIYANSHU,Madhya Pradesh,Indore,Furniture,Furnishings,2,78.00,-6.00,-0.0769
+B-25750,2018-08-14,2018-08-01,PRIYANSHU,Madhya Pradesh,Indore,Clothing,Saree,2,20.00,-18.00,-0.9000
+B-25750,2018-08-14,2018-08-01,PRIYANSHU,Madhya Pradesh,Indore,Clothing,Shirt,1,19.00,-1.00,-0.0526
+B-25750,2018-08-14,2018-08-01,PRIYANSHU,Madhya Pradesh,Indore,Furniture,Bookcases,1,73.00,-31.00,-0.4247
+B-25751,2018-08-14,2018-08-01,NISHANT,Maharashtra,Mumbai,Clothing,Kurti,1,10.00,-8.00,-0.8000
+B-25751,2018-08-14,2018-08-01,NISHANT,Maharashtra,Mumbai,Clothing,Leggings,2,14.00,-3.00,-0.2143
+B-25751,2018-08-14,2018-08-01,NISHANT,Maharashtra,Mumbai,Electronics,Phones,2,68.00,-56.00,-0.8235
+B-25751,2018-08-14,2018-08-01,NISHANT,Maharashtra,Mumbai,Electronics,Phones,2,106.00,0.00,0.0000
+B-25751,2018-08-14,2018-08-01,NISHANT,Maharashtra,Mumbai,Clothing,Saree,2,43.00,-5.00,-0.1163
+B-25751,2018-08-14,2018-08-01,NISHANT,Maharashtra,Mumbai,Clothing,Shirt,3,43.00,21.00,0.4884
+B-25751,2018-08-14,2018-08-01,NISHANT,Maharashtra,Mumbai,Electronics,Electronic Games,2,534.00,5.00,0.0094
+B-25751,2018-08-14,2018-08-01,NISHANT,Maharashtra,Mumbai,Clothing,Hankerchief,3,32.00,7.00,0.2188
+B-25751,2018-08-14,2018-08-01,NISHANT,Maharashtra,Mumbai,Clothing,Hankerchief,6,65.00,-4.00,-0.0615
+B-25751,2018-08-14,2018-08-01,NISHANT,Maharashtra,Mumbai,Electronics,Electronic Games,2,221.00,-15.00,-0.0679
+B-25752,2018-08-14,2018-08-01,VAIBHAV,Madhya Pradesh,Indore,Furniture,Bookcases,9,1361.00,197.00,0.1447
+B-25752,2018-08-14,2018-08-01,VAIBHAV,Madhya Pradesh,Indore,Electronics,Electronic Games,9,761.00,266.00,0.3495
+B-25752,2018-08-14,2018-08-01,VAIBHAV,Madhya Pradesh,Indore,Clothing,Stole,5,76.00,27.00,0.3553
+B-25752,2018-08-14,2018-08-01,VAIBHAV,Madhya Pradesh,Indore,Clothing,T-Shirt,6,91.00,15.00,0.1648
+B-25752,2018-08-14,2018-08-01,VAIBHAV,Madhya Pradesh,Indore,Clothing,Hankerchief,2,8.00,-2.00,-0.2500
+B-25752,2018-08-14,2018-08-01,VAIBHAV,Madhya Pradesh,Indore,Electronics,Printers,6,735.00,-235.00,-0.3197
+B-25752,2018-08-14,2018-08-01,VAIBHAV,Madhya Pradesh,Indore,Furniture,Chairs,1,33.00,-27.00,-0.8182
+B-25753,2018-08-17,2018-08-01,SHIVAM,Uttar Pradesh,Lucknow,Clothing,Kurti,5,62.00,-56.00,-0.9032
+B-25753,2018-08-17,2018-08-01,SHIVAM,Uttar Pradesh,Lucknow,Clothing,Hankerchief,2,27.00,-20.00,-0.7407
+B-25753,2018-08-17,2018-08-01,SHIVAM,Uttar Pradesh,Lucknow,Electronics,Accessories,3,65.00,-52.00,-0.8000
+B-25753,2018-08-17,2018-08-01,SHIVAM,Uttar Pradesh,Lucknow,Furniture,Furnishings,5,47.00,-114.00,-2.4255
+B-25753,2018-08-17,2018-08-01,SHIVAM,Uttar Pradesh,Lucknow,Clothing,Trousers,6,341.00,-85.00,-0.2493
+B-25753,2018-08-17,2018-08-01,SHIVAM,Uttar Pradesh,Lucknow,Clothing,T-Shirt,5,107.00,31.00,0.2897
+B-25753,2018-08-17,2018-08-01,SHIVAM,Uttar Pradesh,Lucknow,Clothing,T-Shirt,7,154.00,22.00,0.1429
+B-25753,2018-08-17,2018-08-01,SHIVAM,Uttar Pradesh,Lucknow,Electronics,Accessories,6,620.00,82.00,0.1323
+B-25753,2018-08-17,2018-08-01,SHIVAM,Uttar Pradesh,Lucknow,Clothing,Stole,8,77.00,-43.00,-0.5584
+B-25754,2018-08-18,2018-08-01,AKSHAY,Bihar,Patna,Clothing,Kurti,7,72.00,-46.00,-0.6389
+B-25754,2018-08-18,2018-08-01,AKSHAY,Bihar,Patna,Clothing,Leggings,5,41.00,-14.00,-0.3415
+B-25754,2018-08-18,2018-08-01,AKSHAY,Bihar,Patna,Clothing,Saree,2,30.00,-23.00,-0.7667
+B-25754,2018-08-18,2018-08-01,AKSHAY,Bihar,Patna,Clothing,Stole,4,93.00,-65.00,-0.6989
+B-25754,2018-08-18,2018-08-01,AKSHAY,Bihar,Patna,Clothing,Skirt,3,19.00,0.00,0.0000
+B-25754,2018-08-18,2018-08-01,AKSHAY,Bihar,Patna,Clothing,Skirt,3,9.00,-1.00,-0.1111
+B-25754,2018-08-18,2018-08-01,AKSHAY,Bihar,Patna,Clothing,Saree,5,319.00,-312.00,-0.9781
+B-25754,2018-08-18,2018-08-01,AKSHAY,Bihar,Patna,Electronics,Printers,2,262.00,-215.00,-0.8206
+B-25755,2018-08-19,2018-08-01,SHOURYA,Kerala,Thiruvananthapuram,Clothing,Saree,3,37.00,-53.00,-1.4324
+B-25755,2018-08-19,2018-08-01,SHOURYA,Kerala,Thiruvananthapuram,Furniture,Bookcases,2,257.00,-3.00,-0.0117
+B-25755,2018-08-19,2018-08-01,SHOURYA,Kerala,Thiruvananthapuram,Clothing,Stole,5,80.00,-19.00,-0.2375
+B-25755,2018-08-19,2018-08-01,SHOURYA,Kerala,Thiruvananthapuram,Clothing,Saree,5,321.00,-315.00,-0.9813
+B-25755,2018-08-19,2018-08-01,SHOURYA,Kerala,Thiruvananthapuram,Clothing,Stole,2,47.00,-3.00,-0.0638
+B-25755,2018-08-19,2018-08-01,SHOURYA,Kerala,Thiruvananthapuram,Furniture,Bookcases,4,593.00,213.00,0.3592
+B-25755,2018-08-19,2018-08-01,SHOURYA,Kerala,Thiruvananthapuram,Furniture,Chairs,2,134.00,-34.00,-0.2537
+B-25755,2018-08-19,2018-08-01,SHOURYA,Kerala,Thiruvananthapuram,Clothing,Trousers,3,1709.00,564.00,0.3300
+B-25755,2018-08-19,2018-08-01,SHOURYA,Kerala,Thiruvananthapuram,Clothing,Saree,2,27.00,4.00,0.1481
+B-25756,2018-08-20,2018-08-01,MOHAN,Maharashtra,Mumbai,Electronics,Phones,4,465.00,-33.00,-0.0710
+B-25756,2018-08-20,2018-08-01,MOHAN,Maharashtra,Mumbai,Electronics,Printers,2,643.00,-45.00,-0.0700
+B-25756,2018-08-20,2018-08-01,MOHAN,Maharashtra,Mumbai,Furniture,Bookcases,3,204.00,-276.00,-1.3529
+B-25756,2018-08-20,2018-08-01,MOHAN,Maharashtra,Mumbai,Furniture,Bookcases,5,729.00,-492.00,-0.6749
+B-25756,2018-08-20,2018-08-01,MOHAN,Maharashtra,Mumbai,Clothing,Leggings,4,29.00,-24.00,-0.8276
+B-25757,2018-08-21,2018-08-01,MOHIT,Madhya Pradesh,Indore,Clothing,Skirt,4,17.00,-13.00,-0.7647
+B-25757,2018-08-21,2018-08-01,MOHIT,Madhya Pradesh,Indore,Clothing,T-Shirt,5,34.00,-11.00,-0.3235
+B-25757,2018-08-21,2018-08-01,MOHIT,Madhya Pradesh,Indore,Furniture,Furnishings,2,98.00,9.00,0.0918
+B-25757,2018-08-21,2018-08-01,MOHIT,Madhya Pradesh,Indore,Clothing,Trousers,7,3151.00,-35.00,-0.0111
+B-25757,2018-08-21,2018-08-01,MOHIT,Madhya Pradesh,Indore,Clothing,Stole,2,53.00,15.00,0.2830
+B-25757,2018-08-21,2018-08-01,MOHIT,Madhya Pradesh,Indore,Clothing,Stole,3,165.00,30.00,0.1818
+B-25757,2018-08-21,2018-08-01,MOHIT,Madhya Pradesh,Indore,Clothing,Stole,8,211.00,19.00,0.0900
+B-25757,2018-08-21,2018-08-01,MOHIT,Madhya Pradesh,Indore,Clothing,Hankerchief,7,106.00,15.00,0.1415
+B-25757,2018-08-21,2018-08-01,MOHIT,Madhya Pradesh,Indore,Clothing,Hankerchief,1,14.00,5.00,0.3571
+B-25757,2018-08-21,2018-08-01,MOHIT,Madhya Pradesh,Indore,Clothing,Hankerchief,3,17.00,7.00,0.4118
+B-25757,2018-08-21,2018-08-01,MOHIT,Madhya Pradesh,Indore,Clothing,Skirt,5,46.00,14.00,0.3043
+B-25758,2018-08-22,2018-08-01,SHUBHAM,Himachal Pradesh,Shimla,Clothing,Stole,1,8.00,-2.00,-0.2500
+B-25759,2018-08-23,2018-08-01,SOUMYA,Sikkim,Gangtok,Clothing,Hankerchief,6,20.00,-9.00,-0.4500
+B-25760,2018-08-24,2018-08-01,POOJA,Goa,Goa,Electronics,Printers,5,322.00,-193.00,-0.5994
+B-25761,2018-08-25,2018-08-01,SURABHI,Maharashtra,Mumbai,Furniture,Bookcases,5,2188.00,1050.00,0.4799
+B-25761,2018-08-25,2018-08-01,SURABHI,Maharashtra,Mumbai,Electronics,Electronic Games,3,328.00,-15.00,-0.0457
+B-25761,2018-08-25,2018-08-01,SURABHI,Maharashtra,Mumbai,Electronics,Phones,7,418.00,70.00,0.1675
+B-25761,2018-08-25,2018-08-01,SURABHI,Maharashtra,Mumbai,Clothing,Saree,3,40.00,0.00,0.0000
+B-25761,2018-08-25,2018-08-01,SURABHI,Maharashtra,Mumbai,Clothing,Saree,1,102.00,-90.00,-0.8824
+B-25761,2018-08-25,2018-08-01,SURABHI,Maharashtra,Mumbai,Electronics,Electronic Games,9,263.00,-31.00,-0.1179
+B-25762,2018-08-26,2018-08-01,ANUDEEP,Madhya Pradesh,Indore,Electronics,Electronic Games,7,1316.00,-527.00,-0.4005
+B-25762,2018-08-26,2018-08-01,ANUDEEP,Madhya Pradesh,Indore,Clothing,Skirt,3,27.00,4.00,0.1481
+B-25762,2018-08-26,2018-08-01,ANUDEEP,Madhya Pradesh,Indore,Clothing,Saree,2,98.00,-5.00,-0.0510
+B-25763,2018-08-27,2018-08-01,NOSHIBA,Gujarat,Ahmedabad,Furniture,Chairs,3,58.00,-52.00,-0.8966
+B-25764,2018-08-28,2018-08-01,SANJOVA,Maharashtra,Pune,Clothing,T-Shirt,5,119.00,43.00,0.3613
+B-25764,2018-08-28,2018-08-01,SANJOVA,Maharashtra,Pune,Electronics,Phones,2,765.00,-153.00,-0.2000
+B-25764,2018-08-28,2018-08-01,SANJOVA,Maharashtra,Pune,Clothing,Kurti,2,26.00,0.00,0.0000
+B-25764,2018-08-28,2018-08-01,SANJOVA,Maharashtra,Pune,Clothing,Saree,2,24.00,-24.00,-1.0000
+B-25765,2018-08-29,2018-08-01,MEGHANA,Madhya Pradesh,Bhopal,Clothing,Stole,3,139.00,14.00,0.1007
+B-25766,2018-08-30,2018-08-01,SURABHI,Rajasthan,Jaipur,Clothing,Saree,2,220.00,-19.00,-0.0864
+B-25767,2018-08-31,2018-08-01,ASHMEET,West Bengal,Kolkata,Electronics,Electronic Games,3,299.00,-28.00,-0.0936
+B-25767,2018-08-31,2018-08-01,ASHMEET,West Bengal,Kolkata,Clothing,Kurti,2,9.00,-9.00,-1.0000
+B-25767,2018-08-31,2018-08-01,ASHMEET,West Bengal,Kolkata,Electronics,Accessories,2,74.00,-59.00,-0.7973
+B-25767,2018-08-31,2018-08-01,ASHMEET,West Bengal,Kolkata,Clothing,Saree,3,29.00,-3.00,-0.1034
+B-25767,2018-08-31,2018-08-01,ASHMEET,West Bengal,Kolkata,Clothing,Saree,2,48.00,-22.00,-0.4583
+B-25768,2018-09-01,2018-09-01,SHREYOSHE,Karnataka,Bengaluru,Clothing,Trousers,6,1582.00,-443.00,-0.2800
+B-25769,2018-09-02,2018-09-01,SURBHI,Maharashtra,Mumbai,Clothing,Saree,2,355.00,-4.00,-0.0113
+B-25770,2018-09-02,2018-09-01,SAKSHI,Madhya Pradesh,Indore,Furniture,Bookcases,3,375.00,180.00,0.4800
+B-25770,2018-09-02,2018-09-01,SAKSHI,Madhya Pradesh,Indore,Furniture,Bookcases,2,299.00,113.00,0.3779
+B-25770,2018-09-02,2018-09-01,SAKSHI,Madhya Pradesh,Indore,Furniture,Chairs,12,287.00,-280.00,-0.9756
+B-25770,2018-09-02,2018-09-01,SAKSHI,Madhya Pradesh,Indore,Furniture,Furnishings,1,110.00,35.00,0.3182
+B-25771,2018-09-02,2018-09-01,VAIBHAVI,Uttar Pradesh,Lucknow,Clothing,Hankerchief,3,148.00,59.00,0.3986
+B-25772,2018-09-02,2018-09-01,SANJANA,Bihar,Patna,Electronics,Printers,4,1183.00,106.00,0.0896
+B-25773,2018-09-06,2018-09-01,SHREYA,Kerala,Thiruvananthapuram,Furniture,Chairs,3,248.00,-70.00,-0.2823
+B-25773,2018-09-06,2018-09-01,SHREYA,Kerala,Thiruvananthapuram,Clothing,Saree,4,85.00,-9.00,-0.1059
+B-25773,2018-09-06,2018-09-01,SHREYA,Kerala,Thiruvananthapuram,Clothing,Saree,2,24.00,-14.00,-0.5833
+B-25773,2018-09-06,2018-09-01,SHREYA,Kerala,Thiruvananthapuram,Electronics,Electronic Games,2,209.00,-21.00,-0.1005
+B-25773,2018-09-06,2018-09-01,SHREYA,Kerala,Thiruvananthapuram,Furniture,Chairs,3,224.00,-143.00,-0.6384
+B-25774,2018-09-07,2018-09-01,SNEHAL,Punjab,Chandigarh,Furniture,Furnishings,2,38.00,-6.00,-0.1579
+B-25775,2018-09-08,2018-09-01,DUHITA,Haryana,Chandigarh,Clothing,Stole,2,50.00,-17.00,-0.3400
+B-25776,2018-09-09,2018-09-01,MOUSAM,Maharashtra,Mumbai,Clothing,Kurti,2,47.00,-20.00,-0.4255
+B-25777,2018-09-10,2018-09-01,ADITI,Madhya Pradesh,Indore,Electronics,Accessories,4,61.00,-25.00,-0.4098
+B-25777,2018-09-10,2018-09-01,ADITI,Madhya Pradesh,Indore,Clothing,Kurti,4,69.00,-67.00,-0.9710
+B-25777,2018-09-10,2018-09-01,ADITI,Madhya Pradesh,Indore,Clothing,T-Shirt,7,59.00,-46.00,-0.7797
+B-25777,2018-09-10,2018-09-01,ADITI,Madhya Pradesh,Indore,Clothing,Kurti,6,117.00,17.00,0.1453
+B-25777,2018-09-10,2018-09-01,ADITI,Madhya Pradesh,Indore,Electronics,Printers,4,1076.00,-38.00,-0.0353
+B-25778,2018-09-11,2018-09-01,SURABHI,Maharashtra,Mumbai,Electronics,Printers,6,1506.00,-266.00,-0.1766
+B-25778,2018-09-11,2018-09-01,SURABHI,Maharashtra,Mumbai,Clothing,Saree,6,109.00,-6.00,-0.0550
+B-25778,2018-09-11,2018-09-01,SURABHI,Maharashtra,Mumbai,Clothing,Saree,5,933.00,166.00,0.1779
+B-25778,2018-09-11,2018-09-01,SURABHI,Maharashtra,Mumbai,Electronics,Electronic Games,4,724.00,-447.00,-0.6174
+B-25779,2018-09-12,2018-09-01,SAVI,Madhya Pradesh,Indore,Furniture,Tables,3,1361.00,-980.00,-0.7201
+B-25780,2018-09-13,2018-09-01,TEENA,Andhra Pradesh,Hyderabad,Electronics,Phones,3,137.00,-41.00,-0.2993
+B-25781,2018-09-14,2018-09-01,RUTUJA,Gujarat,Ahmedabad,Clothing,Hankerchief,8,60.00,-49.00,-0.8167
+B-25781,2018-09-14,2018-09-01,RUTUJA,Gujarat,Ahmedabad,Clothing,T-Shirt,2,30.00,-25.00,-0.8333
+B-25781,2018-09-14,2018-09-01,RUTUJA,Gujarat,Ahmedabad,Clothing,Trousers,5,767.00,-353.00,-0.4602
+B-25781,2018-09-14,2018-09-01,RUTUJA,Gujarat,Ahmedabad,Clothing,Stole,2,45.00,-28.00,-0.6222
+B-25781,2018-09-14,2018-09-01,RUTUJA,Gujarat,Ahmedabad,Clothing,Kurti,4,25.00,-1.00,-0.0400
+B-25781,2018-09-14,2018-09-01,RUTUJA,Gujarat,Ahmedabad,Electronics,Printers,7,584.00,-444.00,-0.7603
+B-25782,2018-09-15,2018-09-01,AAYUSHI,Maharashtra,Mumbai,Furniture,Chairs,7,335.00,-22.00,-0.0657
+B-25783,2018-09-15,2018-09-01,SHIVANGI,Madhya Pradesh,Indore,Clothing,Stole,1,25.00,-11.00,-0.4400
+B-25783,2018-09-15,2018-09-01,SHIVANGI,Madhya Pradesh,Indore,Clothing,Hankerchief,2,30.00,-6.00,-0.2000
+B-25783,2018-09-15,2018-09-01,SHIVANGI,Madhya Pradesh,Indore,Clothing,Leggings,6,33.00,-10.00,-0.3030
+B-25783,2018-09-15,2018-09-01,SHIVANGI,Madhya Pradesh,Indore,Clothing,Shirt,3,21.00,-17.00,-0.8095
+B-25783,2018-09-15,2018-09-01,SHIVANGI,Madhya Pradesh,Indore,Clothing,Hankerchief,2,26.00,2.00,0.0769
+B-25784,2018-09-15,2018-09-01,ROHIT,Rajasthan,Jaipur,Clothing,Hankerchief,1,15.00,4.00,0.2667
+B-25785,2018-09-15,2018-09-01,AYUSH,West Bengal,Kolkata,Clothing,Saree,3,595.00,292.00,0.4908
+B-25785,2018-09-15,2018-09-01,AYUSH,West Bengal,Kolkata,Clothing,T-Shirt,2,45.00,0.00,0.0000
+B-25785,2018-09-15,2018-09-01,AYUSH,West Bengal,Kolkata,Clothing,Saree,3,192.00,-146.00,-0.7604
+B-25785,2018-09-15,2018-09-01,AYUSH,West Bengal,Kolkata,Clothing,Saree,3,26.00,-25.00,-0.9615
+B-25786,2018-09-19,2018-09-01,ABHISHEK,Karnataka,Bengaluru,Furniture,Bookcases,5,1854.00,433.00,0.2335
+B-25786,2018-09-19,2018-09-01,ABHISHEK,Karnataka,Bengaluru,Furniture,Tables,3,623.00,-192.00,-0.3082
+B-25786,2018-09-19,2018-09-01,ABHISHEK,Karnataka,Bengaluru,Clothing,Stole,3,44.00,-34.00,-0.7727
+B-25786,2018-09-19,2018-09-01,ABHISHEK,Karnataka,Bengaluru,Clothing,Skirt,3,17.00,-11.00,-0.6471
+B-25787,2018-09-20,2018-09-01,ASISH,Jammu And Kashmir,Kashmir,Clothing,Saree,7,556.00,-209.00,-0.3759
+B-25787,2018-09-20,2018-09-01,ASISH,Jammu And Kashmir,Kashmir,Clothing,Shirt,3,40.00,-12.00,-0.3000
+B-25787,2018-09-20,2018-09-01,ASISH,Jammu And Kashmir,Kashmir,Electronics,Accessories,8,229.00,-41.00,-0.1790
+B-25787,2018-09-20,2018-09-01,ASISH,Jammu And Kashmir,Kashmir,Furniture,Furnishings,4,140.00,-58.00,-0.4143
+B-25788,2018-09-21,2018-09-01,DINESH,Tamil Nadu,Chennai,Clothing,Stole,1,12.00,3.00,0.2500
+B-25789,2018-09-22,2018-09-01,AKSHAY,Uttar Pradesh,Lucknow,Clothing,Kurti,1,30.00,0.00,0.0000
+B-25789,2018-09-22,2018-09-01,AKSHAY,Uttar Pradesh,Lucknow,Furniture,Bookcases,5,313.00,-13.00,-0.0415
+B-25789,2018-09-22,2018-09-01,AKSHAY,Uttar Pradesh,Lucknow,Furniture,Furnishings,9,67.00,-86.00,-1.2836
+B-25790,2018-09-23,2018-09-01,SAJAL,Bihar,Patna,Electronics,Electronic Games,1,42.00,-3.00,-0.0714
+B-25791,2018-09-24,2018-09-01,AVISH,Kerala,Thiruvananthapuram,Clothing,Saree,2,253.00,-63.00,-0.2490
+B-25791,2018-09-24,2018-09-01,AVISH,Kerala,Thiruvananthapuram,Clothing,Saree,7,565.00,66.00,0.1168
+B-25791,2018-09-24,2018-09-01,AVISH,Kerala,Thiruvananthapuram,Clothing,Saree,3,175.00,77.00,0.4400
+B-25792,2018-09-24,2018-09-01,ABHISHEK,Maharashtra,Mumbai,Clothing,Stole,3,74.00,-25.00,-0.3378
+B-25793,2018-09-24,2018-09-01,SIDDHARTH,Madhya Pradesh,Indore,Clothing,Hankerchief,5,40.00,-33.00,-0.8250
+B-25793,2018-09-24,2018-09-01,SIDDHARTH,Madhya Pradesh,Indore,Clothing,Kurti,6,63.00,-24.00,-0.3810
+B-25793,2018-09-24,2018-09-01,SIDDHARTH,Madhya Pradesh,Indore,Clothing,Hankerchief,4,60.00,-12.00,-0.2000
+B-25793,2018-09-24,2018-09-01,SIDDHARTH,Madhya Pradesh,Indore,Clothing,Saree,4,257.00,-252.00,-0.9805
+B-25793,2018-09-24,2018-09-01,SIDDHARTH,Madhya Pradesh,Indore,Clothing,Skirt,4,24.00,-1.00,-0.0417
+B-25793,2018-09-24,2018-09-01,SIDDHARTH,Madhya Pradesh,Indore,Clothing,Hankerchief,3,18.00,1.00,0.0556
+B-25793,2018-09-24,2018-09-01,SIDDHARTH,Madhya Pradesh,Indore,Clothing,Saree,11,1402.00,109.00,0.0777
+B-25794,2018-09-24,2018-09-01,ADITYA,Himachal Pradesh,Shimla,Electronics,Accessories,6,176.00,37.00,0.2102
+B-25795,2018-09-24,2018-09-01,SUKANT,Sikkim,Gangtok,Electronics,Phones,2,276.00,-21.00,-0.0761
+B-25796,2018-09-24,2018-09-01,SUKRITH,Maharashtra,Mumbai,Clothing,Saree,1,37.00,-6.00,-0.1622
+B-25796,2018-09-24,2018-09-01,SUKRITH,Maharashtra,Mumbai,Electronics,Accessories,1,28.00,1.00,0.0357
+B-25796,2018-09-24,2018-09-01,SUKRITH,Maharashtra,Mumbai,Furniture,Chairs,5,239.00,-162.00,-0.6778
+B-25796,2018-09-24,2018-09-01,SUKRITH,Maharashtra,Mumbai,Clothing,Stole,7,78.00,-64.00,-0.8205
+B-25796,2018-09-24,2018-09-01,SUKRITH,Maharashtra,Mumbai,Clothing,Saree,6,632.00,-316.00,-0.5000
+B-25796,2018-09-24,2018-09-01,SUKRITH,Maharashtra,Mumbai,Clothing,Trousers,2,559.00,-19.00,-0.0340
+B-25796,2018-09-24,2018-09-01,SUKRITH,Maharashtra,Mumbai,Clothing,Saree,3,148.00,0.00,0.0000
+B-25797,2018-09-30,2018-09-01,SAUPTIK,Madhya Pradesh,Indore,Electronics,Accessories,4,976.00,293.00,0.3002
+B-25797,2018-09-30,2018-09-01,SAUPTIK,Madhya Pradesh,Indore,Furniture,Bookcases,2,148.00,-101.00,-0.6824
+B-25797,2018-09-30,2018-09-01,SAUPTIK,Madhya Pradesh,Indore,Furniture,Chairs,9,413.00,-314.00,-0.7603
+B-25797,2018-09-30,2018-09-01,SAUPTIK,Madhya Pradesh,Indore,Clothing,Saree,5,89.00,-4.00,-0.0449
+B-25797,2018-09-30,2018-09-01,SAUPTIK,Madhya Pradesh,Indore,Furniture,Tables,5,1630.00,-802.00,-0.4920
+B-25797,2018-09-30,2018-09-01,SAUPTIK,Madhya Pradesh,Indore,Clothing,Hankerchief,2,31.00,1.00,0.0323
+B-25798,2018-10-01,2018-10-01,SHISHU,Andhra Pradesh,Hyderabad,Clothing,Saree,2,379.00,63.00,0.1662
+B-25798,2018-10-01,2018-10-01,SHISHU,Andhra Pradesh,Hyderabad,Electronics,Printers,2,448.00,148.00,0.3304
+B-25798,2018-10-01,2018-10-01,SHISHU,Andhra Pradesh,Hyderabad,Furniture,Bookcases,13,2830.00,-1981.00,-0.7000
+B-25798,2018-10-01,2018-10-01,SHISHU,Andhra Pradesh,Hyderabad,Clothing,Stole,2,47.00,-3.00,-0.0638
+B-25798,2018-10-01,2018-10-01,SHISHU,Andhra Pradesh,Hyderabad,Clothing,Stole,3,38.00,-13.00,-0.3421
+B-25798,2018-10-01,2018-10-01,SHISHU,Andhra Pradesh,Hyderabad,Clothing,Hankerchief,4,61.00,-50.00,-0.8197
+B-25799,2018-10-01,2018-10-01,DIVYANSH,Gujarat,Ahmedabad,Clothing,Saree,3,205.00,-119.00,-0.5805
+B-25799,2018-10-01,2018-10-01,DIVYANSH,Gujarat,Ahmedabad,Clothing,Saree,4,47.00,-27.00,-0.5745
+B-25799,2018-10-01,2018-10-01,DIVYANSH,Gujarat,Ahmedabad,Furniture,Chairs,2,45.00,-15.00,-0.3333
+B-25799,2018-10-01,2018-10-01,DIVYANSH,Gujarat,Ahmedabad,Clothing,Stole,5,70.00,-64.00,-0.9143
+B-25800,2018-10-01,2018-10-01,ISHIT,Maharashtra,Pune,Electronics,Accessories,9,122.00,-66.00,-0.5410
+B-25800,2018-10-01,2018-10-01,ISHIT,Maharashtra,Pune,Clothing,Leggings,3,21.00,-6.00,-0.2857
+B-25800,2018-10-01,2018-10-01,ISHIT,Maharashtra,Pune,Clothing,Hankerchief,7,45.00,12.00,0.2667
+B-25801,2018-10-01,2018-10-01,ARYAN,Madhya Pradesh,Bhopal,Clothing,Saree,4,64.00,6.00,0.0938
+B-25801,2018-10-01,2018-10-01,ARYAN,Madhya Pradesh,Bhopal,Clothing,Stole,2,49.00,-31.00,-0.6327
+B-25801,2018-10-01,2018-10-01,ARYAN,Madhya Pradesh,Bhopal,Clothing,Leggings,4,21.00,-10.00,-0.4762
+B-25801,2018-10-01,2018-10-01,ARYAN,Madhya Pradesh,Bhopal,Clothing,T-Shirt,1,15.00,-2.00,-0.1333
+B-25802,2018-10-05,2018-10-01,YASH,Maharashtra,Mumbai,Clothing,Saree,5,27.00,-7.00,-0.2593
+B-25802,2018-10-05,2018-10-01,YASH,Maharashtra,Mumbai,Electronics,Accessories,11,633.00,-633.00,-1.0000
+B-25802,2018-10-05,2018-10-01,YASH,Maharashtra,Mumbai,Clothing,Skirt,2,13.00,-9.00,-0.6923
+B-25802,2018-10-05,2018-10-01,YASH,Maharashtra,Mumbai,Clothing,Shirt,1,23.00,-3.00,-0.1304
+B-25802,2018-10-05,2018-10-01,YASH,Maharashtra,Mumbai,Clothing,Stole,2,95.00,5.00,0.0526
+B-25803,2018-10-05,2018-10-01,SHIVANSHU,Madhya Pradesh,Indore,Clothing,Trousers,3,106.00,12.00,0.1132
+B-25803,2018-10-05,2018-10-01,SHIVANSHU,Madhya Pradesh,Indore,Electronics,Electronic Games,1,269.00,91.00,0.3383
+B-25803,2018-10-05,2018-10-01,SHIVANSHU,Madhya Pradesh,Indore,Clothing,Trousers,1,536.00,91.00,0.1698
+B-25803,2018-10-05,2018-10-01,SHIVANSHU,Madhya Pradesh,Indore,Clothing,Shirt,5,137.00,5.00,0.0365
+B-25803,2018-10-05,2018-10-01,SHIVANSHU,Madhya Pradesh,Indore,Electronics,Printers,2,757.00,371.00,0.4901
+B-25803,2018-10-05,2018-10-01,SHIVANSHU,Madhya Pradesh,Indore,Furniture,Chairs,3,511.00,194.00,0.3796
+B-25803,2018-10-05,2018-10-01,SHIVANSHU,Madhya Pradesh,Indore,Clothing,Stole,4,185.00,48.00,0.2595
+B-25803,2018-10-05,2018-10-01,SHIVANSHU,Madhya Pradesh,Indore,Clothing,Saree,6,765.00,8.00,0.0105
+B-25804,2018-10-05,2018-10-01,SUDHEER,Karnataka,Bengaluru,Clothing,T-Shirt,5,156.00,36.00,0.2308
+B-25804,2018-10-05,2018-10-01,SUDHEER,Karnataka,Bengaluru,Electronics,Printers,3,321.00,26.00,0.0810
+B-25805,2018-10-05,2018-10-01,ANKIT,Maharashtra,Mumbai,Furniture,Chairs,2,112.00,15.00,0.1339
+B-25806,2018-10-06,2018-10-01,DHANRAJ,Madhya Pradesh,Indore,Furniture,Tables,4,632.00,-114.00,-0.1804
+B-25807,2018-10-07,2018-10-01,VIPUL,Uttar Pradesh,Lucknow,Clothing,Stole,1,16.00,6.00,0.3750
+B-25808,2018-10-08,2018-10-01,APSINGEKAR,Bihar,Patna,Clothing,Leggings,6,63.00,17.00,0.2698
+B-25808,2018-10-08,2018-10-01,APSINGEKAR,Bihar,Patna,Electronics,Electronic Games,3,146.00,-63.00,-0.4315
+B-25808,2018-10-08,2018-10-01,APSINGEKAR,Bihar,Patna,Clothing,Stole,2,59.00,21.00,0.3559
+B-25808,2018-10-08,2018-10-01,APSINGEKAR,Bihar,Patna,Clothing,Hankerchief,4,210.00,50.00,0.2381
+B-25809,2018-10-09,2018-10-01,SUMAN,Kerala,Thiruvananthapuram,Clothing,Hankerchief,3,154.00,54.00,0.3506
+B-25809,2018-10-09,2018-10-01,SUMAN,Kerala,Thiruvananthapuram,Clothing,Hankerchief,1,53.00,24.00,0.4528
+B-25810,2018-10-10,2018-10-01,NRIPRAJ,Punjab,Chandigarh,Clothing,Hankerchief,4,26.00,10.00,0.3846
+B-25810,2018-10-10,2018-10-01,NRIPRAJ,Punjab,Chandigarh,Clothing,Saree,6,1120.00,199.00,0.1777
+B-25810,2018-10-10,2018-10-01,NRIPRAJ,Punjab,Chandigarh,Clothing,Shirt,3,45.00,6.00,0.1333
+B-25810,2018-10-10,2018-10-01,NRIPRAJ,Punjab,Chandigarh,Electronics,Accessories,3,307.00,74.00,0.2410
+B-25810,2018-10-10,2018-10-01,NRIPRAJ,Punjab,Chandigarh,Clothing,Stole,2,92.00,42.00,0.4565
+B-25810,2018-10-10,2018-10-01,NRIPRAJ,Punjab,Chandigarh,Clothing,Hankerchief,5,29.00,8.00,0.2759
+B-25811,2018-10-10,2018-10-01,UTSAV,Maharashtra,Mumbai,Clothing,Hankerchief,4,126.00,52.00,0.4127
+B-25812,2018-10-10,2018-10-01,KSHITIJ,Madhya Pradesh,Indore,Clothing,Hankerchief,5,259.00,47.00,0.1815
+B-25813,2018-10-10,2018-10-01,HRISHEEKESH,Maharashtra,Mumbai,Furniture,Chairs,7,911.00,202.00,0.2217
+B-25814,2018-10-10,2018-10-01,SWAPNIL,Madhya Pradesh,Indore,Clothing,T-Shirt,7,118.00,35.00,0.2966
+B-25814,2018-10-10,2018-10-01,SWAPNIL,Madhya Pradesh,Indore,Clothing,Saree,4,462.00,169.00,0.3658
+B-25815,2018-10-10,2018-10-01,HARSH,Nagaland,Kohima,Clothing,Stole,2,35.00,14.00,0.4000
+B-25816,2018-10-12,2018-10-01,MANE,Andhra Pradesh,Hyderabad,Clothing,Stole,8,391.00,113.00,0.2890
+B-25817,2018-10-13,2018-10-01,PRANEET,Maharashtra,Mumbai,Electronics,Printers,5,743.00,89.00,0.1198
+B-25818,2018-10-14,2018-10-01,SANDEEP,Madhya Pradesh,Indore,Clothing,Hankerchief,9,75.00,28.00,0.3733
+B-25818,2018-10-14,2018-10-01,SANDEEP,Madhya Pradesh,Indore,Clothing,Kurti,4,36.00,0.00,0.0000
+B-25818,2018-10-14,2018-10-01,SANDEEP,Madhya Pradesh,Indore,Clothing,Leggings,2,32.00,11.00,0.3438
+B-25818,2018-10-14,2018-10-01,SANDEEP,Madhya Pradesh,Indore,Furniture,Furnishings,2,94.00,20.00,0.2128
+B-25818,2018-10-14,2018-10-01,SANDEEP,Madhya Pradesh,Indore,Clothing,Hankerchief,4,28.00,14.00,0.5000
+B-25819,2018-10-15,2018-10-01,ANKUR,Madhya Pradesh,Bhopal,Electronics,Electronic Games,3,417.00,49.00,0.1175
+B-25820,2018-10-16,2018-10-01,DHEERAJ,Rajasthan,Jaipur,Furniture,Chairs,1,119.00,1.00,0.0084
+B-25821,2018-10-16,2018-10-01,AJAY,West Bengal,Kolkata,Clothing,Stole,4,60.00,21.00,0.3500
+B-25821,2018-10-16,2018-10-01,AJAY,West Bengal,Kolkata,Clothing,Hankerchief,1,17.00,0.00,0.0000
+B-25821,2018-10-16,2018-10-01,AJAY,West Bengal,Kolkata,Electronics,Accessories,3,125.00,0.00,0.0000
+B-25822,2018-10-18,2018-10-01,TEJAS,Karnataka,Bengaluru,Clothing,Saree,2,34.00,13.00,0.3824
+B-25823,2018-10-18,2018-10-01,ROHAN,Maharashtra,Mumbai,Electronics,Electronic Games,8,2103.00,322.00,0.1531
+B-25823,2018-10-18,2018-10-01,ROHAN,Maharashtra,Mumbai,Furniture,Furnishings,2,104.00,2.00,0.0192
+B-25823,2018-10-18,2018-10-01,ROHAN,Maharashtra,Mumbai,Electronics,Accessories,1,59.00,6.00,0.1017
+B-25823,2018-10-18,2018-10-01,ROHAN,Maharashtra,Mumbai,Furniture,Furnishings,2,103.00,50.00,0.4854
+B-25824,2018-10-20,2018-10-01,SHYAM,Madhya Pradesh,Indore,Furniture,Furnishings,2,101.00,38.00,0.3762
+B-25825,2018-10-21,2018-10-01,KARTIK,Madhya Pradesh,Indore,Electronics,Phones,5,911.00,355.00,0.3897
+B-25825,2018-10-21,2018-10-01,KARTIK,Madhya Pradesh,Indore,Clothing,Stole,6,115.00,25.00,0.2174
+B-25825,2018-10-21,2018-10-01,KARTIK,Madhya Pradesh,Indore,Clothing,Saree,5,140.00,6.00,0.0429
+B-25826,2018-10-22,2018-10-01,TANUSHREE,Maharashtra,Mumbai,Electronics,Printers,2,637.00,261.00,0.4097
+B-25827,2018-10-23,2018-10-01,SHEETAL,Madhya Pradesh,Indore,Furniture,Chairs,3,156.00,21.00,0.1346
+B-25828,2018-10-24,2018-10-01,NIKITA,Punjab,Chandigarh,Clothing,Saree,3,537.00,107.00,0.1993
+B-25828,2018-10-24,2018-10-01,NIKITA,Punjab,Chandigarh,Clothing,Leggings,1,15.00,2.00,0.1333
+B-25828,2018-10-24,2018-10-01,NIKITA,Punjab,Chandigarh,Clothing,Saree,3,128.00,-3.00,-0.0234
+B-25828,2018-10-24,2018-10-01,NIKITA,Punjab,Chandigarh,Clothing,Saree,5,222.00,35.00,0.1577
+B-25829,2018-10-25,2018-10-01,APOORVA,Haryana,Chandigarh,Clothing,Hankerchief,7,345.00,38.00,0.1101
+B-25830,2018-10-26,2018-10-01,AASTHA,Himachal Pradesh,Shimla,Clothing,Hankerchief,6,41.00,11.00,0.2683
+B-25830,2018-10-26,2018-10-01,AASTHA,Himachal Pradesh,Shimla,Clothing,Saree,2,54.00,1.00,0.0185
+B-25830,2018-10-26,2018-10-01,AASTHA,Himachal Pradesh,Shimla,Clothing,Skirt,8,71.00,0.00,0.0000
+B-25830,2018-10-26,2018-10-01,AASTHA,Himachal Pradesh,Shimla,Electronics,Accessories,2,93.00,15.00,0.1613
+B-25830,2018-10-26,2018-10-01,AASTHA,Himachal Pradesh,Shimla,Electronics,Phones,7,1063.00,64.00,0.0602
+B-25830,2018-10-26,2018-10-01,AASTHA,Himachal Pradesh,Shimla,Electronics,Phones,3,1954.00,782.00,0.4002
+B-25831,2018-10-27,2018-10-01,MAHIMA,Sikkim,Gangtok,Clothing,Saree,6,693.00,254.00,0.3665
+B-25832,2018-10-28,2018-10-01,HARSHITA,Maharashtra,Mumbai,Furniture,Bookcases,3,504.00,116.00,0.2302
+B-25833,2018-10-29,2018-10-01,KRISHNA,Madhya Pradesh,Indore,Clothing,Hankerchief,5,64.00,27.00,0.4219
+B-25833,2018-10-29,2018-10-01,KRISHNA,Madhya Pradesh,Indore,Clothing,Hankerchief,9,36.00,4.00,0.1111
+B-25833,2018-10-29,2018-10-01,KRISHNA,Madhya Pradesh,Indore,Clothing,Stole,3,45.00,16.00,0.3556
+B-25834,2018-10-29,2018-10-01,ANANYA,Andhra Pradesh,Hyderabad,Clothing,Stole,1,16.00,5.00,0.3125
+B-25835,2018-10-29,2018-10-01,MOUMITA,Gujarat,Ahmedabad,Clothing,Leggings,5,52.00,11.00,0.2115
+B-25835,2018-10-29,2018-10-01,MOUMITA,Gujarat,Ahmedabad,Clothing,Leggings,2,27.00,2.00,0.0741
+B-25835,2018-10-29,2018-10-01,MOUMITA,Gujarat,Ahmedabad,Clothing,Stole,3,155.00,26.00,0.1677
+B-25836,2018-10-29,2018-10-01,ARTI,Maharashtra,Pune,Electronics,Printers,9,1298.00,65.00,0.0501
+B-25837,2018-10-29,2018-10-01,PALAK,Maharashtra,Mumbai,Clothing,Stole,5,263.00,50.00,0.1901
+B-25838,2018-10-29,2018-10-01,SANJANA,Madhya Pradesh,Indore,Clothing,Hankerchief,5,70.00,26.00,0.3714
+B-25838,2018-10-29,2018-10-01,SANJANA,Madhya Pradesh,Indore,Clothing,Hankerchief,7,81.00,19.00,0.2346
+B-25838,2018-10-29,2018-10-01,SANJANA,Madhya Pradesh,Indore,Electronics,Printers,3,955.00,305.00,0.3194
+B-25838,2018-10-29,2018-10-01,SANJANA,Madhya Pradesh,Indore,Clothing,Stole,3,161.00,40.00,0.2484
+B-25839,2018-10-30,2018-10-01,PRANJALI,West Bengal,Kolkata,Clothing,Saree,7,1250.00,486.00,0.3888
+B-25840,2018-10-31,2018-10-01,SNEHA,Karnataka,Bengaluru,Furniture,Bookcases,2,246.00,61.00,0.2480
+B-25840,2018-10-31,2018-10-01,SNEHA,Karnataka,Bengaluru,Furniture,Bookcases,2,298.00,74.00,0.2483
+B-25840,2018-10-31,2018-10-01,SNEHA,Karnataka,Bengaluru,Clothing,Saree,6,262.00,64.00,0.2443
+B-25841,2018-11-01,2018-11-01,ASHVINI,Maharashtra,Mumbai,Clothing,Skirt,2,22.00,11.00,0.5000
+B-25842,2018-11-02,2018-11-01,SHEETAL,Madhya Pradesh,Indore,Electronics,Printers,8,1543.00,370.00,0.2398
+B-25843,2018-11-03,2018-11-01,MRUNAL,Maharashtra,Mumbai,Clothing,Skirt,6,50.00,7.00,0.1400
+B-25843,2018-11-03,2018-11-01,MRUNAL,Maharashtra,Mumbai,Electronics,Accessories,3,214.00,30.00,0.1402
+B-25843,2018-11-03,2018-11-01,MRUNAL,Maharashtra,Mumbai,Clothing,Hankerchief,5,255.00,74.00,0.2902
+B-25843,2018-11-03,2018-11-01,MRUNAL,Maharashtra,Mumbai,Clothing,Hankerchief,3,18.00,6.00,0.3333
+B-25843,2018-11-03,2018-11-01,MRUNAL,Maharashtra,Mumbai,Clothing,Stole,2,45.00,0.00,0.0000
+B-25844,2018-11-03,2018-11-01,SWATI,Madhya Pradesh,Indore,Clothing,Saree,2,86.00,8.00,0.0930
+B-25845,2018-11-03,2018-11-01,SNEL,Kerala,Thiruvananthapuram,Electronics,Phones,4,274.00,-7.00,-0.0255
+B-25845,2018-11-03,2018-11-01,SNEL,Kerala,Thiruvananthapuram,Clothing,Kurti,4,82.00,33.00,0.4024
+B-25845,2018-11-03,2018-11-01,SNEL,Kerala,Thiruvananthapuram,Electronics,Printers,2,757.00,371.00,0.4901
+B-25845,2018-11-03,2018-11-01,SNEL,Kerala,Thiruvananthapuram,Clothing,Stole,5,132.00,54.00,0.4091
+B-25846,2018-11-03,2018-11-01,SOODESH,Punjab,Chandigarh,Clothing,Leggings,7,94.00,7.00,0.0745
+B-25847,2018-11-03,2018-11-01,ANIKET,Haryana,Chandigarh,Electronics,Printers,2,643.00,225.00,0.3499
+B-25847,2018-11-03,2018-11-01,ANIKET,Haryana,Chandigarh,Furniture,Furnishings,10,264.00,71.00,0.2689
+B-25848,2018-11-03,2018-11-01,ROHAN,Himachal Pradesh,Shimla,Furniture,Furnishings,3,147.00,21.00,0.1429
+B-25848,2018-11-03,2018-11-01,ROHAN,Himachal Pradesh,Shimla,Clothing,Hankerchief,2,16.00,8.00,0.5000
+B-25848,2018-11-03,2018-11-01,ROHAN,Himachal Pradesh,Shimla,Electronics,Electronic Games,6,648.00,50.00,0.0772
+B-25849,2018-11-04,2018-11-01,K,Sikkim,Gangtok,Electronics,Phones,3,336.00,123.00,0.3661
+B-25850,2018-11-05,2018-11-01,ABHISHEK,Goa,Goa,Clothing,T-Shirt,3,45.00,1.00,0.0222
+B-25850,2018-11-05,2018-11-01,ABHISHEK,Goa,Goa,Clothing,Hankerchief,2,93.00,-1.00,-0.0108
+B-25850,2018-11-05,2018-11-01,ABHISHEK,Goa,Goa,Clothing,Leggings,5,52.00,18.00,0.3462
+B-25850,2018-11-05,2018-11-01,ABHISHEK,Goa,Goa,Clothing,Stole,3,148.00,24.00,0.1622
+B-25850,2018-11-05,2018-11-01,ABHISHEK,Goa,Goa,Clothing,Hankerchief,4,24.00,1.00,0.0417
+B-25850,2018-11-05,2018-11-01,ABHISHEK,Goa,Goa,Electronics,Accessories,2,513.00,215.00,0.4191
+B-25850,2018-11-05,2018-11-01,ABHISHEK,Goa,Goa,Clothing,Trousers,2,117.00,36.00,0.3077
+B-25850,2018-11-05,2018-11-01,ABHISHEK,Goa,Goa,Electronics,Phones,11,916.00,192.00,0.2096
+B-25850,2018-11-05,2018-11-01,ABHISHEK,Goa,Goa,Clothing,Saree,4,485.00,199.00,0.4103
+B-25851,2018-11-06,2018-11-01,KUSHAL,Nagaland,Kohima,Clothing,Hankerchief,2,10.00,2.00,0.2000
+B-25851,2018-11-06,2018-11-01,KUSHAL,Nagaland,Kohima,Electronics,Printers,2,300.00,42.00,0.1400
+B-25851,2018-11-06,2018-11-01,KUSHAL,Nagaland,Kohima,Clothing,T-Shirt,2,57.00,27.00,0.4737
+B-25851,2018-11-06,2018-11-01,KUSHAL,Nagaland,Kohima,Clothing,Saree,2,103.00,46.00,0.4466
+B-25851,2018-11-06,2018-11-01,KUSHAL,Nagaland,Kohima,Furniture,Bookcases,3,336.00,71.00,0.2113
+B-25851,2018-11-06,2018-11-01,KUSHAL,Nagaland,Kohima,Clothing,Hankerchief,6,53.00,24.00,0.4528
+B-25851,2018-11-06,2018-11-01,KUSHAL,Nagaland,Kohima,Clothing,T-Shirt,5,90.00,29.00,0.3222
+B-25851,2018-11-06,2018-11-01,KUSHAL,Nagaland,Kohima,Clothing,Saree,3,62.00,1.00,0.0161
+B-25851,2018-11-06,2018-11-01,KUSHAL,Nagaland,Kohima,Clothing,Kurti,5,135.00,54.00,0.4000
+B-25851,2018-11-06,2018-11-01,KUSHAL,Nagaland,Kohima,Clothing,T-Shirt,9,237.00,47.00,0.1983
+B-25852,2018-11-07,2018-11-01,SOUMYABRATA,Andhra Pradesh,Hyderabad,Electronics,Printers,1,320.00,144.00,0.4500
+B-25852,2018-11-07,2018-11-01,SOUMYABRATA,Andhra Pradesh,Hyderabad,Clothing,Hankerchief,2,24.00,1.00,0.0417
+B-25852,2018-11-07,2018-11-01,SOUMYABRATA,Andhra Pradesh,Hyderabad,Clothing,Hankerchief,4,45.00,12.00,0.2667
+B-25852,2018-11-07,2018-11-01,SOUMYABRATA,Andhra Pradesh,Hyderabad,Clothing,Stole,2,97.00,17.00,0.1753
+B-25852,2018-11-07,2018-11-01,SOUMYABRATA,Andhra Pradesh,Hyderabad,Clothing,Stole,1,50.00,16.00,0.3200
+B-25852,2018-11-07,2018-11-01,SOUMYABRATA,Andhra Pradesh,Hyderabad,Furniture,Tables,4,869.00,67.00,0.0771
+B-25852,2018-11-07,2018-11-01,SOUMYABRATA,Andhra Pradesh,Hyderabad,Clothing,Kurti,5,105.00,33.00,0.3143
+B-25853,2018-11-08,2018-11-01,GAURAV,Gujarat,Ahmedabad,Clothing,Skirt,6,39.00,16.00,0.4103
+B-25853,2018-11-08,2018-11-01,GAURAV,Gujarat,Ahmedabad,Clothing,Hankerchief,3,30.00,14.00,0.4667
+B-25853,2018-11-08,2018-11-01,GAURAV,Gujarat,Ahmedabad,Clothing,Hankerchief,2,26.00,11.00,0.4231
+B-25853,2018-11-08,2018-11-01,GAURAV,Gujarat,Ahmedabad,Clothing,Saree,2,19.00,6.00,0.3158
+B-25853,2018-11-08,2018-11-01,GAURAV,Gujarat,Ahmedabad,Electronics,Printers,3,579.00,139.00,0.2401
+B-25853,2018-11-08,2018-11-01,GAURAV,Gujarat,Ahmedabad,Furniture,Chairs,5,2093.00,721.00,0.3445
+B-25853,2018-11-08,2018-11-01,GAURAV,Gujarat,Ahmedabad,Furniture,Furnishings,4,95.00,11.00,0.1158
+B-25853,2018-11-08,2018-11-01,GAURAV,Gujarat,Ahmedabad,Clothing,Saree,3,128.00,4.00,0.0312
+B-25853,2018-11-08,2018-11-01,GAURAV,Gujarat,Ahmedabad,Clothing,Stole,4,199.00,48.00,0.2412
+B-25854,2018-11-08,2018-11-01,SHUBHAM,Maharashtra,Pune,Clothing,Stole,6,149.00,48.00,0.3221
+B-25854,2018-11-08,2018-11-01,SHUBHAM,Maharashtra,Pune,Clothing,Hankerchief,9,436.00,131.00,0.3005
+B-25854,2018-11-08,2018-11-01,SHUBHAM,Maharashtra,Pune,Clothing,Hankerchief,3,76.00,19.00,0.2500
+B-25854,2018-11-08,2018-11-01,SHUBHAM,Maharashtra,Pune,Clothing,Stole,4,88.00,16.00,0.1818
+B-25854,2018-11-08,2018-11-01,SHUBHAM,Maharashtra,Pune,Furniture,Furnishings,7,342.00,154.00,0.4503
+B-25854,2018-11-08,2018-11-01,SHUBHAM,Maharashtra,Pune,Clothing,Hankerchief,3,40.00,16.00,0.4000
+B-25854,2018-11-08,2018-11-01,SHUBHAM,Maharashtra,Pune,Clothing,Saree,3,53.00,-2.00,-0.0377
+B-25854,2018-11-08,2018-11-01,SHUBHAM,Maharashtra,Pune,Clothing,Saree,2,381.00,144.00,0.3780
+B-25855,2018-11-08,2018-11-01,ABHIJEET,Madhya Pradesh,Bhopal,Electronics,Printers,4,829.00,19.00,0.0229
+B-25855,2018-11-08,2018-11-01,ABHIJEET,Madhya Pradesh,Bhopal,Electronics,Electronic Games,2,442.00,31.00,0.0701
+B-25855,2018-11-08,2018-11-01,ABHIJEET,Madhya Pradesh,Bhopal,Clothing,Hankerchief,3,90.00,17.00,0.1889
+B-25855,2018-11-08,2018-11-01,ABHIJEET,Madhya Pradesh,Bhopal,Clothing,Hankerchief,2,98.00,12.00,0.1224
+B-25855,2018-11-08,2018-11-01,ABHIJEET,Madhya Pradesh,Bhopal,Clothing,Hankerchief,2,61.00,30.00,0.4918
+B-25855,2018-11-08,2018-11-01,ABHIJEET,Madhya Pradesh,Bhopal,Clothing,Saree,8,1027.00,441.00,0.4294
+B-25855,2018-11-08,2018-11-01,ABHIJEET,Madhya Pradesh,Bhopal,Electronics,Printers,5,1319.00,567.00,0.4299
+B-25855,2018-11-08,2018-11-01,ABHIJEET,Madhya Pradesh,Bhopal,Furniture,Bookcases,1,197.00,73.00,0.3706
+B-25855,2018-11-08,2018-11-01,ABHIJEET,Madhya Pradesh,Bhopal,Furniture,Furnishings,5,550.00,242.00,0.4400
+B-25856,2018-11-10,2018-11-01,ABHIJEET,Maharashtra,Mumbai,Clothing,Stole,3,74.00,29.00,0.3919
+B-25856,2018-11-10,2018-11-01,ABHIJEET,Maharashtra,Mumbai,Clothing,Skirt,2,10.00,2.00,0.2000
+B-25856,2018-11-10,2018-11-01,ABHIJEET,Maharashtra,Mumbai,Clothing,Saree,5,689.00,90.00,0.1306
+B-25856,2018-11-10,2018-11-01,ABHIJEET,Maharashtra,Mumbai,Clothing,Saree,2,257.00,3.00,0.0117
+B-25856,2018-11-10,2018-11-01,ABHIJEET,Maharashtra,Mumbai,Clothing,Saree,1,48.00,6.00,0.1250
+B-25857,2018-11-10,2018-11-01,ANAND,Madhya Pradesh,Indore,Electronics,Accessories,8,324.00,39.00,0.1204
+B-25857,2018-11-10,2018-11-01,ANAND,Madhya Pradesh,Indore,Furniture,Bookcases,4,598.00,166.00,0.2776
+B-25857,2018-11-10,2018-11-01,ANAND,Madhya Pradesh,Indore,Furniture,Furnishings,2,227.00,59.00,0.2599
+B-25858,2018-11-13,2018-11-01,SWAPNIL,Maharashtra,Mumbai,Clothing,Hankerchief,3,22.00,8.00,0.3636
+B-25858,2018-11-13,2018-11-01,SWAPNIL,Maharashtra,Mumbai,Clothing,Skirt,4,29.00,11.00,0.3793
+B-25858,2018-11-13,2018-11-01,SWAPNIL,Maharashtra,Mumbai,Clothing,Skirt,2,27.00,5.00,0.1852
+B-25858,2018-11-13,2018-11-01,SWAPNIL,Maharashtra,Mumbai,Clothing,Shirt,2,82.00,13.00,0.1585
+B-25858,2018-11-13,2018-11-01,SWAPNIL,Maharashtra,Mumbai,Electronics,Accessories,7,294.00,109.00,0.3707
+B-25858,2018-11-13,2018-11-01,SWAPNIL,Maharashtra,Mumbai,Clothing,Saree,1,16.00,0.00,0.0000
+B-25858,2018-11-13,2018-11-01,SWAPNIL,Maharashtra,Mumbai,Clothing,Saree,2,245.00,30.00,0.1224
+B-25858,2018-11-13,2018-11-01,SWAPNIL,Maharashtra,Mumbai,Furniture,Bookcases,2,223.00,27.00,0.1211
+B-25858,2018-11-13,2018-11-01,SWAPNIL,Maharashtra,Mumbai,Electronics,Electronic Games,11,2457.00,665.00,0.2707
+B-25859,2018-11-14,2018-11-01,CHIKKU,Madhya Pradesh,Indore,Furniture,Bookcases,2,724.00,253.00,0.3494
+B-25860,2018-11-15,2018-11-01,AKSHAY,Tamil Nadu,Chennai,Clothing,Kurti,3,112.00,24.00,0.2143
+B-25861,2018-11-15,2018-11-01,AAYUSH,Uttar Pradesh,Lucknow,Clothing,Saree,3,128.00,4.00,0.0312
+B-25861,2018-11-15,2018-11-01,AAYUSH,Uttar Pradesh,Lucknow,Clothing,Stole,2,50.00,3.00,0.0600
+B-25861,2018-11-15,2018-11-01,AAYUSH,Uttar Pradesh,Lucknow,Clothing,Hankerchief,5,62.00,6.00,0.0968
+B-25861,2018-11-15,2018-11-01,AAYUSH,Uttar Pradesh,Lucknow,Clothing,Hankerchief,3,44.00,14.00,0.3182
+B-25861,2018-11-15,2018-11-01,AAYUSH,Uttar Pradesh,Lucknow,Clothing,Hankerchief,2,56.00,18.00,0.3214
+B-25861,2018-11-15,2018-11-01,AAYUSH,Uttar Pradesh,Lucknow,Electronics,Electronic Games,3,216.00,-83.00,-0.3843
+B-25862,2018-11-15,2018-11-01,AMOL,Bihar,Patna,Furniture,Bookcases,5,2061.00,701.00,0.3401
+B-25862,2018-11-15,2018-11-01,AMOL,Bihar,Patna,Clothing,Stole,4,121.00,41.00,0.3388
+B-25862,2018-11-15,2018-11-01,AMOL,Bihar,Patna,Clothing,Stole,3,80.00,3.00,0.0375
+B-25863,2018-11-15,2018-11-01,MANIBALAN,Kerala,Thiruvananthapuram,Clothing,Stole,7,189.00,87.00,0.4603
+B-25864,2018-11-15,2018-11-01,AROMAL,Maharashtra,Mumbai,Clothing,Stole,4,100.00,6.00,0.0600
+B-25864,2018-11-15,2018-11-01,AROMAL,Maharashtra,Mumbai,Clothing,Hankerchief,1,17.00,5.00,0.2941
+B-25864,2018-11-15,2018-11-01,AROMAL,Maharashtra,Mumbai,Clothing,Leggings,2,22.00,8.00,0.3636
+B-25864,2018-11-15,2018-11-01,AROMAL,Maharashtra,Mumbai,Clothing,Hankerchief,2,27.00,9.00,0.3333
+B-25865,2018-11-15,2018-11-01,ARUN,Madhya Pradesh,Indore,Clothing,Saree,3,85.00,-1.00,-0.0118
+B-25866,2018-11-16,2018-11-01,KOMAL,Himachal Pradesh,Shimla,Clothing,Stole,2,51.00,14.00,0.2745
+B-25867,2018-11-17,2018-11-01,ANKIT,Sikkim,Gangtok,Clothing,Stole,3,31.00,14.00,0.4516
+B-25867,2018-11-17,2018-11-01,ANKIT,Sikkim,Gangtok,Clothing,Kurti,6,240.00,12.00,0.0500
+B-25867,2018-11-17,2018-11-01,ANKIT,Sikkim,Gangtok,Clothing,Shirt,4,163.00,26.00,0.1595
+B-25868,2018-11-18,2018-11-01,VIKASH,Goa,Goa,Electronics,Accessories,2,170.00,73.00,0.4294
+B-25868,2018-11-18,2018-11-01,VIKASH,Goa,Goa,Electronics,Phones,1,62.00,-1.00,-0.0161
+B-25868,2018-11-18,2018-11-01,VIKASH,Goa,Goa,Furniture,Tables,2,1118.00,206.00,0.1843
+B-25869,2018-11-19,2018-11-01,PARAKH,Nagaland,Kohima,Clothing,Saree,3,86.00,9.00,0.1047
+B-25870,2018-11-20,2018-11-01,PRANAV,Andhra Pradesh,Hyderabad,Clothing,Kurti,1,10.00,4.00,0.4000
+B-25870,2018-11-20,2018-11-01,PRANAV,Andhra Pradesh,Hyderabad,Clothing,Saree,7,845.00,84.00,0.0994
+B-25870,2018-11-20,2018-11-01,PRANAV,Andhra Pradesh,Hyderabad,Furniture,Furnishings,3,57.00,7.00,0.1228
+B-25870,2018-11-20,2018-11-01,PRANAV,Andhra Pradesh,Hyderabad,Clothing,Hankerchief,9,473.00,113.00,0.2389
+B-25871,2018-11-21,2018-11-01,GUNJAL,Gujarat,Surat,Clothing,Hankerchief,4,118.00,25.00,0.2119
+B-25872,2018-11-22,2018-11-01,SAURABH,Maharashtra,Mumbai,Clothing,Shirt,2,57.00,27.00,0.4737
+B-25873,2018-11-23,2018-11-01,DIVYETA,Madhya Pradesh,Indore,Clothing,Stole,3,66.00,12.00,0.1818
+B-25873,2018-11-23,2018-11-01,DIVYETA,Madhya Pradesh,Indore,Electronics,Electronic Games,3,367.00,73.00,0.1989
+B-25873,2018-11-23,2018-11-01,DIVYETA,Madhya Pradesh,Indore,Clothing,Hankerchief,1,7.00,1.00,0.1429
+B-25873,2018-11-23,2018-11-01,DIVYETA,Madhya Pradesh,Indore,Electronics,Phones,2,1275.00,357.00,0.2800
+B-25873,2018-11-23,2018-11-01,DIVYETA,Madhya Pradesh,Indore,Clothing,Kurti,2,42.00,12.00,0.2857
+B-25874,2018-11-24,2018-11-01,MEGHA,Rajasthan,Udaipur,Clothing,T-Shirt,5,124.00,54.00,0.4355
+B-25875,2018-11-24,2018-11-01,DIVYESHKUMAR,Uttar Pradesh,Allahabad,Clothing,Saree,2,248.00,8.00,0.0323
+B-25876,2018-11-24,2018-11-01,BHOSALE,Punjab,Amritsar,Clothing,Trousers,4,282.00,14.00,0.0496
+B-25877,2018-11-24,2018-11-01,DASHYAM,Gujarat,Surat,Clothing,Trousers,2,1137.00,568.00,0.4996
+B-25877,2018-11-24,2018-11-01,DASHYAM,Gujarat,Surat,Furniture,Chairs,5,269.00,33.00,0.1227
+B-25877,2018-11-24,2018-11-01,DASHYAM,Gujarat,Surat,Clothing,Skirt,2,24.00,8.00,0.3333
+B-25878,2018-11-24,2018-11-01,MRINAL,Maharashtra,Mumbai,Furniture,Furnishings,3,165.00,46.00,0.2788
+B-25878,2018-11-24,2018-11-01,MRINAL,Maharashtra,Mumbai,Clothing,Leggings,4,46.00,0.00,0.0000
+B-25878,2018-11-24,2018-11-01,MRINAL,Maharashtra,Mumbai,Clothing,T-Shirt,3,84.00,41.00,0.4881
+B-25878,2018-11-24,2018-11-01,MRINAL,Maharashtra,Mumbai,Clothing,Stole,5,140.00,15.00,0.1071
+B-25878,2018-11-24,2018-11-01,MRINAL,Maharashtra,Mumbai,Furniture,Bookcases,5,741.00,267.00,0.3603
+B-25878,2018-11-24,2018-11-01,MRINAL,Maharashtra,Mumbai,Furniture,Chairs,6,719.00,303.00,0.4214
+B-25879,2018-11-24,2018-11-01,SIDDHARTH,Madhya Pradesh,Indore,Clothing,Kurti,2,57.00,28.00,0.4912
+B-25880,2018-11-24,2018-11-01,APOORV,Rajasthan,Udaipur,Clothing,Stole,2,108.00,37.00,0.3426
+B-25881,2018-11-25,2018-11-01,POOJA,Uttar Pradesh,Allahabad,Clothing,Hankerchief,3,37.00,3.00,0.0811
+B-25881,2018-11-25,2018-11-01,POOJA,Uttar Pradesh,Allahabad,Clothing,Leggings,2,26.00,9.00,0.3462
+B-25881,2018-11-25,2018-11-01,POOJA,Uttar Pradesh,Allahabad,Electronics,Electronic Games,6,1351.00,111.00,0.0822
+B-25881,2018-11-25,2018-11-01,POOJA,Uttar Pradesh,Allahabad,Clothing,Trousers,4,2244.00,247.00,0.1101
+B-25881,2018-11-25,2018-11-01,POOJA,Uttar Pradesh,Allahabad,Clothing,Leggings,3,36.00,7.00,0.1944
+B-25881,2018-11-25,2018-11-01,POOJA,Uttar Pradesh,Allahabad,Furniture,Chairs,5,2115.00,23.00,0.0109
+B-25882,2018-11-26,2018-11-01,MASURKAR,Punjab,Amritsar,Clothing,Stole,4,121.00,19.00,0.1570
+B-25883,2018-11-27,2018-11-01,SAPTADEEP,Gujarat,Surat,Clothing,Hankerchief,5,146.00,42.00,0.2877
+B-25883,2018-11-27,2018-11-01,SAPTADEEP,Gujarat,Surat,Clothing,Leggings,8,105.00,26.00,0.2476
+B-25883,2018-11-27,2018-11-01,SAPTADEEP,Gujarat,Surat,Furniture,Furnishings,3,127.00,29.00,0.2283
+B-25883,2018-11-27,2018-11-01,SAPTADEEP,Gujarat,Surat,Clothing,Hankerchief,4,16.00,-15.00,-0.9375
+B-25883,2018-11-27,2018-11-01,SAPTADEEP,Gujarat,Surat,Clothing,Leggings,2,10.00,-2.00,-0.2000
+B-25884,2018-11-28,2018-11-01,SUMEET,Maharashtra,Mumbai,Clothing,Hankerchief,4,24.00,2.00,0.0833
+B-25885,2018-11-28,2018-11-01,SHATAYU,Madhya Pradesh,Indore,Clothing,Shirt,2,94.00,27.00,0.2872
+B-25885,2018-11-28,2018-11-01,SHATAYU,Madhya Pradesh,Indore,Furniture,Bookcases,2,394.00,146.00,0.3706
+B-25885,2018-11-28,2018-11-01,SHATAYU,Madhya Pradesh,Indore,Furniture,Chairs,2,734.00,248.00,0.3379
+B-25885,2018-11-28,2018-11-01,SHATAYU,Madhya Pradesh,Indore,Clothing,Stole,7,349.00,0.00,0.0000
+B-25886,2018-11-28,2018-11-01,BRIJESH,Rajasthan,Udaipur,Clothing,Stole,2,89.00,17.00,0.1910
+B-25886,2018-11-28,2018-11-01,BRIJESH,Rajasthan,Udaipur,Electronics,Phones,4,502.00,84.00,0.1673
+B-25886,2018-11-28,2018-11-01,BRIJESH,Rajasthan,Udaipur,Clothing,T-Shirt,4,63.00,1.00,0.0159
+B-25886,2018-11-28,2018-11-01,BRIJESH,Rajasthan,Udaipur,Clothing,Shirt,3,107.00,37.00,0.3458
+B-25887,2018-12-01,2018-12-01,VEDANT,Uttar Pradesh,Allahabad,Clothing,Shirt,6,83.00,6.00,0.0723
+B-25887,2018-12-01,2018-12-01,VEDANT,Uttar Pradesh,Allahabad,Electronics,Printers,6,2125.00,234.00,0.1101
+B-25888,2018-12-02,2018-12-01,ROHAN,Punjab,Amritsar,Clothing,Hankerchief,3,18.00,2.00,0.1111
+B-25888,2018-12-02,2018-12-01,ROHAN,Punjab,Amritsar,Electronics,Phones,3,223.00,4.00,0.0179
+B-25888,2018-12-02,2018-12-01,ROHAN,Punjab,Amritsar,Electronics,Electronic Games,3,646.00,213.00,0.3297
+B-25889,2018-12-03,2018-12-01,ABHISHEK,Gujarat,Surat,Clothing,Kurti,1,31.00,10.00,0.3226
+B-25889,2018-12-03,2018-12-01,ABHISHEK,Gujarat,Surat,Clothing,Kurti,7,119.00,43.00,0.3613
+B-25889,2018-12-03,2018-12-01,ABHISHEK,Gujarat,Surat,Clothing,T-Shirt,4,114.00,11.00,0.0965
+B-25890,2018-12-04,2018-12-01,DIVYANSHA,Maharashtra,Mumbai,Clothing,Saree,9,465.00,207.00,0.4452
+B-25891,2018-12-04,2018-12-01,SHIVANI,Madhya Pradesh,Indore,Clothing,Hankerchief,2,25.00,2.00,0.0800
+B-25891,2018-12-04,2018-12-01,SHIVANI,Madhya Pradesh,Indore,Clothing,Hankerchief,7,97.00,36.00,0.3711
+B-25891,2018-12-04,2018-12-01,SHIVANI,Madhya Pradesh,Indore,Clothing,Stole,4,121.00,41.00,0.3388
+B-25892,2018-12-04,2018-12-01,ADITI,Rajasthan,Udaipur,Clothing,Shirt,3,139.00,30.00,0.2158
+B-25893,2018-12-04,2018-12-01,AASHNA,Uttar Pradesh,Allahabad,Clothing,Stole,7,355.00,114.00,0.3211
+B-25893,2018-12-04,2018-12-01,AASHNA,Uttar Pradesh,Allahabad,Clothing,Kurti,3,61.00,11.00,0.1803
+B-25893,2018-12-04,2018-12-01,AASHNA,Uttar Pradesh,Allahabad,Clothing,Saree,3,149.00,15.00,0.1007
+B-25893,2018-12-04,2018-12-01,AASHNA,Uttar Pradesh,Allahabad,Electronics,Accessories,6,688.00,103.00,0.1497
+B-25893,2018-12-04,2018-12-01,AASHNA,Uttar Pradesh,Allahabad,Electronics,Printers,3,372.00,59.00,0.1586
+B-25893,2018-12-04,2018-12-01,AASHNA,Uttar Pradesh,Allahabad,Clothing,Shirt,7,223.00,62.00,0.2780
+B-25893,2018-12-04,2018-12-01,AASHNA,Uttar Pradesh,Allahabad,Clothing,Stole,3,83.00,12.00,0.1446
+B-25894,2018-12-04,2018-12-01,MONU,Punjab,Amritsar,Furniture,Bookcases,3,1246.00,62.00,0.0498
+B-25895,2018-12-04,2018-12-01,SATHYA,Gujarat,Surat,Furniture,Bookcases,2,388.00,93.00,0.2397
+B-25896,2018-12-05,2018-12-01,AMAN,Maharashtra,Mumbai,Clothing,Skirt,3,31.00,11.00,0.3548
+B-25896,2018-12-05,2018-12-01,AMAN,Maharashtra,Mumbai,Clothing,Kurti,2,42.00,7.00,0.1667
+B-25896,2018-12-05,2018-12-01,AMAN,Maharashtra,Mumbai,Clothing,T-Shirt,8,190.00,68.00,0.3579
+B-25896,2018-12-05,2018-12-01,AMAN,Maharashtra,Mumbai,Clothing,Hankerchief,2,103.00,36.00,0.3495
+B-25896,2018-12-05,2018-12-01,AMAN,Maharashtra,Mumbai,Clothing,Kurti,6,287.00,66.00,0.2300
+B-25896,2018-12-05,2018-12-01,AMAN,Maharashtra,Mumbai,Clothing,Skirt,2,23.00,4.00,0.1739
+B-25896,2018-12-05,2018-12-01,AMAN,Maharashtra,Mumbai,Furniture,Furnishings,2,79.00,-2.00,-0.0253
+B-25897,2018-12-06,2018-12-01,ROHAN,Madhya Pradesh,Indore,Clothing,Stole,3,43.00,5.00,0.1163
+B-25897,2018-12-06,2018-12-01,ROHAN,Madhya Pradesh,Indore,Clothing,Hankerchief,3,33.00,10.00,0.3030
+B-25897,2018-12-06,2018-12-01,ROHAN,Madhya Pradesh,Indore,Clothing,Hankerchief,5,24.00,11.00,0.4583
+B-25897,2018-12-06,2018-12-01,ROHAN,Madhya Pradesh,Indore,Electronics,Electronic Games,6,734.00,213.00,0.2902
+B-25898,2018-12-07,2018-12-01,ABHISHEK,Rajasthan,Udaipur,Clothing,Leggings,3,33.00,13.00,0.3939
+B-25898,2018-12-07,2018-12-01,ABHISHEK,Rajasthan,Udaipur,Clothing,Saree,4,499.00,33.00,0.0661
+B-25898,2018-12-07,2018-12-01,ABHISHEK,Rajasthan,Udaipur,Clothing,Stole,3,147.00,73.00,0.4966
+B-25898,2018-12-07,2018-12-01,ABHISHEK,Rajasthan,Udaipur,Clothing,T-Shirt,3,53.00,5.00,0.0943
+B-25898,2018-12-07,2018-12-01,ABHISHEK,Rajasthan,Udaipur,Electronics,Electronic Games,2,171.00,2.00,0.0117
+B-25898,2018-12-07,2018-12-01,ABHISHEK,Rajasthan,Udaipur,Furniture,Tables,3,915.00,-99.00,-0.1082
+B-25898,2018-12-07,2018-12-01,ABHISHEK,Rajasthan,Udaipur,Clothing,Shirt,4,191.00,93.00,0.4869
+B-25898,2018-12-07,2018-12-01,ABHISHEK,Rajasthan,Udaipur,Furniture,Tables,2,857.00,274.00,0.3197
+B-25899,2018-12-08,2018-12-01,AISHWARYA,Uttar Pradesh,Allahabad,Clothing,Leggings,2,22.00,9.00,0.4091
+B-25899,2018-12-08,2018-12-01,AISHWARYA,Uttar Pradesh,Allahabad,Clothing,Skirt,4,28.00,6.00,0.2143
+B-25899,2018-12-08,2018-12-01,AISHWARYA,Uttar Pradesh,Allahabad,Clothing,Saree,1,43.00,17.00,0.3953
+B-25899,2018-12-08,2018-12-01,AISHWARYA,Uttar Pradesh,Allahabad,Furniture,Chairs,2,846.00,9.00,0.0106
+B-25900,2018-12-09,2018-12-01,ANAND,Punjab,Amritsar,Clothing,Leggings,1,15.00,2.00,0.1333
+B-25900,2018-12-09,2018-12-01,ANAND,Punjab,Amritsar,Clothing,T-Shirt,5,140.00,68.00,0.4857
+B-25900,2018-12-09,2018-12-01,ANAND,Punjab,Amritsar,Electronics,Phones,2,210.00,62.00,0.2952
+B-25901,2018-12-10,2018-12-01,SURAJ,Gujarat,Surat,Clothing,Hankerchief,3,158.00,38.00,0.2405
+B-25901,2018-12-10,2018-12-01,SURAJ,Gujarat,Surat,Clothing,T-Shirt,2,90.00,27.00,0.3000
+B-25901,2018-12-10,2018-12-01,SURAJ,Gujarat,Surat,Furniture,Furnishings,3,159.00,2.00,0.0126
+B-25901,2018-12-10,2018-12-01,SURAJ,Gujarat,Surat,Clothing,Hankerchief,2,61.00,28.00,0.4590
+B-25902,2018-12-10,2018-12-01,ISHPREET,Maharashtra,Mumbai,Clothing,Saree,7,79.00,6.00,0.0759
+B-25902,2018-12-10,2018-12-01,ISHPREET,Maharashtra,Mumbai,Furniture,Bookcases,2,268.00,6.00,0.0224
+B-25902,2018-12-10,2018-12-01,ISHPREET,Maharashtra,Mumbai,Electronics,Accessories,7,802.00,120.00,0.1496
+B-25902,2018-12-10,2018-12-01,ISHPREET,Maharashtra,Mumbai,Clothing,Trousers,3,1700.00,85.00,0.0500
+B-25902,2018-12-10,2018-12-01,ISHPREET,Maharashtra,Mumbai,Electronics,Accessories,4,154.00,26.00,0.1688
+B-25903,2018-12-10,2018-12-01,AMLAN,Madhya Pradesh,Indore,Electronics,Accessories,8,455.00,77.00,0.1692
+B-25903,2018-12-10,2018-12-01,AMLAN,Madhya Pradesh,Indore,Clothing,Hankerchief,2,19.00,8.00,0.4211
+B-25903,2018-12-10,2018-12-01,AMLAN,Madhya Pradesh,Indore,Clothing,Leggings,3,25.00,11.00,0.4400
+B-25903,2018-12-10,2018-12-01,AMLAN,Madhya Pradesh,Indore,Clothing,Hankerchief,3,37.00,17.00,0.4595
+B-25903,2018-12-10,2018-12-01,AMLAN,Madhya Pradesh,Indore,Furniture,Furnishings,2,60.00,-10.00,-0.1667
+B-25903,2018-12-10,2018-12-01,AMLAN,Madhya Pradesh,Indore,Clothing,Hankerchief,4,204.00,94.00,0.4608
+B-25903,2018-12-10,2018-12-01,AMLAN,Madhya Pradesh,Indore,Clothing,Shirt,2,74.00,33.00,0.4459
+B-25903,2018-12-10,2018-12-01,AMLAN,Madhya Pradesh,Indore,Electronics,Phones,2,336.00,57.00,0.1696
+B-25904,2018-12-10,2018-12-01,SWAPNIL,Delhi,Delhi,Furniture,Bookcases,2,871.00,131.00,0.1504
+B-25904,2018-12-10,2018-12-01,SWAPNIL,Delhi,Delhi,Furniture,Chairs,2,83.00,12.00,0.1446
+B-25905,2018-12-11,2018-12-01,BHARGAV,Delhi,Delhi,Clothing,Stole,6,152.00,50.00,0.3289
+B-25906,2018-12-11,2018-12-01,ABHIJIT,Delhi,Delhi,Clothing,Stole,3,78.00,27.00,0.3462
+B-25907,2018-12-11,2018-12-01,JAYDEEP,Madhya Pradesh,Bhopal,Clothing,Hankerchief,5,30.00,11.00,0.3667
+B-25908,2018-12-12,2018-12-01,PRADEEP,Delhi,Delhi,Clothing,Kurti,5,179.00,25.00,0.1397
+B-25909,2018-12-13,2018-12-01,SUJAY,Delhi,Delhi,Clothing,Saree,3,168.00,56.00,0.3333
+B-25909,2018-12-13,2018-12-01,SUJAY,Delhi,Delhi,Electronics,Accessories,3,108.00,22.00,0.2037
+B-25909,2018-12-13,2018-12-01,SUJAY,Delhi,Delhi,Electronics,Phones,3,1622.00,248.00,0.1529
+B-25909,2018-12-13,2018-12-01,SUJAY,Delhi,Delhi,Electronics,Phones,5,323.00,122.00,0.3777
+B-25909,2018-12-13,2018-12-01,SUJAY,Delhi,Delhi,Clothing,Skirt,2,12.00,2.00,0.1667
+B-25910,2018-12-14,2018-12-01,JAY,Delhi,Delhi,Clothing,Shirt,5,125.00,15.00,0.1200
+B-25910,2018-12-14,2018-12-01,JAY,Delhi,Delhi,Clothing,Trousers,7,685.00,7.00,0.0102
+B-25910,2018-12-14,2018-12-01,JAY,Delhi,Delhi,Electronics,Electronic Games,5,850.00,289.00,0.3400
+B-25910,2018-12-14,2018-12-01,JAY,Delhi,Delhi,Furniture,Tables,5,1622.00,-624.00,-0.3847
+B-25910,2018-12-14,2018-12-01,JAY,Delhi,Delhi,Clothing,Hankerchief,5,259.00,47.00,0.1815
+B-25910,2018-12-14,2018-12-01,JAY,Delhi,Delhi,Clothing,Shirt,2,33.00,1.00,0.0303
+B-25911,2018-12-15,2018-12-01,PHALGUNI,Madhya Pradesh,Bhopal,Clothing,Kurti,1,40.00,15.00,0.3750
+B-25912,2018-12-16,2018-12-01,PREKSHA,Delhi,Delhi,Clothing,T-Shirt,6,102.00,11.00,0.1078
+B-25913,2018-12-17,2018-12-01,GEETANJALI,Delhi,Delhi,Clothing,Stole,7,103.00,21.00,0.2039
+B-25914,2018-12-18,2018-12-01,KAJAL,Delhi,Delhi,Furniture,Chairs,3,460.00,143.00,0.3109
+B-25914,2018-12-18,2018-12-01,KAJAL,Delhi,Delhi,Clothing,Stole,3,125.00,22.00,0.1760
+B-25915,2018-12-19,2018-12-01,SUKRUTA,Punjab,Amritsar,Electronics,Electronic Games,1,277.00,3.00,0.0108
+B-25916,2018-12-20,2018-12-01,UTKARSH,Gujarat,Surat,Clothing,Skirt,9,80.00,26.00,0.3250
+B-25917,2018-12-21,2018-12-01,SANJAY,Maharashtra,Mumbai,Clothing,T-Shirt,2,100.00,12.00,0.1200
+B-25918,2018-12-22,2018-12-01,KARANDEEP,Madhya Pradesh,Indore,Furniture,Furnishings,5,244.00,122.00,0.5000
+B-25919,2018-12-23,2018-12-01,NEHA,Rajasthan,Udaipur,Clothing,T-Shirt,1,28.00,4.00,0.1429
+B-25919,2018-12-23,2018-12-01,NEHA,Rajasthan,Udaipur,Clothing,Stole,7,110.00,12.00,0.1091
+B-25919,2018-12-23,2018-12-01,NEHA,Rajasthan,Udaipur,Electronics,Printers,2,636.00,204.00,0.3208
+B-25919,2018-12-23,2018-12-01,NEHA,Rajasthan,Udaipur,Electronics,Electronic Games,6,1599.00,37.00,0.0231
+B-25919,2018-12-23,2018-12-01,NEHA,Rajasthan,Udaipur,Electronics,Phones,7,977.00,244.00,0.2497
+B-25920,2018-12-24,2018-12-01,JAYANTI,Uttar Pradesh,Allahabad,Clothing,T-Shirt,2,100.00,7.00,0.0700
+B-25921,2018-12-25,2018-12-01,SANDRA,Punjab,Amritsar,Clothing,T-Shirt,5,170.00,19.00,0.1118
+B-25921,2018-12-25,2018-12-01,SANDRA,Punjab,Amritsar,Electronics,Accessories,2,84.00,-42.00,-0.5000
+B-25921,2018-12-25,2018-12-01,SANDRA,Punjab,Amritsar,Electronics,Accessories,5,71.00,-44.00,-0.6197
+B-25922,2018-12-26,2018-12-01,AKSHATA,Gujarat,Surat,Clothing,Stole,2,52.00,18.00,0.3462
+B-25923,2018-12-27,2018-12-01,VISHAKHA,Maharashtra,Mumbai,Electronics,Accessories,3,226.00,58.00,0.2566
+B-25923,2018-12-27,2018-12-01,VISHAKHA,Maharashtra,Mumbai,Electronics,Printers,3,484.00,28.00,0.0579
+B-25923,2018-12-27,2018-12-01,VISHAKHA,Maharashtra,Mumbai,Clothing,Trousers,1,253.00,-11.00,-0.0435
+B-25923,2018-12-27,2018-12-01,VISHAKHA,Maharashtra,Mumbai,Electronics,Phones,6,3873.00,891.00,0.2301
+B-25924,2018-12-28,2018-12-01,PRAJAKTA,Karnataka,Bengaluru,Furniture,Chairs,2,148.00,54.00,0.3649
+B-25925,2018-12-29,2018-12-01,SHRUTI,Maharashtra,Mumbai,Clothing,Stole,1,27.00,12.00,0.4444
+B-25925,2018-12-29,2018-12-01,SHRUTI,Maharashtra,Mumbai,Electronics,Electronic Games,3,314.00,-41.00,-0.1306
+B-25925,2018-12-29,2018-12-01,SHRUTI,Maharashtra,Mumbai,Furniture,Chairs,3,1228.00,14.00,0.0114
+B-25926,2018-12-30,2018-12-01,DIPALI,Madhya Pradesh,Indore,Clothing,Leggings,5,57.00,6.00,0.1053
+B-25927,2018-12-31,2018-12-01,SHREYA,Uttar Pradesh,Lucknow,Electronics,Electronic Games,4,200.00,7.00,0.0350
+B-25928,2019-01-01,2019-01-01,SMRITI,Bihar,Patna,Furniture,Furnishings,1,25.00,10.00,0.4000
+B-25928,2019-01-01,2019-01-01,SMRITI,Bihar,Patna,Electronics,Accessories,3,122.00,15.00,0.1230
+B-25929,2019-01-02,2019-01-01,GIRASE,Kerala,Thiruvananthapuram,Furniture,Bookcases,3,1308.00,536.00,0.4098
+B-25929,2019-01-02,2019-01-01,GIRASE,Kerala,Thiruvananthapuram,Furniture,Chairs,3,216.00,-135.00,-0.6250
+B-25929,2019-01-02,2019-01-01,GIRASE,Kerala,Thiruvananthapuram,Furniture,Chairs,3,154.00,-85.00,-0.5519
+B-25930,2019-01-03,2019-01-01,MONICA,Punjab,Chandigarh,Clothing,T-Shirt,3,40.00,13.00,0.3250
+B-25930,2019-01-03,2019-01-01,MONICA,Punjab,Chandigarh,Electronics,Electronic Games,5,351.00,-94.00,-0.2678
+B-25930,2019-01-03,2019-01-01,MONICA,Punjab,Chandigarh,Furniture,Bookcases,4,595.00,119.00,0.2000
+B-25930,2019-01-03,2019-01-01,MONICA,Punjab,Chandigarh,Clothing,Hankerchief,5,151.00,29.00,0.1921
+B-25930,2019-01-03,2019-01-01,MONICA,Punjab,Chandigarh,Clothing,Hankerchief,2,58.00,17.00,0.2931
+B-25930,2019-01-03,2019-01-01,MONICA,Punjab,Chandigarh,Clothing,T-Shirt,9,202.00,89.00,0.4406
+B-25931,2019-01-04,2019-01-01,SIDHARTH,Maharashtra,Mumbai,Furniture,Chairs,3,73.00,-36.00,-0.4932
+B-25932,2019-01-04,2019-01-01,BHUTEKAR,Madhya Pradesh,Indore,Furniture,Furnishings,4,71.00,-14.00,-0.1972
+B-25933,2019-01-04,2019-01-01,SHIKHAR,Maharashtra,Mumbai,Clothing,Stole,3,81.00,-44.00,-0.5432
+B-25933,2019-01-04,2019-01-01,SHIKHAR,Maharashtra,Mumbai,Clothing,Saree,6,412.00,-412.00,-1.0000
+B-25933,2019-01-04,2019-01-01,SHIKHAR,Maharashtra,Mumbai,Clothing,Saree,2,207.00,-100.00,-0.4831
+B-25934,2019-01-04,2019-01-01,RAHUL,Madhya Pradesh,Indore,Clothing,Saree,6,105.00,33.00,0.3143
+B-25935,2019-01-04,2019-01-01,SUDHIR,Nagaland,Kohima,Furniture,Chairs,3,162.00,20.00,0.1235
+B-25935,2019-01-04,2019-01-01,SUDHIR,Nagaland,Kohima,Clothing,Hankerchief,3,150.00,32.00,0.2133
+B-25935,2019-01-04,2019-01-01,SUDHIR,Nagaland,Kohima,Furniture,Chairs,4,1657.00,460.00,0.2776
+B-25936,2019-01-05,2019-01-01,NIKHIL,Punjab,Chandigarh,Clothing,Saree,4,61.00,25.00,0.4098
+B-25937,2019-01-05,2019-01-01,ANKIT,Haryana,Chandigarh,Furniture,Bookcases,3,1101.00,352.00,0.3197
+B-25938,2019-01-05,2019-01-01,SHIKHAR,Himachal Pradesh,Shimla,Furniture,Furnishings,2,61.00,1.00,0.0164
+B-25938,2019-01-05,2019-01-01,SHIKHAR,Himachal Pradesh,Shimla,Clothing,Stole,3,59.00,25.00,0.4237
+B-25939,2019-01-05,2019-01-01,VINEET,Sikkim,Gangtok,Electronics,Accessories,2,61.00,18.00,0.2951
+B-25939,2019-01-05,2019-01-01,VINEET,Sikkim,Gangtok,Electronics,Accessories,3,136.00,41.00,0.3015
+B-25939,2019-01-05,2019-01-01,VINEET,Sikkim,Gangtok,Electronics,Electronic Games,4,469.00,33.00,0.0704
+B-25940,2019-01-06,2019-01-01,VIVEK,Goa,Goa,Clothing,Stole,2,55.00,4.00,0.0727
+B-25940,2019-01-06,2019-01-01,VIVEK,Goa,Goa,Clothing,Hankerchief,2,13.00,3.00,0.2308
+B-25940,2019-01-06,2019-01-01,VIVEK,Goa,Goa,Clothing,Leggings,4,46.00,0.00,0.0000
+B-25941,2019-01-07,2019-01-01,JAIDEEP,Nagaland,Kohima,Clothing,Shirt,4,177.00,41.00,0.2316
+B-25942,2019-01-08,2019-01-01,ANKUR,Andhra Pradesh,Hyderabad,Electronics,Printers,2,646.00,-23.00,-0.0356
+B-25943,2019-01-09,2019-01-01,SHARDUL,Gujarat,Ahmedabad,Clothing,Stole,4,48.00,20.00,0.4167
+B-25943,2019-01-09,2019-01-01,SHARDUL,Gujarat,Ahmedabad,Clothing,Hankerchief,4,26.00,7.00,0.2692
+B-25943,2019-01-09,2019-01-01,SHARDUL,Gujarat,Ahmedabad,Clothing,Saree,3,149.00,15.00,0.1007
+B-25943,2019-01-09,2019-01-01,SHARDUL,Gujarat,Ahmedabad,Electronics,Accessories,6,1547.00,340.00,0.2198
+B-25943,2019-01-09,2019-01-01,SHARDUL,Gujarat,Ahmedabad,Clothing,Hankerchief,5,137.00,38.00,0.2774
+B-25944,2019-01-10,2019-01-01,SYED,Maharashtra,Pune,Clothing,Saree,3,169.00,38.00,0.2249
+B-25945,2019-01-11,2019-01-01,MHATRE,Madhya Pradesh,Indore,Furniture,Bookcases,2,245.00,10.00,0.0408
+B-25945,2019-01-11,2019-01-01,MHATRE,Madhya Pradesh,Indore,Clothing,Saree,3,60.00,3.00,0.0500
+B-25945,2019-01-11,2019-01-01,MHATRE,Madhya Pradesh,Indore,Clothing,Shirt,2,63.00,14.00,0.2222
+B-25945,2019-01-11,2019-01-01,MHATRE,Madhya Pradesh,Indore,Electronics,Electronic Games,3,765.00,-36.00,-0.0471
+B-25946,2019-01-12,2019-01-01,SAURABH,Andhra Pradesh,Hyderabad,Electronics,Phones,2,146.00,7.00,0.0479
+B-25947,2019-01-13,2019-01-01,CHETAN,Gujarat,Ahmedabad,Clothing,Hankerchief,6,290.00,35.00,0.1207
+B-25947,2019-01-13,2019-01-01,CHETAN,Gujarat,Ahmedabad,Electronics,Accessories,2,207.00,33.00,0.1594
+B-25948,2019-01-13,2019-01-01,MUKUND,Maharashtra,Pune,Furniture,Furnishings,3,152.00,23.00,0.1513
+B-25949,2019-01-13,2019-01-01,SHANTANU,Maharashtra,Mumbai,Clothing,Hankerchief,3,24.00,11.00,0.4583
+B-25949,2019-01-13,2019-01-01,SHANTANU,Maharashtra,Mumbai,Clothing,Trousers,2,140.00,57.00,0.4071
+B-25949,2019-01-13,2019-01-01,SHANTANU,Maharashtra,Mumbai,Clothing,Hankerchief,3,151.00,9.00,0.0596
+B-25950,2019-01-13,2019-01-01,SHRUTI,Madhya Pradesh,Indore,Clothing,Leggings,1,13.00,4.00,0.3077
+B-25950,2019-01-13,2019-01-01,SHRUTI,Madhya Pradesh,Indore,Clothing,Stole,2,54.00,27.00,0.5000
+B-25950,2019-01-13,2019-01-01,SHRUTI,Madhya Pradesh,Indore,Electronics,Printers,2,644.00,167.00,0.2593
+B-25950,2019-01-13,2019-01-01,SHRUTI,Madhya Pradesh,Indore,Clothing,Shirt,6,261.00,13.00,0.0498
+B-25950,2019-01-13,2019-01-01,SHRUTI,Madhya Pradesh,Indore,Electronics,Printers,5,1622.00,95.00,0.0586
+B-25950,2019-01-13,2019-01-01,SHRUTI,Madhya Pradesh,Indore,Furniture,Furnishings,9,190.00,19.00,0.1000
+B-25950,2019-01-13,2019-01-01,SHRUTI,Madhya Pradesh,Indore,Clothing,Hankerchief,10,158.00,-29.00,-0.1835
+B-25950,2019-01-13,2019-01-01,SHRUTI,Madhya Pradesh,Indore,Clothing,Saree,5,136.00,-33.00,-0.2426
+B-25950,2019-01-13,2019-01-01,SHRUTI,Madhya Pradesh,Indore,Clothing,Stole,5,133.00,5.00,0.0376
+B-25951,2019-01-13,2019-01-01,JESAL,West Bengal,Kolkata,Clothing,Stole,2,102.00,13.00,0.1275
+B-25951,2019-01-13,2019-01-01,JESAL,West Bengal,Kolkata,Electronics,Electronic Games,1,50.00,14.00,0.2800
+B-25951,2019-01-13,2019-01-01,JESAL,West Bengal,Kolkata,Clothing,Hankerchief,9,111.00,11.00,0.0991
+B-25951,2019-01-13,2019-01-01,JESAL,West Bengal,Kolkata,Clothing,Stole,5,120.00,23.00,0.1917
+B-25951,2019-01-13,2019-01-01,JESAL,West Bengal,Kolkata,Electronics,Accessories,1,40.00,18.00,0.4500
+B-25951,2019-01-13,2019-01-01,JESAL,West Bengal,Kolkata,Clothing,Trousers,3,250.00,100.00,0.4000
+B-25951,2019-01-13,2019-01-01,JESAL,West Bengal,Kolkata,Clothing,Stole,2,89.00,29.00,0.3258
+B-25951,2019-01-13,2019-01-01,JESAL,West Bengal,Kolkata,Clothing,Kurti,2,30.00,5.00,0.1667
+B-25951,2019-01-13,2019-01-01,JESAL,West Bengal,Kolkata,Electronics,Phones,2,248.00,105.00,0.4234
+B-25951,2019-01-13,2019-01-01,JESAL,West Bengal,Kolkata,Furniture,Bookcases,2,742.00,198.00,0.2668
+B-25952,2019-01-13,2019-01-01,PRIYANKA,Madhya Pradesh,Indore,Clothing,Hankerchief,4,14.00,0.00,0.0000
+B-25952,2019-01-13,2019-01-01,PRIYANKA,Madhya Pradesh,Indore,Clothing,Skirt,9,87.00,32.00,0.3678
+B-25952,2019-01-13,2019-01-01,PRIYANKA,Madhya Pradesh,Indore,Electronics,Electronic Games,4,935.00,114.00,0.1219
+B-25952,2019-01-13,2019-01-01,PRIYANKA,Madhya Pradesh,Indore,Furniture,Chairs,3,173.00,69.00,0.3988
+B-25952,2019-01-13,2019-01-01,PRIYANKA,Madhya Pradesh,Indore,Clothing,Trousers,5,352.00,18.00,0.0511
+B-25952,2019-01-13,2019-01-01,PRIYANKA,Madhya Pradesh,Indore,Clothing,Saree,3,147.00,48.00,0.3265
+B-25952,2019-01-13,2019-01-01,PRIYANKA,Madhya Pradesh,Indore,Clothing,Hankerchief,3,44.00,14.00,0.3182
+B-25953,2019-01-14,2019-01-01,KRUTIKA,Andhra Pradesh,Hyderabad,Clothing,Hankerchief,4,22.00,-8.00,-0.3636
+B-25953,2019-01-14,2019-01-01,KRUTIKA,Andhra Pradesh,Hyderabad,Electronics,Electronic Games,2,188.00,-193.00,-1.0266
+B-25953,2019-01-14,2019-01-01,KRUTIKA,Andhra Pradesh,Hyderabad,Clothing,Stole,3,81.00,41.00,0.5062
+B-25953,2019-01-14,2019-01-01,KRUTIKA,Andhra Pradesh,Hyderabad,Clothing,Hankerchief,3,44.00,2.00,0.0455
+B-25953,2019-01-14,2019-01-01,KRUTIKA,Andhra Pradesh,Hyderabad,Electronics,Accessories,1,116.00,22.00,0.1897
+B-25953,2019-01-14,2019-01-01,KRUTIKA,Andhra Pradesh,Hyderabad,Clothing,T-Shirt,4,67.00,20.00,0.2985
+B-25953,2019-01-14,2019-01-01,KRUTIKA,Andhra Pradesh,Hyderabad,Electronics,Printers,6,744.00,119.00,0.1599
+B-25953,2019-01-14,2019-01-01,KRUTIKA,Andhra Pradesh,Hyderabad,Furniture,Bookcases,9,1218.00,352.00,0.2890
+B-25953,2019-01-14,2019-01-01,KRUTIKA,Andhra Pradesh,Hyderabad,Clothing,Stole,5,87.00,36.00,0.4138
+B-25954,2019-01-14,2019-01-01,TRUPTI,Gujarat,Ahmedabad,Clothing,Saree,5,891.00,0.00,0.0000
+B-25954,2019-01-14,2019-01-01,TRUPTI,Gujarat,Ahmedabad,Electronics,Phones,1,146.00,66.00,0.4521
+B-25954,2019-01-14,2019-01-01,TRUPTI,Gujarat,Ahmedabad,Clothing,Stole,3,44.00,10.00,0.2273
+B-25954,2019-01-14,2019-01-01,TRUPTI,Gujarat,Ahmedabad,Clothing,Leggings,2,27.00,0.00,0.0000
+B-25954,2019-01-14,2019-01-01,TRUPTI,Gujarat,Ahmedabad,Clothing,Shirt,2,48.00,11.00,0.2292
+B-25954,2019-01-14,2019-01-01,TRUPTI,Gujarat,Ahmedabad,Furniture,Furnishings,4,189.00,60.00,0.3175
+B-25954,2019-01-14,2019-01-01,TRUPTI,Gujarat,Ahmedabad,Electronics,Electronic Games,2,524.00,-25.00,-0.0477
+B-25954,2019-01-14,2019-01-01,TRUPTI,Gujarat,Ahmedabad,Electronics,Electronic Games,1,148.00,9.00,0.0608
+B-25955,2019-01-16,2019-01-01,SOUMYA,Maharashtra,Pune,Electronics,Accessories,7,1716.00,309.00,0.1801
+B-25955,2019-01-16,2019-01-01,SOUMYA,Maharashtra,Pune,Clothing,Skirt,4,45.00,8.00,0.1778
+B-25955,2019-01-16,2019-01-01,SOUMYA,Maharashtra,Pune,Clothing,Saree,2,39.00,2.00,0.0513
+B-25955,2019-01-16,2019-01-01,SOUMYA,Maharashtra,Pune,Clothing,Stole,5,110.00,20.00,0.1818
+B-25955,2019-01-16,2019-01-01,SOUMYA,Maharashtra,Pune,Clothing,T-Shirt,3,54.00,14.00,0.2593
+B-25955,2019-01-16,2019-01-01,SOUMYA,Maharashtra,Pune,Electronics,Printers,3,954.00,95.00,0.0996
+B-25955,2019-01-16,2019-01-01,SOUMYA,Maharashtra,Pune,Furniture,Bookcases,8,2927.00,146.00,0.0499
+B-25955,2019-01-16,2019-01-01,SOUMYA,Maharashtra,Pune,Clothing,T-Shirt,9,294.00,62.00,0.2109
+B-25955,2019-01-16,2019-01-01,SOUMYA,Maharashtra,Pune,Electronics,Phones,5,200.00,13.00,0.0650
+B-25956,2019-01-17,2019-01-01,SHREYA,Maharashtra,Mumbai,Clothing,Shirt,4,89.00,-37.00,-0.4157
+B-25956,2019-01-17,2019-01-01,SHREYA,Maharashtra,Mumbai,Clothing,Hankerchief,2,59.00,10.00,0.1695
+B-25956,2019-01-17,2019-01-01,SHREYA,Maharashtra,Mumbai,Clothing,Hankerchief,3,33.00,10.00,0.3030
+B-25956,2019-01-17,2019-01-01,SHREYA,Maharashtra,Mumbai,Electronics,Phones,4,474.00,56.00,0.1181
+B-25956,2019-01-17,2019-01-01,SHREYA,Maharashtra,Mumbai,Electronics,Phones,2,140.00,28.00,0.2000
+B-25957,2019-01-18,2019-01-01,MAHIMA,Madhya Pradesh,Indore,Clothing,Stole,3,147.00,73.00,0.4966
+B-25957,2019-01-18,2019-01-01,MAHIMA,Madhya Pradesh,Indore,Clothing,Saree,1,16.00,2.00,0.1250
+B-25957,2019-01-18,2019-01-01,MAHIMA,Madhya Pradesh,Indore,Furniture,Bookcases,9,1157.00,-13.00,-0.0112
+B-25958,2019-01-18,2019-01-01,APARAJITA,West Bengal,Kolkata,Clothing,Hankerchief,2,105.00,25.00,0.2381
+B-25958,2019-01-18,2019-01-01,APARAJITA,West Bengal,Kolkata,Clothing,Saree,3,360.00,32.00,0.0889
+B-25959,2019-01-18,2019-01-01,MUSKAN,Madhya Pradesh,Indore,Electronics,Phones,2,252.00,56.00,0.2222
+B-25959,2019-01-18,2019-01-01,MUSKAN,Madhya Pradesh,Indore,Furniture,Chairs,4,681.00,259.00,0.3803
+B-25959,2019-01-18,2019-01-01,MUSKAN,Madhya Pradesh,Indore,Clothing,Kurti,2,32.00,2.00,0.0625
+B-25959,2019-01-18,2019-01-01,MUSKAN,Madhya Pradesh,Indore,Clothing,Shirt,3,132.00,49.00,0.3712
+B-25959,2019-01-18,2019-01-01,MUSKAN,Madhya Pradesh,Indore,Electronics,Phones,8,637.00,212.00,0.3328
+B-25959,2019-01-18,2019-01-01,MUSKAN,Madhya Pradesh,Indore,Furniture,Chairs,3,429.00,17.00,0.0396
+B-25959,2019-01-18,2019-01-01,MUSKAN,Madhya Pradesh,Indore,Clothing,Hankerchief,6,82.00,24.00,0.2927
+B-25959,2019-01-18,2019-01-01,MUSKAN,Madhya Pradesh,Indore,Clothing,Hankerchief,2,23.00,8.00,0.3478
+B-25960,2019-01-18,2019-01-01,SHREYA,Andhra Pradesh,Hyderabad,Furniture,Bookcases,2,171.00,-140.00,-0.8187
+B-25961,2019-01-18,2019-01-01,SURBHI,Gujarat,Ahmedabad,Clothing,Leggings,5,34.00,-12.00,-0.3529
+B-25961,2019-01-18,2019-01-01,SURBHI,Gujarat,Ahmedabad,Furniture,Bookcases,3,366.00,84.00,0.2295
+B-25961,2019-01-18,2019-01-01,SURBHI,Gujarat,Ahmedabad,Clothing,Skirt,3,26.00,3.00,0.1154
+B-25961,2019-01-18,2019-01-01,SURBHI,Gujarat,Ahmedabad,Electronics,Printers,3,446.00,53.00,0.1188
+B-25961,2019-01-18,2019-01-01,SURBHI,Gujarat,Ahmedabad,Clothing,Shirt,3,48.00,16.00,0.3333
+B-25961,2019-01-18,2019-01-01,SURBHI,Gujarat,Ahmedabad,Clothing,Skirt,3,34.00,10.00,0.2941
+B-25962,2019-01-19,2019-01-01,TEJESWINI,Maharashtra,Pune,Electronics,Printers,2,260.00,68.00,0.2615
+B-25962,2019-01-19,2019-01-01,TEJESWINI,Maharashtra,Pune,Electronics,Electronic Games,1,312.00,62.00,0.1987
+B-25962,2019-01-19,2019-01-01,TEJESWINI,Maharashtra,Pune,Furniture,Bookcases,3,544.00,-152.00,-0.2794
+B-25963,2019-01-19,2019-01-01,PRATIKSHA,Maharashtra,Mumbai,Furniture,Furnishings,3,53.00,8.00,0.1509
+B-25964,2019-01-20,2019-01-01,OSHIN,Madhya Pradesh,Indore,Clothing,Stole,4,199.00,0.00,0.0000
+B-25964,2019-01-20,2019-01-01,OSHIN,Madhya Pradesh,Indore,Clothing,Saree,5,89.00,6.00,0.0674
+B-25964,2019-01-20,2019-01-01,OSHIN,Madhya Pradesh,Indore,Electronics,Electronic Games,11,1270.00,546.00,0.4299
+B-25964,2019-01-20,2019-01-01,OSHIN,Madhya Pradesh,Indore,Furniture,Chairs,3,346.00,108.00,0.3121
+B-25965,2019-01-21,2019-01-01,SALONI,West Bengal,Kolkata,Clothing,Hankerchief,3,17.00,7.00,0.4118
+B-25966,2019-01-21,2019-01-01,SOUMYA,Rajasthan,Udaipur,Electronics,Electronic Games,6,510.00,234.00,0.4588
+B-25967,2019-01-21,2019-01-01,KOMAL,Uttar Pradesh,Allahabad,Clothing,Skirt,2,17.00,2.00,0.1176
+B-25967,2019-01-21,2019-01-01,KOMAL,Uttar Pradesh,Allahabad,Furniture,Furnishings,4,119.00,-24.00,-0.2017
+B-25967,2019-01-21,2019-01-01,KOMAL,Uttar Pradesh,Allahabad,Clothing,Saree,9,229.00,59.00,0.2576
+B-25968,2019-01-21,2019-01-01,PAROMITA,Punjab,Amritsar,Electronics,Accessories,7,811.00,154.00,0.1899
+B-25969,2019-01-21,2019-01-01,SHREYSHI,Gujarat,Surat,Electronics,Printers,2,720.00,43.00,0.0597
+B-25969,2019-01-21,2019-01-01,SHREYSHI,Gujarat,Surat,Furniture,Bookcases,7,2452.00,191.00,0.0779
+B-25969,2019-01-21,2019-01-01,SHREYSHI,Gujarat,Surat,Clothing,T-Shirt,6,171.00,17.00,0.0994
+B-25970,2019-01-22,2019-01-01,RHEA,Maharashtra,Mumbai,Electronics,Printers,2,203.00,84.00,0.4138
+B-25970,2019-01-22,2019-01-01,RHEA,Maharashtra,Mumbai,Furniture,Bookcases,2,742.00,198.00,0.2668
+B-25970,2019-01-22,2019-01-01,RHEA,Maharashtra,Mumbai,Clothing,Stole,4,111.00,9.00,0.0811
+B-25970,2019-01-22,2019-01-01,RHEA,Maharashtra,Mumbai,Electronics,Phones,3,365.00,107.00,0.2932
+B-25971,2019-01-22,2019-01-01,MITALI,Madhya Pradesh,Indore,Furniture,Bookcases,2,244.00,83.00,0.3402
+B-25972,2019-01-23,2019-01-01,JESSLYN,Rajasthan,Udaipur,Electronics,Accessories,2,115.00,47.00,0.4087
+B-25973,2019-01-24,2019-01-01,SEEMA,Uttar Pradesh,Allahabad,Clothing,Stole,12,571.00,108.00,0.1891
+B-25973,2019-01-24,2019-01-01,SEEMA,Uttar Pradesh,Allahabad,Clothing,Hankerchief,8,398.00,111.00,0.2789
+B-25973,2019-01-24,2019-01-01,SEEMA,Uttar Pradesh,Allahabad,Clothing,Shirt,2,79.00,39.00,0.4937
+B-25973,2019-01-24,2019-01-01,SEEMA,Uttar Pradesh,Allahabad,Clothing,Leggings,5,39.00,14.00,0.3590
+B-25973,2019-01-24,2019-01-01,SEEMA,Uttar Pradesh,Allahabad,Electronics,Printers,13,4141.00,1698.00,0.4100
+B-25974,2019-01-25,2019-01-01,MANISHA,Rajasthan,Udaipur,Furniture,Bookcases,2,662.00,240.00,0.3625
+B-25975,2019-01-25,2019-01-01,PRIYANKA,Uttar Pradesh,Allahabad,Clothing,Skirt,3,29.00,2.00,0.0690
+B-25976,2019-01-25,2019-01-01,PIYAM,Punjab,Amritsar,Clothing,T-Shirt,4,193.00,8.00,0.0415
+B-25977,2019-01-27,2019-01-01,AAYUSHI,Gujarat,Surat,Clothing,Stole,1,27.00,1.00,0.0370
+B-25977,2019-01-27,2019-01-01,AAYUSHI,Gujarat,Surat,Clothing,Stole,3,74.00,29.00,0.3919
+B-25977,2019-01-27,2019-01-01,AAYUSHI,Gujarat,Surat,Clothing,T-Shirt,4,180.00,54.00,0.3000
+B-25978,2019-01-27,2019-01-01,PARIN,Maharashtra,Mumbai,Electronics,Electronic Games,4,1063.00,-175.00,-0.1646
+B-25978,2019-01-27,2019-01-01,PARIN,Maharashtra,Mumbai,Clothing,Stole,7,341.00,160.00,0.4692
+B-25979,2019-01-27,2019-01-01,SHIVANGI,Madhya Pradesh,Indore,Clothing,Saree,3,560.00,44.00,0.0786
+B-25979,2019-01-27,2019-01-01,SHIVANGI,Madhya Pradesh,Indore,Clothing,Shirt,2,57.00,27.00,0.4737
+B-25979,2019-01-27,2019-01-01,SHIVANGI,Madhya Pradesh,Indore,Furniture,Bookcases,2,284.00,45.00,0.1585
+B-25979,2019-01-27,2019-01-01,SHIVANGI,Madhya Pradesh,Indore,Clothing,Hankerchief,2,12.00,1.00,0.0833
+B-25979,2019-01-27,2019-01-01,SHIVANGI,Madhya Pradesh,Indore,Clothing,Kurti,3,82.00,27.00,0.3293
+B-25980,2019-01-27,2019-01-01,SHWETA,Rajasthan,Udaipur,Clothing,Kurti,3,22.00,11.00,0.5000
+B-25981,2019-01-28,2019-01-01,AMRUTA,Delhi,Delhi,Clothing,Leggings,3,42.00,13.00,0.3095
+B-25981,2019-01-28,2019-01-01,AMRUTA,Delhi,Delhi,Clothing,Saree,3,54.00,12.00,0.2222
+B-25981,2019-01-28,2019-01-01,AMRUTA,Delhi,Delhi,Clothing,T-Shirt,2,62.00,8.00,0.1290
+B-25981,2019-01-28,2019-01-01,AMRUTA,Delhi,Delhi,Furniture,Bookcases,2,245.00,91.00,0.3714
+B-25981,2019-01-28,2019-01-01,AMRUTA,Delhi,Delhi,Electronics,Phones,5,867.00,251.00,0.2895
+B-25981,2019-01-28,2019-01-01,AMRUTA,Delhi,Delhi,Clothing,Stole,3,48.00,2.00,0.0417
+B-25982,2019-01-29,2019-01-01,HEMANGI,Delhi,Delhi,Clothing,Leggings,1,13.00,3.00,0.2308
+B-25983,2019-01-30,2019-01-01,ATUL,Delhi,Delhi,Clothing,Saree,2,230.00,5.00,0.0217
+B-25983,2019-01-30,2019-01-01,ATUL,Delhi,Delhi,Furniture,Chairs,1,32.00,-12.00,-0.3750
+B-25983,2019-01-30,2019-01-01,ATUL,Delhi,Delhi,Furniture,Furnishings,8,161.00,-229.00,-1.4224
+B-25983,2019-01-30,2019-01-01,ATUL,Delhi,Delhi,Clothing,T-Shirt,6,50.00,-4.00,-0.0800
+B-25983,2019-01-30,2019-01-01,ATUL,Delhi,Delhi,Furniture,Bookcases,5,561.00,118.00,0.2103
+B-25984,2019-01-30,2019-01-01,KAJAL,Delhi,Delhi,Clothing,Stole,6,304.00,97.00,0.3191
+B-25985,2019-01-31,2019-01-01,GINNY,Madhya Pradesh,Indore,Clothing,Kurti,4,197.00,20.00,0.1015
+B-25985,2019-01-31,2019-01-01,GINNY,Madhya Pradesh,Indore,Clothing,Shirt,4,108.00,26.00,0.2407
+B-25985,2019-01-31,2019-01-01,GINNY,Madhya Pradesh,Indore,Clothing,Hankerchief,5,32.00,8.00,0.2500
+B-25985,2019-01-31,2019-01-01,GINNY,Madhya Pradesh,Indore,Clothing,Stole,4,44.00,11.00,0.2500
+B-25986,2019-01-31,2019-01-01,SHWETA,Rajasthan,Udaipur,Furniture,Furnishings,7,749.00,307.00,0.4099
+B-25986,2019-01-31,2019-01-01,SHWETA,Rajasthan,Udaipur,Clothing,Leggings,5,71.00,4.00,0.0563
+B-25986,2019-01-31,2019-01-01,SHWETA,Rajasthan,Udaipur,Electronics,Printers,3,487.00,-23.00,-0.0472
+B-25986,2019-01-31,2019-01-01,SHWETA,Rajasthan,Udaipur,Electronics,Electronic Games,9,918.00,22.00,0.0240
+B-25987,2019-01-31,2019-01-01,MANJIRI,Delhi,Delhi,Clothing,Stole,6,299.00,0.00,0.0000
+B-25987,2019-01-31,2019-01-01,MANJIRI,Delhi,Delhi,Clothing,Hankerchief,7,88.00,11.00,0.1250
+B-25988,2019-01-31,2019-01-01,NIRJA,Delhi,Delhi,Clothing,Skirt,9,79.00,24.00,0.3038
+B-25989,2019-02-01,2019-02-01,ANJALI,Delhi,Delhi,Clothing,Hankerchief,3,44.00,14.00,0.3182
+B-25989,2019-02-01,2019-02-01,ANJALI,Delhi,Delhi,Clothing,Stole,1,10.00,5.00,0.5000
+B-25989,2019-02-01,2019-02-01,ANJALI,Delhi,Delhi,Electronics,Accessories,1,42.00,15.00,0.3571
+B-25989,2019-02-01,2019-02-01,ANJALI,Delhi,Delhi,Furniture,Bookcases,1,330.00,81.00,0.2455
+B-25989,2019-02-01,2019-02-01,ANJALI,Delhi,Delhi,Clothing,Hankerchief,7,338.00,41.00,0.1213
+B-25990,2019-02-02,2019-02-01,MUGDHA,Delhi,Delhi,Clothing,Saree,3,71.00,32.00,0.4507
+B-25991,2019-02-03,2019-02-01,MANSI,Madhya Pradesh,Indore,Clothing,Shirt,7,188.00,13.00,0.0691
+B-25991,2019-02-03,2019-02-01,MANSI,Madhya Pradesh,Indore,Furniture,Chairs,2,90.00,30.00,0.3333
+B-25991,2019-02-03,2019-02-01,MANSI,Madhya Pradesh,Indore,Clothing,Hankerchief,2,13.00,5.00,0.3846
+B-25992,2019-02-03,2019-02-01,GAURAV,Rajasthan,Udaipur,Clothing,Shirt,3,141.00,41.00,0.2908
+B-25993,2019-02-03,2019-02-01,HARSHAL,Delhi,Delhi,Clothing,Stole,2,44.00,8.00,0.1818
+B-25993,2019-02-03,2019-02-01,HARSHAL,Delhi,Delhi,Electronics,Printers,3,610.00,208.00,0.3410
+B-25993,2019-02-03,2019-02-01,HARSHAL,Delhi,Delhi,Furniture,Tables,5,4363.00,305.00,0.0699
+B-25993,2019-02-03,2019-02-01,HARSHAL,Delhi,Delhi,Electronics,Phones,3,414.00,199.00,0.4807
+B-25993,2019-02-03,2019-02-01,HARSHAL,Delhi,Delhi,Furniture,Furnishings,7,221.00,26.00,0.1176
+B-25993,2019-02-03,2019-02-01,HARSHAL,Delhi,Delhi,Furniture,Furnishings,4,201.00,32.00,0.1592
+B-25993,2019-02-03,2019-02-01,HARSHAL,Delhi,Delhi,Electronics,Printers,1,173.00,86.00,0.4971
+B-25994,2019-02-03,2019-02-01,OMKAR,Delhi,Delhi,Electronics,Phones,5,196.00,-7.00,-0.0357
+B-25995,2019-02-04,2019-02-01,YOHANN,Delhi,Delhi,Furniture,Bookcases,3,1314.00,342.00,0.2603
+B-25996,2019-02-04,2019-02-01,PRASHANT,Delhi,Delhi,Clothing,Skirt,6,62.00,6.00,0.0968
+B-25996,2019-02-04,2019-02-01,PRASHANT,Delhi,Delhi,Clothing,Hankerchief,2,31.00,2.00,0.0645
+B-25996,2019-02-04,2019-02-01,PRASHANT,Delhi,Delhi,Furniture,Furnishings,2,217.00,72.00,0.3318
+B-25996,2019-02-04,2019-02-01,PRASHANT,Delhi,Delhi,Clothing,Shirt,6,286.00,140.00,0.4895
+B-25996,2019-02-04,2019-02-01,PRASHANT,Delhi,Delhi,Electronics,Phones,2,333.00,50.00,0.1502
+B-25996,2019-02-04,2019-02-01,PRASHANT,Delhi,Delhi,Clothing,Stole,2,47.00,1.00,0.0213
+B-25996,2019-02-04,2019-02-01,PRASHANT,Delhi,Delhi,Clothing,Saree,1,18.00,4.00,0.2222
+B-25997,2019-02-04,2019-02-01,YOGESH,Madhya Pradesh,Indore,Clothing,Hankerchief,3,16.00,6.00,0.3750
+B-25997,2019-02-04,2019-02-01,YOGESH,Madhya Pradesh,Indore,Electronics,Electronic Games,2,231.00,99.00,0.4286
+B-25997,2019-02-04,2019-02-01,YOGESH,Madhya Pradesh,Indore,Furniture,Bookcases,7,2292.00,127.00,0.0554
+B-25997,2019-02-04,2019-02-01,YOGESH,Madhya Pradesh,Indore,Clothing,Hankerchief,1,48.00,15.00,0.3125
+B-25998,2019-02-04,2019-02-01,ANMOL,Rajasthan,Udaipur,Furniture,Furnishings,5,50.00,-28.00,-0.5600
+B-25999,2019-02-05,2019-02-01,DIWAKAR,Delhi,Delhi,Clothing,Stole,1,26.00,-17.00,-0.6538
+B-25999,2019-02-05,2019-02-01,DIWAKAR,Delhi,Delhi,Clothing,Stole,4,93.00,-65.00,-0.6989
+B-25999,2019-02-05,2019-02-01,DIWAKAR,Delhi,Delhi,Clothing,Saree,5,152.00,-3.00,-0.0197
+B-25999,2019-02-05,2019-02-01,DIWAKAR,Delhi,Delhi,Electronics,Electronic Games,2,51.00,-49.00,-0.9608
+B-25999,2019-02-05,2019-02-01,DIWAKAR,Delhi,Delhi,Clothing,Stole,8,352.00,74.00,0.2102
+B-25999,2019-02-05,2019-02-01,DIWAKAR,Delhi,Delhi,Electronics,Phones,2,129.00,11.00,0.0853
+B-25999,2019-02-05,2019-02-01,DIWAKAR,Delhi,Delhi,Clothing,Shirt,7,223.00,62.00,0.2780
+B-25999,2019-02-05,2019-02-01,DIWAKAR,Delhi,Delhi,Electronics,Accessories,3,770.00,323.00,0.4195
+B-25999,2019-02-05,2019-02-01,DIWAKAR,Delhi,Delhi,Clothing,Hankerchief,5,222.00,74.00,0.3333
+B-25999,2019-02-05,2019-02-01,DIWAKAR,Delhi,Delhi,Clothing,Saree,2,215.00,-30.00,-0.1395
+B-25999,2019-02-05,2019-02-01,DIWAKAR,Delhi,Delhi,Furniture,Furnishings,1,109.00,40.00,0.3670
+B-26000,2019-02-06,2019-02-01,SHUBHAM,Delhi,Delhi,Clothing,Skirt,4,43.00,9.00,0.2093
+B-26000,2019-02-06,2019-02-01,SHUBHAM,Delhi,Delhi,Electronics,Printers,3,676.00,151.00,0.2234
+B-26000,2019-02-06,2019-02-01,SHUBHAM,Delhi,Delhi,Furniture,Chairs,4,597.00,93.00,0.1558
+B-26001,2019-02-07,2019-02-01,PATIL,Delhi,Delhi,Clothing,Hankerchief,2,13.00,0.00,0.0000
+B-26001,2019-02-07,2019-02-01,PATIL,Delhi,Delhi,Furniture,Furnishings,4,149.00,17.00,0.1141
+B-26001,2019-02-07,2019-02-01,PATIL,Delhi,Delhi,Clothing,Skirt,2,8.00,2.00,0.2500
+B-26001,2019-02-07,2019-02-01,PATIL,Delhi,Delhi,Clothing,Skirt,6,50.00,9.00,0.1800
+B-26002,2019-02-08,2019-02-01,HARSH,Delhi,Delhi,Clothing,Stole,3,80.00,22.00,0.2750
+B-26002,2019-02-08,2019-02-01,HARSH,Delhi,Delhi,Clothing,Saree,5,276.00,52.00,0.1884
+B-26002,2019-02-08,2019-02-01,HARSH,Delhi,Delhi,Clothing,T-Shirt,3,71.00,19.00,0.2676
+B-26002,2019-02-08,2019-02-01,HARSH,Delhi,Delhi,Clothing,Saree,7,141.00,7.00,0.0496
+B-26002,2019-02-08,2019-02-01,HARSH,Delhi,Delhi,Clothing,Saree,2,113.00,28.00,0.2478
+B-26003,2019-02-08,2019-02-01,HITESH,Madhya Pradesh,Bhopal,Furniture,Chairs,3,315.00,-8.00,-0.0254
+B-26003,2019-02-08,2019-02-01,HITESH,Madhya Pradesh,Bhopal,Clothing,Hankerchief,4,128.00,47.00,0.3672
+B-26003,2019-02-08,2019-02-01,HITESH,Madhya Pradesh,Bhopal,Furniture,Furnishings,6,652.00,13.00,0.0199
+B-26003,2019-02-08,2019-02-01,HITESH,Madhya Pradesh,Bhopal,Furniture,Furnishings,6,114.00,41.00,0.3596
+B-26003,2019-02-08,2019-02-01,HITESH,Madhya Pradesh,Bhopal,Clothing,T-Shirt,3,79.00,16.00,0.2025
+B-26003,2019-02-08,2019-02-01,HITESH,Madhya Pradesh,Bhopal,Clothing,Saree,4,498.00,-116.00,-0.2329
+B-26003,2019-02-08,2019-02-01,HITESH,Madhya Pradesh,Bhopal,Furniture,Tables,2,1745.00,122.00,0.0699
+B-26003,2019-02-08,2019-02-01,HITESH,Madhya Pradesh,Bhopal,Clothing,Skirt,2,17.00,2.00,0.1176
+B-26004,2019-02-08,2019-02-01,NANDITA,Rajasthan,Jaipur,Clothing,Saree,3,147.00,44.00,0.2993
+B-26004,2019-02-08,2019-02-01,NANDITA,Rajasthan,Jaipur,Electronics,Electronic Games,2,162.00,73.00,0.4506
+B-26005,2019-02-08,2019-02-01,PARNAVI,West Bengal,Kolkata,Clothing,Stole,3,87.00,10.00,0.1149
+B-26006,2019-02-09,2019-02-01,ARPITA,Karnataka,Bengaluru,Electronics,Accessories,5,1301.00,573.00,0.4404
+B-26007,2019-02-09,2019-02-01,SHUBHAM,Jammu And Kashmir,Kashmir,Furniture,Bookcases,2,311.00,72.00,0.2315
+B-26008,2019-02-09,2019-02-01,KALYANI,Tamil Nadu,Chennai,Clothing,Stole,1,22.00,4.00,0.1818
+B-26008,2019-02-09,2019-02-01,KALYANI,Tamil Nadu,Chennai,Clothing,Hankerchief,4,206.00,51.00,0.2476
+B-26008,2019-02-09,2019-02-01,KALYANI,Tamil Nadu,Chennai,Clothing,Leggings,5,57.00,24.00,0.4211
+B-26008,2019-02-09,2019-02-01,KALYANI,Tamil Nadu,Chennai,Clothing,Saree,1,10.00,-1.00,-0.1000
+B-26009,2019-02-10,2019-02-01,KOMAL,Uttar Pradesh,Lucknow,Electronics,Printers,2,285.00,128.00,0.4491
+B-26009,2019-02-10,2019-02-01,KOMAL,Uttar Pradesh,Lucknow,Clothing,Shirt,9,195.00,12.00,0.0615
+B-26010,2019-02-11,2019-02-01,KARTIKAY,Bihar,Patna,Electronics,Electronic Games,3,527.00,26.00,0.0493
+B-26010,2019-02-11,2019-02-01,KARTIKAY,Bihar,Patna,Clothing,Stole,2,29.00,3.00,0.1034
+B-26010,2019-02-11,2019-02-01,KARTIKAY,Bihar,Patna,Clothing,Shirt,2,85.00,13.00,0.1529
+B-26010,2019-02-11,2019-02-01,KARTIKAY,Bihar,Patna,Clothing,Hankerchief,3,18.00,2.00,0.1111
+B-26010,2019-02-11,2019-02-01,KARTIKAY,Bihar,Patna,Furniture,Furnishings,5,176.00,-13.00,-0.0739
+B-26010,2019-02-11,2019-02-01,KARTIKAY,Bihar,Patna,Clothing,T-Shirt,3,55.00,3.00,0.0545
+B-26011,2019-02-12,2019-02-01,BHARAT,Gujarat,Ahmedabad,Clothing,Stole,2,93.00,44.00,0.4731
+B-26012,2019-02-13,2019-02-01,PEARL,Maharashtra,Pune,Clothing,Saree,2,21.00,8.00,0.3810
+B-26013,2019-02-13,2019-02-01,JAHAN,Madhya Pradesh,Bhopal,Clothing,Skirt,3,29.00,10.00,0.3448
+B-26014,2019-02-13,2019-02-01,DIVSHA,Rajasthan,Jaipur,Furniture,Chairs,7,406.00,97.00,0.2389
+B-26014,2019-02-13,2019-02-01,DIVSHA,Rajasthan,Jaipur,Furniture,Chairs,5,278.00,39.00,0.1403
+B-26015,2019-02-14,2019-02-01,KASHEEN,West Bengal,Kolkata,Clothing,Saree,1,128.00,55.00,0.4297
+B-26016,2019-02-14,2019-02-01,HAZEL,Karnataka,Bengaluru,Clothing,Shirt,3,74.00,9.00,0.1216
+B-26016,2019-02-14,2019-02-01,HAZEL,Karnataka,Bengaluru,Clothing,Hankerchief,4,202.00,4.00,0.0198
+B-26016,2019-02-14,2019-02-01,HAZEL,Karnataka,Bengaluru,Electronics,Electronic Games,3,429.00,61.00,0.1422
+B-26016,2019-02-14,2019-02-01,HAZEL,Karnataka,Bengaluru,Electronics,Electronic Games,3,134.00,-13.00,-0.0970
+B-26017,2019-02-14,2019-02-01,SONAKSHI,Jammu And Kashmir,Kashmir,Furniture,Chairs,1,78.00,7.00,0.0897
+B-26018,2019-02-14,2019-02-01,AARUSHI,Tamil Nadu,Chennai,Furniture,Furnishings,3,326.00,107.00,0.3282
+B-26018,2019-02-14,2019-02-01,AARUSHI,Tamil Nadu,Chennai,Clothing,Hankerchief,4,61.00,8.00,0.1311
+B-26019,2019-02-15,2019-02-01,JITESH,Uttar Pradesh,Lucknow,Clothing,T-Shirt,13,585.00,175.00,0.2991
+B-26020,2019-02-16,2019-02-01,YOGESH,Bihar,Patna,Electronics,Accessories,6,319.00,102.00,0.3197
+B-26021,2019-02-17,2019-02-01,ANITA,Kerala,Thiruvananthapuram,Furniture,Furnishings,7,122.00,59.00,0.4836
+B-26021,2019-02-17,2019-02-01,ANITA,Kerala,Thiruvananthapuram,Clothing,Stole,1,49.00,21.00,0.4286
+B-26021,2019-02-17,2019-02-01,ANITA,Kerala,Thiruvananthapuram,Clothing,Hankerchief,3,21.00,-12.00,-0.5714
+B-26022,2019-02-18,2019-02-01,SHRICHAND,Punjab,Chandigarh,Electronics,Phones,8,1824.00,-1303.00,-0.7144
+B-26023,2019-02-19,2019-02-01,MUKESH,Haryana,Chandigarh,Furniture,Bookcases,10,1117.00,447.00,0.4002
+B-26023,2019-02-19,2019-02-01,MUKESH,Haryana,Chandigarh,Furniture,Furnishings,3,29.00,0.00,0.0000
+B-26023,2019-02-19,2019-02-01,MUKESH,Haryana,Chandigarh,Clothing,Stole,3,66.00,22.00,0.3333
+B-26023,2019-02-19,2019-02-01,MUKESH,Haryana,Chandigarh,Clothing,Stole,2,59.00,21.00,0.3559
+B-26024,2019-02-19,2019-02-01,VANDANA,Himachal Pradesh,Shimla,Clothing,Stole,6,168.00,18.00,0.1071
+B-26025,2019-02-19,2019-02-01,BHAVNA,Sikkim,Gangtok,Clothing,Stole,3,155.00,5.00,0.0323
+B-26025,2019-02-19,2019-02-01,BHAVNA,Sikkim,Gangtok,Clothing,Stole,2,32.00,1.00,0.0312
+B-26025,2019-02-19,2019-02-01,BHAVNA,Sikkim,Gangtok,Clothing,Hankerchief,5,41.00,19.00,0.4634
+B-26026,2019-02-19,2019-02-01,KANAK,Goa,Goa,Clothing,Hankerchief,9,255.00,76.00,0.2980
+B-26026,2019-02-19,2019-02-01,KANAK,Goa,Goa,Clothing,Kurti,3,25.00,2.00,0.0800
+B-26027,2019-02-20,2019-02-01,SAGAR,Nagaland,Kohima,Clothing,T-Shirt,4,54.00,8.00,0.1481
+B-26028,2019-02-20,2019-02-01,MANJU,Andhra Pradesh,Hyderabad,Clothing,Shirt,2,77.00,36.00,0.4675
+B-26028,2019-02-20,2019-02-01,MANJU,Andhra Pradesh,Hyderabad,Electronics,Accessories,1,115.00,0.00,0.0000
+B-26028,2019-02-20,2019-02-01,MANJU,Andhra Pradesh,Hyderabad,Electronics,Phones,2,1272.00,547.00,0.4300
+B-26029,2019-02-20,2019-02-01,RAMESH,Gujarat,Ahmedabad,Clothing,T-Shirt,1,21.00,10.00,0.4762
+B-26030,2019-02-21,2019-02-01,SARITA,Maharashtra,Pune,Clothing,Hankerchief,6,92.00,5.00,0.0543
+B-26030,2019-02-21,2019-02-01,SARITA,Maharashtra,Pune,Clothing,Skirt,1,11.00,5.00,0.4545
+B-26030,2019-02-21,2019-02-01,SARITA,Maharashtra,Pune,Electronics,Accessories,4,221.00,35.00,0.1584
+B-26030,2019-02-21,2019-02-01,SARITA,Maharashtra,Pune,Clothing,Stole,5,50.00,25.00,0.5000
+B-26030,2019-02-21,2019-02-01,SARITA,Maharashtra,Pune,Clothing,Shirt,3,89.00,36.00,0.4045
+B-26030,2019-02-21,2019-02-01,SARITA,Maharashtra,Pune,Electronics,Printers,2,291.00,93.00,0.3196
+B-26031,2019-02-22,2019-02-01,DEEPAK,Madhya Pradesh,Bhopal,Clothing,Leggings,4,67.00,9.00,0.1343
+B-26032,2019-02-22,2019-02-01,MONISHA,Rajasthan,Jaipur,Clothing,Saree,5,47.00,15.00,0.3191
+B-26033,2019-02-22,2019-02-01,ATHARV,West Bengal,Kolkata,Electronics,Accessories,3,774.00,170.00,0.2196
+B-26033,2019-02-22,2019-02-01,ATHARV,West Bengal,Kolkata,Furniture,Bookcases,1,143.00,32.00,0.2238
+B-26033,2019-02-22,2019-02-01,ATHARV,West Bengal,Kolkata,Clothing,Shirt,5,111.00,35.00,0.3153
+B-26034,2019-02-23,2019-02-01,VINI,Karnataka,Bengaluru,Electronics,Accessories,5,425.00,183.00,0.4306
+B-26035,2019-02-23,2019-02-01,PINKY,Jammu And Kashmir,Kashmir,Clothing,Saree,11,291.00,119.00,0.4089
+B-26035,2019-02-23,2019-02-01,PINKY,Jammu And Kashmir,Kashmir,Electronics,Phones,3,520.00,151.00,0.2904
+B-26035,2019-02-23,2019-02-01,PINKY,Jammu And Kashmir,Kashmir,Electronics,Electronic Games,3,369.00,15.00,0.0407
+B-26036,2019-02-23,2019-02-01,BHISHM,Maharashtra,Mumbai,Furniture,Furnishings,7,341.00,44.00,0.1290
+B-26037,2019-02-23,2019-02-01,HITIKA,Madhya Pradesh,Indore,Clothing,Stole,7,171.00,68.00,0.3977
+B-26038,2019-02-24,2019-02-01,POOJA,Bihar,Patna,Clothing,T-Shirt,2,41.00,19.00,0.4634
+B-26038,2019-02-24,2019-02-01,POOJA,Bihar,Patna,Clothing,Shirt,3,130.00,61.00,0.4692
+B-26038,2019-02-24,2019-02-01,POOJA,Bihar,Patna,Clothing,Stole,2,52.00,14.00,0.2692
+B-26038,2019-02-24,2019-02-01,POOJA,Bihar,Patna,Clothing,T-Shirt,1,30.00,6.00,0.2000
+B-26039,2019-02-25,2019-02-01,HEMANT,Kerala,Thiruvananthapuram,Clothing,Shirt,5,83.00,34.00,0.4096
+B-26040,2019-02-26,2019-02-01,SAHIL,Punjab,Chandigarh,Clothing,Stole,2,38.00,9.00,0.2368
+B-26040,2019-02-26,2019-02-01,SAHIL,Punjab,Chandigarh,Clothing,Hankerchief,4,113.00,24.00,0.2124
+B-26040,2019-02-26,2019-02-01,SAHIL,Punjab,Chandigarh,Clothing,Trousers,3,833.00,93.00,0.1116
+B-26041,2019-02-27,2019-02-01,RITU,Haryana,Chandigarh,Furniture,Furnishings,5,176.00,-28.00,-0.1591
+B-26042,2019-02-28,2019-02-01,MANISH,Himachal Pradesh,Shimla,Clothing,Stole,3,36.00,15.00,0.4167
+B-26043,2019-03-01,2019-03-01,AMIT,Sikkim,Gangtok,Clothing,Stole,4,185.00,48.00,0.2595
+B-26043,2019-03-01,2019-03-01,AMIT,Sikkim,Gangtok,Clothing,Hankerchief,5,62.00,28.00,0.4516
+B-26043,2019-03-01,2019-03-01,AMIT,Sikkim,Gangtok,Clothing,Hankerchief,6,79.00,5.00,0.0633
+B-26043,2019-03-01,2019-03-01,AMIT,Sikkim,Gangtok,Clothing,Skirt,3,30.00,12.00,0.4000
+B-26043,2019-03-01,2019-03-01,AMIT,Sikkim,Gangtok,Clothing,Stole,7,122.00,50.00,0.4098
+B-26044,2019-03-02,2019-03-01,SANJAY,Goa,Goa,Clothing,Skirt,3,28.00,10.00,0.3571
+B-26045,2019-03-03,2019-03-01,NIDHI,Nagaland,Kohima,Furniture,Furnishings,6,302.00,75.00,0.2483
+B-26045,2019-03-03,2019-03-01,NIDHI,Nagaland,Kohima,Clothing,Stole,7,376.00,0.00,0.0000
+B-26045,2019-03-03,2019-03-01,NIDHI,Nagaland,Kohima,Clothing,Saree,1,179.00,77.00,0.4302
+B-26045,2019-03-03,2019-03-01,NIDHI,Nagaland,Kohima,Clothing,Stole,1,27.00,5.00,0.1852
+B-26046,2019-03-04,2019-03-01,NISHI,Maharashtra,Mumbai,Clothing,Hankerchief,8,32.00,3.00,0.0938
+B-26047,2019-03-04,2019-03-01,ASHMI,Madhya Pradesh,Indore,Clothing,Skirt,5,55.00,12.00,0.2182
+B-26048,2019-03-04,2019-03-01,PARTH,Maharashtra,Pune,Electronics,Accessories,2,163.00,81.00,0.4969
+B-26048,2019-03-04,2019-03-01,PARTH,Maharashtra,Pune,Furniture,Chairs,6,401.00,13.00,0.0324
+B-26048,2019-03-04,2019-03-01,PARTH,Maharashtra,Pune,Furniture,Tables,5,1461.00,202.00,0.1383
+B-26048,2019-03-04,2019-03-01,PARTH,Maharashtra,Pune,Clothing,Trousers,4,1104.00,209.00,0.1893
+B-26049,2019-03-05,2019-03-01,LISHA,Madhya Pradesh,Bhopal,Clothing,Hankerchief,2,100.00,28.00,0.2800
+B-26050,2019-03-06,2019-03-01,PARIDHI,Rajasthan,Jaipur,Clothing,T-Shirt,7,325.00,32.00,0.0985
+B-26050,2019-03-06,2019-03-01,PARIDHI,Rajasthan,Jaipur,Clothing,Saree,4,169.00,55.00,0.3254
+B-26050,2019-03-06,2019-03-01,PARIDHI,Rajasthan,Jaipur,Electronics,Phones,4,487.00,143.00,0.2936
+B-26050,2019-03-06,2019-03-01,PARIDHI,Rajasthan,Jaipur,Electronics,Accessories,2,166.00,27.00,0.1627
+B-26050,2019-03-06,2019-03-01,PARIDHI,Rajasthan,Jaipur,Clothing,Saree,3,79.00,32.00,0.4051
+B-26050,2019-03-06,2019-03-01,PARIDHI,Rajasthan,Jaipur,Clothing,Shirt,3,32.00,6.00,0.1875
+B-26050,2019-03-06,2019-03-01,PARIDHI,Rajasthan,Jaipur,Clothing,Stole,2,38.00,9.00,0.2368
+B-26050,2019-03-06,2019-03-01,PARIDHI,Rajasthan,Jaipur,Clothing,Hankerchief,6,284.00,44.00,0.1549
+B-26050,2019-03-06,2019-03-01,PARIDHI,Rajasthan,Jaipur,Electronics,Printers,2,382.00,92.00,0.2408
+B-26051,2019-03-07,2019-03-01,PARISHI,West Bengal,Kolkata,Clothing,T-Shirt,6,184.00,85.00,0.4620
+B-26051,2019-03-07,2019-03-01,PARISHI,West Bengal,Kolkata,Furniture,Bookcases,5,676.00,195.00,0.2885
+B-26051,2019-03-07,2019-03-01,PARISHI,West Bengal,Kolkata,Furniture,Bookcases,5,669.00,74.00,0.1106
+B-26051,2019-03-07,2019-03-01,PARISHI,West Bengal,Kolkata,Clothing,Stole,3,80.00,22.00,0.2750
+B-26051,2019-03-07,2019-03-01,PARISHI,West Bengal,Kolkata,Clothing,Stole,4,216.00,50.00,0.2315
+B-26051,2019-03-07,2019-03-01,PARISHI,West Bengal,Kolkata,Clothing,Hankerchief,10,85.00,24.00,0.2824
+B-26051,2019-03-07,2019-03-01,PARISHI,West Bengal,Kolkata,Clothing,Saree,2,382.00,119.00,0.3115
+B-26051,2019-03-07,2019-03-01,PARISHI,West Bengal,Kolkata,Electronics,Accessories,2,490.00,88.00,0.1796
+B-26051,2019-03-07,2019-03-01,PARISHI,West Bengal,Kolkata,Electronics,Printers,7,1337.00,147.00,0.1099
+B-26051,2019-03-07,2019-03-01,PARISHI,West Bengal,Kolkata,Electronics,Electronic Games,5,600.00,102.00,0.1700
+B-26052,2019-03-08,2019-03-01,AJAY,Karnataka,Bengaluru,Clothing,Kurti,6,78.00,28.00,0.3590
+B-26052,2019-03-08,2019-03-01,AJAY,Karnataka,Bengaluru,Clothing,T-Shirt,4,101.00,16.00,0.1584
+B-26052,2019-03-08,2019-03-01,AJAY,Karnataka,Bengaluru,Clothing,Saree,3,145.00,0.00,0.0000
+B-26052,2019-03-08,2019-03-01,AJAY,Karnataka,Bengaluru,Clothing,Kurti,4,148.00,23.00,0.1554
+B-26052,2019-03-08,2019-03-01,AJAY,Karnataka,Bengaluru,Clothing,Shirt,1,15.00,1.00,0.0667
+B-26052,2019-03-08,2019-03-01,AJAY,Karnataka,Bengaluru,Clothing,Stole,2,25.00,7.00,0.2800
+B-26052,2019-03-08,2019-03-01,AJAY,Karnataka,Bengaluru,Electronics,Accessories,3,774.00,170.00,0.2196
+B-26053,2019-03-09,2019-03-01,KIRTI,Jammu And Kashmir,Kashmir,Clothing,Skirt,2,17.00,1.00,0.0588
+B-26053,2019-03-09,2019-03-01,KIRTI,Jammu And Kashmir,Kashmir,Furniture,Bookcases,2,246.00,61.00,0.2480
+B-26053,2019-03-09,2019-03-01,KIRTI,Jammu And Kashmir,Kashmir,Clothing,Saree,7,425.00,208.00,0.4894
+B-26053,2019-03-09,2019-03-01,KIRTI,Jammu And Kashmir,Kashmir,Electronics,Accessories,3,93.00,31.00,0.3333
+B-26053,2019-03-09,2019-03-01,KIRTI,Jammu And Kashmir,Kashmir,Furniture,Bookcases,3,594.00,89.00,0.1498
+B-26053,2019-03-09,2019-03-01,KIRTI,Jammu And Kashmir,Kashmir,Clothing,Stole,6,85.00,2.00,0.0235
+B-26053,2019-03-09,2019-03-01,KIRTI,Jammu And Kashmir,Kashmir,Clothing,Skirt,3,27.00,6.00,0.2222
+B-26053,2019-03-09,2019-03-01,KIRTI,Jammu And Kashmir,Kashmir,Furniture,Chairs,1,120.00,1.00,0.0083
+B-26053,2019-03-09,2019-03-01,KIRTI,Jammu And Kashmir,Kashmir,Clothing,Stole,3,162.00,55.00,0.3395
+B-26054,2019-03-10,2019-03-01,MAYANK,Maharashtra,Mumbai,Clothing,Hankerchief,5,246.00,98.00,0.3984
+B-26054,2019-03-10,2019-03-01,MAYANK,Maharashtra,Mumbai,Clothing,Saree,2,88.00,20.00,0.2273
+B-26054,2019-03-10,2019-03-01,MAYANK,Maharashtra,Mumbai,Clothing,Shirt,2,88.00,19.00,0.2159
+B-26054,2019-03-10,2019-03-01,MAYANK,Maharashtra,Mumbai,Electronics,Accessories,3,139.00,21.00,0.1511
+B-26054,2019-03-10,2019-03-01,MAYANK,Maharashtra,Mumbai,Clothing,Stole,3,139.00,36.00,0.2590
+B-26054,2019-03-10,2019-03-01,MAYANK,Maharashtra,Mumbai,Clothing,Stole,5,138.00,11.00,0.0797
+B-26054,2019-03-10,2019-03-01,MAYANK,Maharashtra,Mumbai,Clothing,Stole,3,156.00,23.00,0.1474
+B-26054,2019-03-10,2019-03-01,MAYANK,Maharashtra,Mumbai,Electronics,Electronic Games,2,559.00,174.00,0.3113
+B-26055,2019-03-10,2019-03-01,YAANVI,Madhya Pradesh,Indore,Clothing,Stole,5,227.00,48.00,0.2115
+B-26055,2019-03-10,2019-03-01,YAANVI,Madhya Pradesh,Indore,Furniture,Chairs,14,5729.00,64.00,0.0112
+B-26055,2019-03-10,2019-03-01,YAANVI,Madhya Pradesh,Indore,Clothing,T-Shirt,2,94.00,27.00,0.2872
+B-26055,2019-03-10,2019-03-01,YAANVI,Madhya Pradesh,Indore,Clothing,Shirt,14,213.00,4.00,0.0188
+B-26055,2019-03-10,2019-03-01,YAANVI,Madhya Pradesh,Indore,Electronics,Printers,2,250.00,-12.00,-0.0480
+B-26055,2019-03-10,2019-03-01,YAANVI,Madhya Pradesh,Indore,Clothing,Saree,1,43.00,11.00,0.2558
+B-26055,2019-03-10,2019-03-01,YAANVI,Madhya Pradesh,Indore,Furniture,Bookcases,8,1218.00,420.00,0.3448
+B-26055,2019-03-10,2019-03-01,YAANVI,Madhya Pradesh,Indore,Electronics,Phones,9,671.00,114.00,0.1699
+B-26055,2019-03-10,2019-03-01,YAANVI,Madhya Pradesh,Indore,Clothing,Shirt,2,57.00,7.00,0.1228
+B-26056,2019-03-10,2019-03-01,SONAL,Bihar,Patna,Clothing,Stole,3,70.00,24.00,0.3429
+B-26056,2019-03-10,2019-03-01,SONAL,Bihar,Patna,Clothing,Hankerchief,7,47.00,20.00,0.4255
+B-26056,2019-03-10,2019-03-01,SONAL,Bihar,Patna,Clothing,Hankerchief,2,33.00,9.00,0.2727
+B-26056,2019-03-10,2019-03-01,SONAL,Bihar,Patna,Clothing,Saree,2,424.00,161.00,0.3797
+B-26056,2019-03-10,2019-03-01,SONAL,Bihar,Patna,Electronics,Phones,6,391.00,90.00,0.2302
+B-26056,2019-03-10,2019-03-01,SONAL,Bihar,Patna,Clothing,Hankerchief,2,15.00,6.00,0.4000
+B-26056,2019-03-10,2019-03-01,SONAL,Bihar,Patna,Clothing,Hankerchief,2,101.00,11.00,0.1089
+B-26056,2019-03-10,2019-03-01,SONAL,Bihar,Patna,Clothing,Hankerchief,2,31.00,9.00,0.2903
+B-26056,2019-03-10,2019-03-01,SONAL,Bihar,Patna,Electronics,Accessories,2,220.00,40.00,0.1818
+B-26056,2019-03-10,2019-03-01,SONAL,Bihar,Patna,Furniture,Bookcases,3,213.00,-145.00,-0.6808
+B-26056,2019-03-10,2019-03-01,SONAL,Bihar,Patna,Clothing,Kurti,4,19.00,-18.00,-0.9474
+B-26056,2019-03-10,2019-03-01,SONAL,Bihar,Patna,Clothing,Hankerchief,4,206.00,18.00,0.0874
+B-26057,2019-03-10,2019-03-01,SHARDA,Kerala,Thiruvananthapuram,Electronics,Printers,5,736.00,346.00,0.4701
+B-26057,2019-03-10,2019-03-01,SHARDA,Kerala,Thiruvananthapuram,Clothing,T-Shirt,4,54.00,8.00,0.1481
+B-26057,2019-03-10,2019-03-01,SHARDA,Kerala,Thiruvananthapuram,Furniture,Bookcases,2,659.00,-37.00,-0.0561
+B-26057,2019-03-10,2019-03-01,SHARDA,Kerala,Thiruvananthapuram,Clothing,Trousers,3,224.00,87.00,0.3884
+B-26058,2019-03-11,2019-03-01,ADITYA,Punjab,Chandigarh,Clothing,Hankerchief,7,212.00,97.00,0.4575
+B-26059,2019-03-12,2019-03-01,RACHNA,Haryana,Chandigarh,Clothing,T-Shirt,1,20.00,6.00,0.3000
+B-26060,2019-03-13,2019-03-01,CHIRAG,Maharashtra,Mumbai,Clothing,Saree,3,382.00,68.00,0.1780
+B-26061,2019-03-14,2019-03-01,ANURAG,Madhya Pradesh,Indore,Electronics,Accessories,2,508.00,203.00,0.3996
+B-26061,2019-03-14,2019-03-01,ANURAG,Madhya Pradesh,Indore,Electronics,Printers,3,965.00,-68.00,-0.0705
+B-26061,2019-03-14,2019-03-01,ANURAG,Madhya Pradesh,Indore,Electronics,Printers,1,206.00,12.00,0.0583
+B-26061,2019-03-14,2019-03-01,ANURAG,Madhya Pradesh,Indore,Clothing,Saree,5,642.00,180.00,0.2804
+B-26061,2019-03-14,2019-03-01,ANURAG,Madhya Pradesh,Indore,Clothing,Stole,2,109.00,52.00,0.4771
+B-26061,2019-03-14,2019-03-01,ANURAG,Madhya Pradesh,Indore,Clothing,T-Shirt,2,27.00,8.00,0.2963
+B-26062,2019-03-15,2019-03-01,TUSHINA,Goa,Goa,Clothing,Stole,3,44.00,-40.00,-0.9091
+B-26062,2019-03-15,2019-03-01,TUSHINA,Goa,Goa,Clothing,Stole,2,50.00,-17.00,-0.3400
+B-26062,2019-03-15,2019-03-01,TUSHINA,Goa,Goa,Clothing,Stole,1,13.00,-2.00,-0.1538
+B-26063,2019-03-15,2019-03-01,FARAH,Nagaland,Kohima,Electronics,Electronic Games,4,241.00,-77.00,-0.3195
+B-26064,2019-03-16,2019-03-01,ANKITA,Maharashtra,Mumbai,Clothing,Leggings,5,75.00,2.00,0.0267
+B-26064,2019-03-16,2019-03-01,ANKITA,Maharashtra,Mumbai,Clothing,Hankerchief,4,61.00,3.00,0.0492
+B-26064,2019-03-16,2019-03-01,ANKITA,Maharashtra,Mumbai,Clothing,T-Shirt,6,122.00,38.00,0.3115
+B-26064,2019-03-16,2019-03-01,ANKITA,Maharashtra,Mumbai,Clothing,Saree,2,22.00,0.00,0.0000
+B-26065,2019-03-16,2019-03-01,NIDA,Madhya Pradesh,Indore,Clothing,Stole,5,146.00,19.00,0.1301
+B-26066,2019-03-16,2019-03-01,PRIYANKA,Maharashtra,Pune,Clothing,Saree,2,86.00,22.00,0.2558
+B-26067,2019-03-16,2019-03-01,TULIKA,Madhya Pradesh,Bhopal,Furniture,Bookcases,4,618.00,27.00,0.0437
+B-26067,2019-03-16,2019-03-01,TULIKA,Madhya Pradesh,Bhopal,Clothing,Hankerchief,4,53.00,2.00,0.0377
+B-26067,2019-03-16,2019-03-01,TULIKA,Madhya Pradesh,Bhopal,Clothing,Saree,6,1120.00,199.00,0.1777
+B-26067,2019-03-16,2019-03-01,TULIKA,Madhya Pradesh,Bhopal,Electronics,Printers,7,1137.00,-14.00,-0.0123
+B-26067,2019-03-16,2019-03-01,TULIKA,Madhya Pradesh,Bhopal,Clothing,T-Shirt,4,67.00,2.00,0.0299
+B-26068,2019-03-16,2019-03-01,SHEFALI,Rajasthan,Jaipur,Electronics,Accessories,5,193.00,33.00,0.1710
+B-26069,2019-03-17,2019-03-01,SANSKRITI,West Bengal,Kolkata,Clothing,Kurti,2,55.00,18.00,0.3273
+B-26070,2019-03-18,2019-03-01,SHRUTI,Karnataka,Bengaluru,Clothing,Shirt,4,54.00,12.00,0.2222
+B-26070,2019-03-18,2019-03-01,SHRUTI,Karnataka,Bengaluru,Furniture,Furnishings,5,582.00,262.00,0.4502
+B-26070,2019-03-18,2019-03-01,SHRUTI,Karnataka,Bengaluru,Clothing,Trousers,1,75.00,29.00,0.3867
+B-26070,2019-03-18,2019-03-01,SHRUTI,Karnataka,Bengaluru,Clothing,Hankerchief,2,14.00,7.00,0.5000
+B-26071,2019-03-19,2019-03-01,SUBHASHREE,Jammu And Kashmir,Kashmir,Clothing,Hankerchief,3,21.00,4.00,0.1905
+B-26072,2019-03-20,2019-03-01,SWETA,Maharashtra,Mumbai,Electronics,Electronic Games,3,313.00,44.00,0.1406
+B-26073,2019-03-21,2019-03-01,POURNAMASI,Madhya Pradesh,Indore,Clothing,Hankerchief,3,37.00,17.00,0.4595
+B-26073,2019-03-21,2019-03-01,POURNAMASI,Madhya Pradesh,Indore,Clothing,Stole,9,290.00,110.00,0.3793
+B-26073,2019-03-21,2019-03-01,POURNAMASI,Madhya Pradesh,Indore,Clothing,Hankerchief,4,122.00,11.00,0.0902
+B-26073,2019-03-21,2019-03-01,POURNAMASI,Madhya Pradesh,Indore,Clothing,Saree,3,29.00,9.00,0.3103
+B-26073,2019-03-21,2019-03-01,POURNAMASI,Madhya Pradesh,Indore,Electronics,Printers,4,1514.00,742.00,0.4901
+B-26074,2019-03-21,2019-03-01,BHARAT,Gujarat,Ahmedabad,Clothing,Leggings,4,57.00,21.00,0.3684
+B-26075,2019-03-21,2019-03-01,PEARL,Maharashtra,Pune,Clothing,Stole,2,34.00,12.00,0.3529
+B-26076,2019-03-21,2019-03-01,JAHAN,Madhya Pradesh,Bhopal,Clothing,Stole,2,91.00,22.00,0.2418
+B-26076,2019-03-21,2019-03-01,JAHAN,Madhya Pradesh,Bhopal,Clothing,Shirt,5,133.00,46.00,0.3459
+B-26076,2019-03-21,2019-03-01,JAHAN,Madhya Pradesh,Bhopal,Clothing,T-Shirt,2,60.00,13.00,0.2167
+B-26076,2019-03-21,2019-03-01,JAHAN,Madhya Pradesh,Bhopal,Clothing,Saree,2,19.00,4.00,0.2105
+B-26076,2019-03-21,2019-03-01,JAHAN,Madhya Pradesh,Bhopal,Furniture,Bookcases,4,450.00,190.00,0.4222
+B-26077,2019-03-22,2019-03-01,DIVSHA,Rajasthan,Jaipur,Clothing,Hankerchief,7,62.00,11.00,0.1774
+B-26078,2019-03-22,2019-03-01,KASHEEN,West Bengal,Kolkata,Clothing,Skirt,2,17.00,8.00,0.4706
+B-26078,2019-03-22,2019-03-01,KASHEEN,West Bengal,Kolkata,Clothing,T-Shirt,2,44.00,20.00,0.4545
+B-26078,2019-03-22,2019-03-01,KASHEEN,West Bengal,Kolkata,Electronics,Electronic Games,2,557.00,111.00,0.1993
+B-26078,2019-03-22,2019-03-01,KASHEEN,West Bengal,Kolkata,Clothing,Stole,3,137.00,63.00,0.4599
+B-26079,2019-03-22,2019-03-01,HAZEL,Karnataka,Bengaluru,Clothing,Hankerchief,2,18.00,3.00,0.1667
+B-26080,2019-03-22,2019-03-01,SONAKSHI,Jammu And Kashmir,Kashmir,Clothing,T-Shirt,6,109.00,35.00,0.3211
+B-26081,2019-03-22,2019-03-01,AARUSHI,Tamil Nadu,Chennai,Furniture,Bookcases,5,359.00,-338.00,-0.9415
+B-26081,2019-03-22,2019-03-01,AARUSHI,Tamil Nadu,Chennai,Clothing,Saree,3,93.00,-84.00,-0.9032
+B-26081,2019-03-22,2019-03-01,AARUSHI,Tamil Nadu,Chennai,Electronics,Accessories,3,169.00,0.00,0.0000
+B-26081,2019-03-22,2019-03-01,AARUSHI,Tamil Nadu,Chennai,Clothing,Stole,4,79.00,33.00,0.4177
+B-26081,2019-03-22,2019-03-01,AARUSHI,Tamil Nadu,Chennai,Clothing,Hankerchief,3,24.00,11.00,0.4583
+B-26081,2019-03-22,2019-03-01,AARUSHI,Tamil Nadu,Chennai,Clothing,Saree,5,637.00,50.00,0.0785
+B-26082,2019-03-23,2019-03-01,JITESH,Uttar Pradesh,Lucknow,Clothing,Stole,2,95.00,5.00,0.0526
+B-26083,2019-03-24,2019-03-01,YOGESH,Bihar,Patna,Clothing,Leggings,3,43.00,8.00,0.1860
+B-26083,2019-03-24,2019-03-01,YOGESH,Bihar,Patna,Clothing,T-Shirt,3,145.00,16.00,0.1103
+B-26083,2019-03-24,2019-03-01,YOGESH,Bihar,Patna,Clothing,Saree,3,34.00,3.00,0.0882
+B-26083,2019-03-24,2019-03-01,YOGESH,Bihar,Patna,Electronics,Accessories,2,143.00,6.00,0.0420
+B-26083,2019-03-24,2019-03-01,YOGESH,Bihar,Patna,Electronics,Accessories,1,45.00,17.00,0.3778
+B-26084,2019-03-25,2019-03-01,ANITA,Kerala,Thiruvananthapuram,Electronics,Electronic Games,4,209.00,-63.00,-0.3014
+B-26085,2019-03-26,2019-03-01,SHRICHAND,Punjab,Chandigarh,Clothing,Saree,2,86.00,22.00,0.2558
+B-26085,2019-03-26,2019-03-01,SHRICHAND,Punjab,Chandigarh,Clothing,Trousers,3,1487.00,624.00,0.4196
+B-26085,2019-03-26,2019-03-01,SHRICHAND,Punjab,Chandigarh,Clothing,Stole,2,40.00,17.00,0.4250
+B-26085,2019-03-26,2019-03-01,SHRICHAND,Punjab,Chandigarh,Clothing,Saree,3,132.00,-10.00,-0.0758
+B-26086,2019-03-26,2019-03-01,MUKESH,Haryana,Chandigarh,Clothing,T-Shirt,2,43.00,17.00,0.3953
+B-26086,2019-03-26,2019-03-01,MUKESH,Haryana,Chandigarh,Electronics,Printers,6,762.00,101.00,0.1325
+B-26086,2019-03-26,2019-03-01,MUKESH,Haryana,Chandigarh,Clothing,Hankerchief,2,25.00,2.00,0.0800
+B-26087,2019-03-26,2019-03-01,VANDANA,Himachal Pradesh,Shimla,Clothing,Saree,7,119.00,56.00,0.4706
+B-26087,2019-03-26,2019-03-01,VANDANA,Himachal Pradesh,Shimla,Clothing,Hankerchief,3,46.00,13.00,0.2826
+B-26087,2019-03-26,2019-03-01,VANDANA,Himachal Pradesh,Shimla,Electronics,Electronic Games,1,311.00,40.00,0.1286
+B-26087,2019-03-26,2019-03-01,VANDANA,Himachal Pradesh,Shimla,Clothing,Stole,2,40.00,10.00,0.2500
+B-26087,2019-03-26,2019-03-01,VANDANA,Himachal Pradesh,Shimla,Clothing,Stole,8,180.00,0.00,0.0000
+B-26088,2019-03-26,2019-03-01,BHAVNA,Sikkim,Gangtok,Clothing,Hankerchief,2,11.00,5.00,0.4545
+B-26089,2019-03-26,2019-03-01,KANAK,Goa,Goa,Clothing,Kurti,6,59.00,24.00,0.4068
+B-26089,2019-03-26,2019-03-01,KANAK,Goa,Goa,Clothing,Hankerchief,1,27.00,4.00,0.1481
+B-26089,2019-03-26,2019-03-01,KANAK,Goa,Goa,Clothing,Kurti,3,139.00,14.00,0.1007
+B-26090,2019-03-27,2019-03-01,SAGAR,Nagaland,Kohima,Clothing,Stole,3,80.00,22.00,0.2750
+B-26091,2019-03-27,2019-03-01,MANJU,Andhra Pradesh,Hyderabad,Clothing,Stole,3,158.00,69.00,0.4367
+B-26091,2019-03-27,2019-03-01,MANJU,Andhra Pradesh,Hyderabad,Clothing,Hankerchief,4,29.00,10.00,0.3448
+B-26091,2019-03-27,2019-03-01,MANJU,Andhra Pradesh,Hyderabad,Clothing,Leggings,4,59.00,10.00,0.1695
+B-26092,2019-03-27,2019-03-01,RAMESH,Gujarat,Ahmedabad,Clothing,T-Shirt,2,97.00,14.00,0.1443
+B-26093,2019-03-27,2019-03-01,SARITA,Maharashtra,Pune,Clothing,Saree,1,33.00,-1.00,-0.0303
+B-26093,2019-03-27,2019-03-01,SARITA,Maharashtra,Pune,Electronics,Printers,8,2847.00,712.00,0.2501
+B-26093,2019-03-27,2019-03-01,SARITA,Maharashtra,Pune,Furniture,Bookcases,5,852.00,51.00,0.0599
+B-26093,2019-03-27,2019-03-01,SARITA,Maharashtra,Pune,Electronics,Accessories,2,492.00,187.00,0.3801
+B-26093,2019-03-27,2019-03-01,SARITA,Maharashtra,Pune,Clothing,Leggings,5,81.00,41.00,0.5062
+B-26093,2019-03-27,2019-03-01,SARITA,Maharashtra,Pune,Clothing,Hankerchief,4,49.00,5.00,0.1020
+B-26093,2019-03-27,2019-03-01,SARITA,Maharashtra,Pune,Clothing,Saree,3,148.00,25.00,0.1689
+B-26094,2019-03-27,2019-03-01,DEEPAK,Madhya Pradesh,Bhopal,Clothing,Stole,6,152.00,50.00,0.3289
+B-26095,2019-03-28,2019-03-01,MONISHA,Rajasthan,Jaipur,Clothing,Kurti,1,6.00,1.00,0.1667
+B-26096,2019-03-28,2019-03-01,ATHARV,West Bengal,Kolkata,Clothing,Leggings,3,45.00,9.00,0.2000
+B-26096,2019-03-28,2019-03-01,ATHARV,West Bengal,Kolkata,Clothing,Saree,2,103.00,46.00,0.4466
+B-26096,2019-03-28,2019-03-01,ATHARV,West Bengal,Kolkata,Clothing,Shirt,4,140.00,56.00,0.4000
+B-26096,2019-03-28,2019-03-01,ATHARV,West Bengal,Kolkata,Electronics,Accessories,3,88.00,11.00,0.1250
+B-26096,2019-03-28,2019-03-01,ATHARV,West Bengal,Kolkata,Electronics,Phones,3,451.00,25.00,0.0554
+B-26096,2019-03-28,2019-03-01,ATHARV,West Bengal,Kolkata,Clothing,Trousers,3,264.00,-26.00,-0.0985
+B-26097,2019-03-28,2019-03-01,VINI,Karnataka,Bengaluru,Clothing,Hankerchief,2,97.00,12.00,0.1237
+B-26097,2019-03-28,2019-03-01,VINI,Karnataka,Bengaluru,Clothing,Hankerchief,1,14.00,5.00,0.3571
+B-26097,2019-03-28,2019-03-01,VINI,Karnataka,Bengaluru,Clothing,Hankerchief,2,19.00,8.00,0.4211
+B-26097,2019-03-28,2019-03-01,VINI,Karnataka,Bengaluru,Clothing,Leggings,2,39.00,18.00,0.4615
+B-26097,2019-03-28,2019-03-01,VINI,Karnataka,Bengaluru,Furniture,Chairs,6,185.00,-26.00,-0.1405
+B-26097,2019-03-28,2019-03-01,VINI,Karnataka,Bengaluru,Electronics,Printers,5,663.00,-212.00,-0.3198
+B-26097,2019-03-28,2019-03-01,VINI,Karnataka,Bengaluru,Electronics,Electronic Games,5,671.00,-309.00,-0.4605
+B-26098,2019-03-29,2019-03-01,PINKY,Jammu And Kashmir,Kashmir,Electronics,Accessories,3,82.00,8.00,0.0976
+B-26098,2019-03-29,2019-03-01,PINKY,Jammu And Kashmir,Kashmir,Furniture,Chairs,3,497.00,179.00,0.3602
+B-26098,2019-03-29,2019-03-01,PINKY,Jammu And Kashmir,Kashmir,Clothing,Leggings,5,96.00,48.00,0.5000
+B-26098,2019-03-29,2019-03-01,PINKY,Jammu And Kashmir,Kashmir,Clothing,Saree,3,409.00,86.00,0.2103
+B-26098,2019-03-29,2019-03-01,PINKY,Jammu And Kashmir,Kashmir,Clothing,T-Shirt,2,59.00,15.00,0.2542
+B-26098,2019-03-29,2019-03-01,PINKY,Jammu And Kashmir,Kashmir,Clothing,Skirt,5,46.00,14.00,0.3043
+B-26099,2019-03-30,2019-03-01,BHISHM,Maharashtra,Mumbai,Clothing,Skirt,1,9.00,3.00,0.3333
+B-26099,2019-03-30,2019-03-01,BHISHM,Maharashtra,Mumbai,Clothing,Hankerchief,4,207.00,37.00,0.1787
+B-26099,2019-03-30,2019-03-01,BHISHM,Maharashtra,Mumbai,Electronics,Phones,5,835.00,267.00,0.3198
+B-26099,2019-03-30,2019-03-01,BHISHM,Maharashtra,Mumbai,Clothing,Trousers,5,2366.00,552.00,0.2333
+B-26100,2019-03-31,2019-03-01,HITIKA,Madhya Pradesh,Indore,Furniture,Chairs,2,828.00,230.00,0.2778
+B-26100,2019-03-31,2019-03-01,HITIKA,Madhya Pradesh,Indore,Clothing,T-Shirt,2,34.00,10.00,0.2941
+B-26100,2019-03-31,2019-03-01,HITIKA,Madhya Pradesh,Indore,Clothing,Shirt,2,72.00,16.00,0.2222

@@ -1,0 +1,74 @@
+/* India E-Commerce Sales - Power BI DAX measures and model tables
+   Import dbo.vw_SalesPerformance and dbo.vw_SalesTargets from SQL Server.
+   SalesPerformance grain: one order-detail row; Targets grain: month/category.
+*/
+Total Sales = SUM(SalesPerformance[SalesAmount])
+
+Total Profit = SUM(SalesPerformance[ProfitAmount])
+
+Profit Margin = DIVIDE([Total Profit], [Total Sales])
+
+Total Units = SUM(SalesPerformance[Quantity])
+
+Orders = DISTINCTCOUNT(SalesPerformance[OrderID])
+
+Average Order Value = DIVIDE([Total Sales], [Orders])
+
+Sales Target = SUM(SalesTargets[TargetAmount])
+
+Target Variance = [Total Sales] - [Sales Target]
+
+Target Attainment % = DIVIDE([Total Sales], [Sales Target])
+
+Loss-Making Lines =
+CALCULATE(
+    COUNTROWS(SalesPerformance),
+    FILTER(SalesPerformance, SalesPerformance[ProfitAmount] < 0)
+)
+
+Loss-Making Sales =
+CALCULATE(
+    [Total Sales],
+    FILTER(SalesPerformance, SalesPerformance[ProfitAmount] < 0)
+)
+
+Repeat Customers =
+COUNTROWS(
+    FILTER(
+        VALUES(SalesPerformance[CustomerName]),
+        CALCULATE(DISTINCTCOUNT(SalesPerformance[OrderID])) > 1
+    )
+)
+
+Repeat Customer Share =
+DIVIDE(
+    [Repeat Customers],
+    DISTINCTCOUNT(SalesPerformance[CustomerName])
+)
+
+/* Create these calculated tables in Power BI. */
+DimCategory =
+DISTINCT(
+    UNION(
+        SELECTCOLUMNS(SalesPerformance, "Category", SalesPerformance[Category]),
+        SELECTCOLUMNS(SalesTargets, "Category", SalesTargets[Category])
+    )
+)
+
+DimMonth =
+DISTINCT(
+    UNION(
+        SELECTCOLUMNS(SalesPerformance, "MonthStart", SalesPerformance[OrderMonth]),
+        SELECTCOLUMNS(SalesTargets, "MonthStart", SalesTargets[TargetMonth])
+    )
+)
+
+Calendar =
+ADDCOLUMNS(
+    CALENDAR(MIN(SalesPerformance[OrderDate]), MAX(SalesPerformance[OrderDate])),
+    "Year", YEAR([Date]),
+    "Month Number", MONTH([Date]),
+    "Month", FORMAT([Date], "MMM"),
+    "Year Month", FORMAT([Date], "YYYY-MM"),
+    "Month Start", DATE(YEAR([Date]), MONTH([Date]), 1)
+)
