@@ -1,68 +1,65 @@
-# India E-Commerce Sales Dashboard (SQL Server + Power BI)
+# India E-Commerce Sales Dashboard
 
-A complete project built on the full Kaggle **E-Commerce Data** dataset for an Indian online retailer. The downloaded source files and original ZIP are included in `data/` so the work is reproducible offline.
+**SQL Server · T-SQL · Power BI · DAX**
 
-## Source data
+An end-to-end analysis of Indian e-commerce sales and targets using the [Kaggle E-Commerce Data](https://www.kaggle.com/datasets/benroshan/ecommerce-data) sample. Clean the source in SQL, explore performance across four connected report pages, and use the findings to guide a focused margin review.
 
-[Kaggle: E-Commerce Data](https://www.kaggle.com/datasets/benroshan/ecommerce-data) describes the data as sales from an Indian e-commerce website. Its original author is unknown; treat the files as educational/sample data, not audited company records.
+![Dashboard preview](LinkedIn_Dashboard_Preview.png)
 
-Included files in `data/source_files/`:
+## At a glance
 
-- `List of Orders.csv` — 560 raw rows, including blank rows; 500 usable unique order headers after cleanup.
-- `Order Details.csv` — all 1,500 order-detail rows.
-- `Sales target.csv` — all 36 month/category targets.
-- `kaggle_ecommerce_data.zip` — original Kaggle download.
+| Sales | Profit | Profit margin | Target attainment | Target hits |
+|---:|---:|---:|---:|---:|
+| ₹431,502 | ₹23,955 | 5.55% | 98.99% | 16 / 36 category-months |
 
-Fields:
+## The report
 
-- **List of Orders:** `Order ID`, `Order Date`, `CustomerName`, `State`, `City`
-- **Order Details:** `Order ID`, `Amount`, `Profit`, `Quantity`, `Category`, `Sub-Category`
-- **Sales target:** `Month of Order Date`, `Category`, `Target`
+Open [India_Ecommerce_Sales_Dashboard.pbix](India_Ecommerce_Sales_Dashboard.pbix) in Power BI Desktop. The muted teal **Frontier** theme and report page tabs connect the four views.
 
-## SQL Server / SSMS
+| Page | What it answers |
+|---|---|
+| **Executive Overview** | How are sales and profit trending, and which categories contribute most? |
+| **Target Tracker** | Which category-month targets are being met? |
+| **Profitability** | Which sub-categories are losing money? |
+| **Customer Orders** | How do recorded order values and units vary by customer name? |
 
-1. Open SSMS and create/select a practice database, for example `IndiaEcommerceSales`.
-2. Open [`sql/01_build_clean_model.sql`](sql/01_build_clean_model.sql) and run it once to create the raw landing tables.
-3. In Object Explorer, right-click the database and choose **Tasks → Import Flat File** (or **Import Data**) for each CSV under `data/source_files/`.
-4. Load the columns into `dbo.RawOrders`, `dbo.RawOrderDetails`, and `dbo.RawSalesTarget`. Map the similarly named fields and retain the raw text values; the SQL views handle parsing. Do not import the ZIP itself.
-5. Run the SQL file again to build the clean views and execute the quality checks and analysis queries.
+## Business recommendation
 
-The raw tables stay unchanged for audit. `vw_SalesPerformance` is at order-detail grain and joins to cleaned order headers. `vw_SalesTargets` is at month/category grain. Dates are parsed from the source's `dd-mm-yyyy` order-date format and `Apr-18` target-month format. The cleaning step standardizes whitespace/case and common city/state labels, drops blank/invalid headers, and preserves negative profits as valid business outcomes.
+Start a margin-recovery review with **Tables** (−₹4,011 profit), then **Electronic Games** (−₹1,236). Check pricing, promotions, and fulfillment economics; run a limited test and track profit alongside units before making broad price changes.
 
-## Power BI Desktop
+These results identify where to investigate. The source does not include unit costs or discounts, so it cannot establish why those items lost money. Customer names are not unique IDs, so the customer page is descriptive rather than a reliable repeat-customer analysis.
 
-1. Choose **Get data → SQL Server**, select your SQL Server instance/database, and load `dbo.vw_SalesPerformance` and `dbo.vw_SalesTargets` in Import mode.
-2. In Power Query, rename the imported tables `vw_SalesPerformance` to `SalesPerformance` and `vw_SalesTargets` to `SalesTargets`. Create the calculated tables `DimCategory`, `DimMonth`, and `Calendar` from [`powerbi/02_measures.dax`](powerbi/02_measures.dax). Add the measures there as well.
-3. Create single-direction, one-to-many relationships:
-   - `DimCategory[Category]` → `SalesPerformance[Category]`
-   - `DimCategory[Category]` → `SalesTargets[Category]`
-   - `DimMonth[MonthStart]` → `SalesPerformance[OrderMonth]`
-   - `DimMonth[MonthStart]` → `SalesTargets[TargetMonth]`
-   - `Calendar[Date]` → `SalesPerformance[OrderDate]`
-4. Use **DimMonth** for monthly target charts and matrices. Use **Calendar** for daily date filtering and detail. Create no direct Calendar-to-target relationship.
-5. Format sales/profit/target as INR (₹), margins and target attainment as percentages, and orders/units as whole numbers.
+## How it was built
 
-## Dashboard included
+1. Land the three source CSVs in SQL Server raw tables.
+2. Clean order headers and dates, standardize text fields, preserve valid negative profit, and validate row counts and joins in T-SQL.
+3. Use the cleaned model and CSVs to build the Power BI report and measures.
+4. Compare sales with monthly category targets and turn the findings into a testable recommendation.
 
-`India_Ecommerce_Sales_Dashboard.pbix` is the four-page Power BI report built from the cleaned import tables in `data/powerbi_import/`. The report uses the muted teal **Frontier** theme, opens on Executive Overview, and has report tabs connecting all pages:
+## Explore the files
 
-- **Executive Overview** — monthly profit trend, category sales comparison, category slicer, total sales and total profit KPI cards.
-- **Target Tracker** — monthly target trend, target totals by category, and a total target KPI card.
-- **Profitability** — profit by sub-category, with loss-making sub-categories visible below zero.
-- **Customer Orders** — customer-level sales, profit, and units table. Customer names are not unique IDs, so this page is directional rather than a reliable repeat-customer analysis.
+- [Power BI report](India_Ecommerce_Sales_Dashboard.pbix)
+- [SQL Server cleaning and analysis](sql/01_build_clean_model.sql)
+- [DAX measures and model tables](powerbi/02_measures.dax)
+- [Full findings and limitations](analysis_summary.md)
+- [Cleaned Power BI tables](data/powerbi_import/)
+- [Original source files](data/source_files/)
+- [Kaggle source archive](data/kaggle_ecommerce_data.zip)
+- [LinkedIn preview image](LinkedIn_Dashboard_Preview.png)
+- [LinkedIn post draft](LinkedIn_Post_Draft.md)
 
-## Findings and recommendation
+## Reproduce the SQL analysis
 
-The full source files reconcile to **₹431,502 sales**, **₹23,955 profit** (5.6% margin), **5,615 units**, **500 usable orders**, and **₹435,900 total targets**. Overall sales reached **99.0% of target**, but only **16 of 36 category-month targets** were met. Furniture produced ₹127,181 sales at a 1.8% margin. The Tables sub-category lost ₹4,011 on ₹22,614 sales; Electronic Games lost ₹1,236 on ₹39,168 sales.
+1. In SQL Server Management Studio, create or select a practice database, such as `IndiaEcommerceSales`.
+2. Run [`sql/01_build_clean_model.sql`](sql/01_build_clean_model.sql) once to create the raw landing tables.
+3. Import the three CSV files from `data/source_files/` into `dbo.RawOrders`, `dbo.RawOrderDetails`, and `dbo.RawSalesTarget`. Keep the raw values as text where needed; the views handle parsing.
+4. Run the SQL script again to build the cleaned views and run the validation and analysis queries.
+5. Open the PBIX in Power BI Desktop to explore the finished four-page report.
 
-**Recommendation:** Run a focused margin-recovery review on Tables first, then Electronic Games. Check pricing, promotional decisions, and fulfillment economics before changing broad category prices. Track profit and units together in a small test, while using the monthly target matrix to re-pace category goals. These files contain no cost or discount fields, so they show where profit is weak but cannot establish why.
+## Data notes
 
-## Project files
+The Kaggle dataset is an educational/sample extract, not audited company data. It contains 500 usable order headers, 1,500 order-detail rows, and 36 monthly category targets. The project preserves the raw files so the cleaning steps are reproducible.
 
-- [`sql/01_build_clean_model.sql`](sql/01_build_clean_model.sql) — SQL Server raw tables, cleaning views, validation counts, and analysis queries.
-- [`powerbi/02_measures.dax`](powerbi/02_measures.dax) — DAX measures and model tables.
-- [`India_Ecommerce_Sales_Dashboard.pbix`](India_Ecommerce_Sales_Dashboard.pbix) — interactive Power BI report.
-- `data/powerbi_import/` — cleaned CSV tables loaded into the report.
-- `data/source_files/` — extracted full source CSV files.
-- `data/kaggle_ecommerce_data.zip` — original download.
+---
 
+**Recommendation in one line:** investigate Tables first, then test a narrow margin-recovery change while monitoring both profit and units.
